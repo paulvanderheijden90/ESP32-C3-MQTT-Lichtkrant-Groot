@@ -1,8 +1,8 @@
-# Print v1
+# Print v1.0
 
-Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 × 72 mm, 2 lagen. Zelfde opbouw als print v3 van Lichtkrant Klein. De pinnen zijn gelijk aan die in de software.
+Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 × 72 mm, 2 lagen. Zelfde opbouw als print v1.0 van Lichtkrant Klein. De pinnen zijn gelijk aan die in de software.
 
-![Aansluitschema](Lichtkrant-Groot-print-v1-aansluitschema.png)
+![Aansluitschema](Lichtkrant-Groot-print-v1.0-aansluitschema.png)
 
 > **Geen 230V aansluiten.** Het relais op deze print is voor maximaal 30V en 5A.
 
@@ -12,18 +12,18 @@ Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 �
 
 | Bestand | Waarvoor |
 | --- | --- |
-| `Lichtkrant-Groot-print-v1.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
-| `Lichtkrant-Groot-print-v1-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
-| `Lichtkrant-Groot-print-v1-soldeerplan.pdf` | **soldeerplan**, stap voor stap met plaatjes |
+| `Lichtkrant-Groot-print-v1.0.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
+| `Lichtkrant-Groot-print-v1.0-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
+| `Lichtkrant-Groot-print-v1.0-soldeerplan.pdf` | **soldeerplan**, stap voor stap met plaatjes |
 | [`BESTELLIJST.md`](BESTELLIJST.md) | **bestellijst met TinyTronics-links** |
-| `Lichtkrant-Groot-print-v1-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
-| `Lichtkrant-Groot-print-v1-onderdelen.csv` | dezelfde lijst als bestand |
-| `Lichtkrant-Groot-print-v1-aansluitschema.pdf` | aansluitschema om te printen |
-| `Lichtkrant-Groot-print-v1.png` | voor- en achterkant |
+| `Lichtkrant-Groot-print-v1.0-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
+| `Lichtkrant-Groot-print-v1.0-onderdelen.csv` | dezelfde lijst als bestand |
+| `Lichtkrant-Groot-print-v1.0-aansluitschema.pdf` | aansluitschema om te printen |
+| `Lichtkrant-Groot-print-v1.0.png` | voor- en achterkant |
 
 ## Print bestellen
 
-Upload `Lichtkrant-Groot-print-v1-gerber.zip` bij de printfabriek en kies:
+Upload `Lichtkrant-Groot-print-v1.0-gerber.zip` bij de printfabriek en kies:
 
 | Instelling | Keuze |
 | --- | --- |
@@ -39,7 +39,7 @@ De print is gemaakt met ruime maten: sporen vanaf 0,3 mm, tussenruimte 0,2 mm en
 
 **Bij Aisler:** kies *Beautiful Boards*, 1.6mm, HASL Lead Free, 35 µm, groen met witte tekst. *Blitz Service* en 70 µm koper zijn niet nodig.
 
-Zo herken je de goede versie: er staat `Q2 SS8050` op en `EXTRA PINNEN` heeft 4 rijen, met onderaan 5V.
+Zo herken je de goede versie: er staat `Q2 SS8050` op er is een aansluiting `SCHERM`, en `EXTRA PINNEN` heeft 4 rijen, met onderaan 5V.
 
 ## Welke ESP
 
@@ -62,7 +62,8 @@ Sommige Super Mini's hebben een kleurenled op pin 8 of pin 10. Op pin 8 flitst h
 | Strip `P1` t/m `P8` | 5V en GND van elke ledprint, elk een eigen paar draden |
 | Strip `VRIJ` (4×) | reserve |
 | `LEDPRINT` | GND, DATA, STROBE en CLK naar de ingang van ledprint 1 (kant van IC12) |
-| `OLED EXTERN` | los scherm. Controleer de volgorde: `GND 3V3 SCL SDA` |
+| `SCHERM` | extern scherm, met kabel of direct erop. Zie [Extern scherm](#extern-scherm) |
+| `SCHERM KABEL` | hetzelfde scherm, maar bij de andere stekkers. Volgorde: `GND 3V3 SDA SCL`. Gebruik maar 1 van de 2 plekken |
 | `IN/UIT 1` | 5V, GND, pin 7 en 3,3V |
 | `IN/UIT 2` | 5V, GND, pin 0 en 3,3V |
 | `LED 1`, `LED 2` | leds, zonder extra weerstand. Lange poot aan de + |
@@ -102,6 +103,25 @@ Ledprint 1 krijgt GND twee keer, en dat hoort zo. De dikke draad van `P1` is voo
 
 En zo verder naar print 3 en 4. De eerste print hangt links, als je ervoor staat met de 4094-chips boven.
 
+## Extern scherm
+
+Een scherm van 1,3 inch (SH1106) of 0,96 inch (SSD1306) met 4 pinnen (I²C) past op `SCHERM`: met een kabel of direct op de print. Het gebruikt pin 5 en 6, dezelfde als het schermpje van de C3. Je offert dus geen pinnen op. Het bordje ziet zelf welk scherm erop zit. Zitten ze er allebei, dan werken ze allebei.
+
+**`SCHERM` heeft 2 rijen. Soldeer er maar 1:** kijk wat er op jouw scherm staat.
+
+| Op je scherm | Rij |
+| --- | --- |
+| `GND VCC SCL SDA` | boven |
+| `VCC GND SCL SDA` | onder |
+
+> **Verkeerde rij = plus en min omgedraaid.** Dan gaat het scherm stuk.
+
+- **Direct erop:** soldeer een female header van 4 pinnen. Het scherm steekt ongeveer 1 cm buiten de onderrand van de print. Zet het op hoogte vast, zodat het geen soldeerpunten raakt.
+- **Met kabel:** soldeer 4 male pinnen en verbind elke pin met dezelfde naam op het scherm. Houd de kabel kort, hoogstens ongeveer 20 cm.
+- **Zelf bedraden, bijvoorbeeld op `EXTRA PINNEN`:** `SCL` van het scherm op pin **5** en `SDA` op pin **6**. Dat is gekruist ten opzichte van het schermpje van de C3, en daardoor storen ze elkaar niet.
+- 0,96 inch? Zet `SCHERM_EXTERN` op `2` in `config.h`.
+- De kastjes hebben geen venster voor een extern scherm.
+
 ## Waarom deze onderdelen
 
 - **U1 (74AHCT125)**: de ESP geeft 3,3V, de ledprints willen minstens 3,5V zien. U1 maakt er 5V van.
@@ -117,7 +137,7 @@ Zie de [bestellijst](BESTELLIJST.md).
 
 ## Solderen
 
-Volg het [soldeerplan](Lichtkrant-Groot-print-v1-soldeerplan.pdf). Het belangrijkste:
+Volg het [soldeerplan](Lichtkrant-Groot-print-v1.0-soldeerplan.pdf). Het belangrijkste:
 
 - Diodes D1 en D2: streep aan de kant van de `K`.
 - U1: inkeping naar links. Eerst de voet solderen, daarna de chip erin.

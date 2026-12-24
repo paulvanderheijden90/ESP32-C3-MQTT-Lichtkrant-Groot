@@ -36,7 +36,7 @@ De Pi bepaalt dit per soort melding, met het lijstje `DOEN` in `config.py` op de
 
 ## Aansluiten
 
-![Aansluitschema](../print/Lichtkrant-Groot-print-v1-aansluitschema.png)
+![Aansluitschema](../print/Lichtkrant-Groot-print-v1.0-aansluitschema.png)
 
 | Van | Naar | Pin van de ESP32-C3 |
 | --- | --- | --- |
@@ -50,7 +50,8 @@ De Pi bepaalt dit per soort melding, met het lijstje `DOEN` in `config.py` op de
 | LED 1, via 220 Ω | ESP, korte poot aan GND | GPIO 1 |
 | LED 2, via 220 Ω | ESP, korte poot aan GND | GPIO 20 (`RX`) |
 | LDR | tussen 3V3 en GPIO 3, met 10 kΩ van GPIO 3 naar GND | GPIO 3 |
-| OLED, op het bordje of los | ESP | GPIO 5 (SDA), 6 (SCL) |
+| Schermpje van de C3 | zit op het bordje | GPIO 5 (SDA), 6 (SCL) |
+| Extern scherm, naar keuze | ESP, gekruist | GPIO 5 (**SCL**), 6 (**SDA**) |
 
 Volgende ledprint: `CP_OUT`, `STR_OUT` en `D_OUT` naar klok, strobe en data. De weerstanden en de 74AHCT125 zitten op de [print](../print/README.md).
 
@@ -68,7 +69,6 @@ Deel PRODUCT in `config.h`:
 
 | Instelling | Standaard | Wat |
 | --- | --- | --- |
-| `SCHERM` | `1` | `0` geen, `1` op de C3, `2` los 0,96" (SSD1306), `3` los 1,3" (SH1106) |
 | `MATRIX_MODULES` | `20` | aantal blokken, 5 per ledprint |
 | `MATRIX_INDELING` | `0` | bedrading van de prints: `0`, `2`, `8` of `10` |
 | `MATRIX_HELDER` | `7` | helderheid 1 tot en met 10, feller = meer stroom |
@@ -108,5 +108,6 @@ Naast die in [verbinding.md](verbinding.md):
 | `matrix`: links staat geen 1 | `MATRIX_MODULES` of de volgorde van de prints klopt niet |
 | Willekeurige leds | GND naar ledprint 1, kortere draden, controleer U1 |
 | Start steeds opnieuw | voeding te zwak of draden te dun, zet de helderheid lager |
-| Scherm zwart | klopt `SCHERM`? Volgorde op de print: GND 3V3 SCL SDA |
+| Extern scherm blijft zwart | klopt de rij op de print? Bij zelf bedraden: `SCL` op pin 5, `SDA` op pin 6. Het logboek zegt bij het starten `extern scherm gevonden` |
+| Extern scherm: sneeuw of een rare rand | zet `SCHERM_EXTERN` op `2` (0,96 inch) of `3` (1,3 inch) |
 | Ingang reageert niet | staat `INUIT_1` of `INUIT_2` op `3`? |

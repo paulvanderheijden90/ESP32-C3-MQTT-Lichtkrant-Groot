@@ -16,4 +16,6 @@ Groep,Plek,Aantal,Onderdeel,Prijs,TinyTronics
 3. Per set of zakje,Alle pinnen,2,Male header 40 pins,niet nagekeken,https://www.tinytronics.nl/en/cables-and-connectors/connectors/pin-headers/male/40-pins-header-male
 3. Per set of zakje,JP1,1,Jumpers 2.54 mm - 10 stuks,"€ 0,50",https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/2p-jumper-met-inkeping-10-stuks
 4. Alleen als je het nog niet hebt,ESP plek B,1,ESP32-C3 SuperMini Plus met headers,niet nagekeken,https://www.tinytronics.nl/nl/development-boards/microcontroller-boards/met-wi-fi/esp32-c3-supermini-plus-development-board-met-gesoldeerde-headers
-4. Alleen als je het nog niet hebt,OLED EXTERN,1,OLED 0.96 inch wit (SSD1306),niet nagekeken,https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c
+4. Alleen als je het nog niet hebt,SCHERM,1,"Female header 4 pins (of een langere op maat knippen), als je scherm direct op de print komt",niet nagekeken,
+4. Alleen als je het nog niet hebt,SCHERM,1,"OLED 1,3 inch (SH1106, I²C, 4 pinnen)",niet nagekeken,
+4. Alleen als je het nog niet hebt,SCHERM,1,"of: OLED 0.96 inch wit (SSD1306), zet dan SCHERM_EXTERN op 2",niet nagekeken,https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c
