@@ -30,7 +30,6 @@
 #define KRANT_KLOK  5            // klok op de laatste 5 blokken
 #define KRANT_MAX   (60 * 5)
 
-GETAL(scherm,     SCHERM,           0, 3)
 GETAL(modules,    MATRIX_MODULES,   5, 60)
 GETAL(indeling,   MATRIX_INDELING,  0, 10)
 GETAL(helder,     MATRIX_HELDER,    1, 10)
