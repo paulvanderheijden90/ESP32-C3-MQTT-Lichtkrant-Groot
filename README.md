@@ -13,6 +13,7 @@ Grote P2000-lichtkrant met ledprints TS-A20666 op een ESP32-C3. Krijgt de meldin
 | Wat | Waar |
 | --- | --- |
 | Verbinding: wifi, MQTT, ntfy, leds en storingen | [docs/verbinding.md](docs/verbinding.md) |
+| Berichten: voorbeelden van alles wat je kunt sturen | [docs/berichten.md](docs/berichten.md) |
 | Product: aansluiten, instellen en opdrachten | [docs/product.md](docs/product.md) |
 | Print v1.0: solderen en bestellen | [print/](print/README.md) en [bestellijst](print/BESTELLIJST.md) |
 | 3D-geprinte voorkant | [voorkant/](voorkant/README.md) |
