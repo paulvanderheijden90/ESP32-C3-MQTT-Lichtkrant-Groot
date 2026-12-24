@@ -23,7 +23,7 @@ Grote P2000-lichtkrant met ledprints TS-A20666 op een ESP32-C3. Krijgt de meldin
 ## Installeren
 
 1. Installeer in de Arduino IDE **esp32** van Espressif, versie 3.3 of hoger. Kies het bord *ESP32C3 Dev Module*.
-2. Zet **USB CDC On Boot** op *Enabled*. **Partition Scheme** mag op *Huge APP*: de map heeft een eigen indeling (`partitions.csv`) met ruimte voor updates.
+2. Zet **USB CDC On Boot** op *Enabled*. Zet **Partition Scheme** op *Huge APP (3MB No OTA/1MB SPIFFS)*, anders krijg je de fout `Sketch too big`. Updates via wifi blijven werken: de map heeft een eigen indeling (`partitions.csv`).
 3. Installeer de bibliotheken **WebSockets** (Markus Sattler), **ArduinoJson** (7), **U8g2** en **PubSubClient** (Nick O'Leary).
 4. Kopieer `lichtkrant_groot/geheim.example.h` naar `lichtkrant_groot/geheim.h` en vul de regels met `<<<` in: wifi, logins, ntfy-kanaal en een eigen naam bij `APPARAAT`. Kijk daarna of `config.h` klopt voor dit bordje.
 5. Haal eerst jumper JP1 van de print, of zonder print de 5V van de ESP los. Steek dan pas de USB-kabel in.
