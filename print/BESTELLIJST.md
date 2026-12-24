@@ -45,8 +45,8 @@ Zit er meer in dan je voor één print nodig hebt. Heb je het al, dan hoef je di
 | --- | --- | --- | --- | --- | --- |
 | ☐ | ESP plek B | 1 | ESP32-C3 SuperMini Plus met headers | niet nagekeken | [link](<https://www.tinytronics.nl/nl/development-boards/microcontroller-boards/met-wi-fi/esp32-c3-supermini-plus-development-board-met-gesoldeerde-headers>) |
 | ☐ | SCHERM | 1 | Female header 4 pins (of een langere op maat knippen), als je scherm direct op de print komt | niet nagekeken |  |
-| ☐ | SCHERM | 1 | OLED 1,3 inch (SH1106, I²C, 4 pinnen) | niet nagekeken |  |
-| ☐ | SCHERM | 1 | of: OLED 0.96 inch wit (SSD1306), zet dan `SCHERM_EXTERN` op 2 | niet nagekeken | [link](<https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c>) |
+| ☐ | SCHERM | 1 | OLED 0,96 inch wit (SSD1306, I²C, 4 pinnen) | niet nagekeken | [link](<https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-128*64-pixels-wit-i2c>) |
+| ☐ | SCHERM | 1 | of: OLED 1,3 inch (SH1106), zet dan `SCHERM_EXTERN` op 3 | niet nagekeken |  |
 
 ## Let op
 
