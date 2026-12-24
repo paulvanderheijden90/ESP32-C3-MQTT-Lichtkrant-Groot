@@ -108,6 +108,6 @@ Naast die in [verbinding.md](verbinding.md):
 | `matrix`: links staat geen 1 | `MATRIX_MODULES` of de volgorde van de prints klopt niet |
 | Willekeurige leds | GND naar ledprint 1, kortere draden, controleer U1 |
 | Start steeds opnieuw | voeding te zwak of draden te dun, zet de helderheid lager |
-| Extern scherm blijft zwart | klopt de rij op de print? Bij zelf bedraden: `SCL` op pin 5, `SDA` op pin 6. Het logboek zegt bij het starten `extern scherm gevonden` |
+| Extern scherm blijft zwart | staat er `GND VCC SCL SDA` op het scherm? Bij zelf bedraden: `SCL` op pin 5, `SDA` op pin 6. Het logboek zegt bij het starten `extern scherm gevonden` |
 | Extern scherm: sneeuw of een rare rand | zet `SCHERM_EXTERN` op `2` (0,96 inch) of `3` (1,3 inch) |
 | Ingang reageert niet | staat `INUIT_1` of `INUIT_2` op `3`? |
