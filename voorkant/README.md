@@ -1,68 +1,79 @@
 # Voorkant
 
-Zwarte voorplaat om te 3D-printen. De rest valt in het gat in de plank. De ledprints, de 2 leds en de LDR klikken er van achter in. Van voren ligt er een rode plaat plexiglas van 4 mm in, gelijk met de voorkant.
+Zwarte voorplaat om te 3D-printen, voor in een gat in de plank. De ledprints klikken er van achter in. De 2 leds en de LDR steek je er van achter in. Van voren ligt er een rode plaat plexiglas van 4 mm in, gelijk met de voorkant.
 
-![Voorkant](img/voorkant.png)
+![Voorkant voor 20 schermen](img/voorkant.png)
 
-**Print eerst `stl/proefstuk.stl` en pas een ledprint.** Het proefstuk is een uiteinde van de echte voorkant met 2 blokken. Je past er de klik, de afstand tussen de blokken, de 2 leds, de LDR en het plexiglas mee.
+## Maten
 
-![Proefstuk](img/proefstuk.png)
-
-Zo test je het:
-
-1. Druk de leds en de LDR van achter in hun houder. De LDR hoort in het grootste gat.
-2. Leg een stukje plexiglas van 4 mm van voren in de opening.
-3. Klik van achter de 2 blokken aan de `STR_OUT`-kant van een ledprint erin, met de 4094-chips boven. Aan de open kant hoort het zwarte randje tussen blok 2 en 3 te vallen.
-
-Op de echte voorkant zit de LDR aan de andere kant dan de leds.
-
-Deze maten zijn nagemeten: de print (226 × 87 mm), de blokken (53 × 38 mm), de diepte (13 mm) en de afstand van de bovenkant van de print tot een blok (15 mm). Deze twee zijn geschat:
-
-| In `voorkant.scad` | Nu | Wat je meet |
+| | 5 schermen (1 ledprint) | 20 schermen (4 ledprints) |
 | --- | --- | --- |
-| `steek` | 45,72 mm | van het begin van een blok tot het begin van het volgende |
-| `print_dik` | 1,6 mm | dikte van de groene print |
+| Buitenmaat | 302,6 × 125 mm | 988,4 × 125 mm |
+| **Gat in de plank** | **280 × 102 mm** | **966 × 102 mm** |
+| **Plexiglas, 4 mm dik** | **234 × 61 mm** | **920 × 61 mm** |
+| Uitsteek voor de plank | 5,7 mm | 5,7 mm |
+| Schroeven en dopjes | 10 | 30 |
 
-Klopt er iets niet, pas het dan aan in [OpenSCAD](https://openscad.org), kies bij `deel` het onderdeel en maak een nieuwe STL.
-
-## Maten voor 20 blokken (4 ledprints)
-
-| | |
-| --- | --- |
-| Buitenmaat voorplaat | 988,4 × 125 mm |
-| **Gat in de plank** | **966 × 102 mm** |
-| Uitsteek voor de plank | 5,7 mm |
-| **Plaat plexiglas** | **920 × 61 × 4 mm** |
-
-Zaag het gat pas als het proefstuk past: andere maten geven een ander gat. OpenSCAD toont de juiste maten onderaan het scherm.
+Leg de delen eerst tegen elkaar en meet de opening na. Zaag en bestel daarna pas.
 
 ## Printen
 
-| Bestand | Aantal | Wat | Maat |
-| --- | --- | --- | --- |
-| `stl/proefstuk.stl` | 1 | 2 blokken met klik, 2 leds en LDR, om te passen | 129 × 125 × 23 mm |
-| `stl/links.stl` | 1 | 2 blokken met de LDR | 129 × 125 × 23 mm |
-| `stl/midden.stl` | 5 | 3 blokken | 137 × 125 × 23 mm |
-| `stl/rechts.stl` | 1 | 3 blokken met de 2 leds | 175 × 125 × 23 mm |
+De bestanden zijn klaar voor een bed van 256 × 256 mm. Zet skirt en brim uit: een bed is tot 252 mm diep. De dopjes liggen er al bij.
 
-Zwart PETG, 0,2 mm, 4 wanden, voorkant op het bed. **Zet support aan, alleen vanaf het bed.** Dat is nodig onder de rand waar het plexiglas op komt te liggen. Alles past op een bed van 180 × 180 mm. PLA kan ook, maar de lipjes breken dan sneller.
+**5 schermen:** print `stl/5-schermen/alles-in-1.stl`, 1 keer.
+
+**20 schermen:** print deze 4 bedden, elk 1 keer.
+
+| Bestand | Wat |
+| --- | --- |
+| `stl/20-schermen/bed-1.stl` | deel 1 (met de 2 leds), deel 7 (met de LDR) en 10 dopjes |
+| `stl/20-schermen/bed-2.stl` | deel 2, deel 3 en 10 dopjes |
+| `stl/20-schermen/bed-3.stl` | deel 4, deel 5 en 10 dopjes |
+| `stl/20-schermen/bed-4.stl` | deel 6 |
+
+Op bed 1, 2 en 3 ligt het laagste nummer vooraan. Schrijf de nummers meteen achterop: de delen lijken op elkaar, maar zijn niet gelijk.
+
+Kleiner bed? In de map `los/` staat elk deel apart, dat past op 180 × 180 mm. Losse dopjes staan in `stl/dopjes.stl` (10 stuks).
+
+![Bed 1 voor 20 schermen](img/bed-1.png)
+
+## Instellingen
+
+Zwart PETG, 0,2 mm, 4 wanden, voorkant op het bed. **Zet support aan, alleen vanaf het bed.** Dat is nodig onder de rand waar het plexiglas op ligt. Haal ook het support uit de schroefgaten. PLA kan, maar de clips breken dan sneller.
+
+## Witte tekst
+
+Onder het scherm staat BRANDWEER STEENBERGEN, 0,6 mm diep.
+
+- **Printer met 1 kleur:** vul de letters met witte verf en veeg de voorkant schoon.
+- **Printer met 2 kleuren:** laad het `wit`-bestand samen met het deel als één object en zet het op wit. Bij 5 schermen is dat `alles-in-1-wit.stl`. Bij 20 schermen zijn dat `bed-2-wit.stl` en `bed-3-wit.stl`; op bed 1 en 4 staan geen letters.
+
+Andere tekst: verander `tekst` in `voorkant.scad`. Geen tekst: zet `tekst` op `""`.
 
 ## In elkaar zetten
 
-1. Leg de delen met de voorkant naar beneden tegen elkaar: rechts, 5 × midden, links. Van achter gezien zit rechts dus links.
-2. Klik de 4 ledprints erin, met de 4094-chips aan de bovenkant. De prints lopen over de naden heen en houden de delen bij elkaar.
-3. Druk de leds (3 mm) en de LDR in hun houder. Zit er een los, gebruik dan een drupje lijm.
-4. Schuif het geheel in het gat en schroef het van voren vast met schroeven van 3 mm met platte kop.
-5. Leg de plaat plexiglas er als laatste in. Plak hem vast met een paar stukjes dun dubbelzijdig tape van 3 mm breed op de rand. Geen secondelijm: die maakt plexiglas wit.
+![Achterkant voor 5 schermen](img/5-schermen.png)
 
-## Plexiglas
+1. Leg de delen met de voorkant naar beneden tegen elkaar, op nummer. Van achter gezien zit deel 1 links.
+2. **Leds (5 mm):** duw ze van achter in de 2 ronde gaten, tot ze niet verder gaan. De led steekt niet uit. Aan de voorkant zie je een gat van 3 mm.
+3. **LDR:** duw hem van achter in het ovale gat aan de andere kant. De platte kanten van de LDR horen boven en onder. De LDR kijkt naar voren, de pootjes naar achter.
+4. **Ledprints:** de 4094-chips aan de onderkant. De eerste print, met de draden naar de ESP, zit van achter gezien links, bij de 2 leds. Zet de bovenrand onder de clips en druk dan de onderkant vast, clip voor clip. Eruit: duw de clips onder naar buiten en kantel de print omhoog.
+5. Schuif het geheel in het gat en schroef het vast met schroeven van 3 mm met platte kop (kop hoogstens 6,6 mm). Druk de dopjes erin, gladde kant naar voren.
+6. Leg het plexiglas er als laatste in, met een paar stukjes dun dubbelzijdig tape van 3 mm breed op de rand. Geen secondelijm: die maakt plexiglas wit.
 
-Laat de plaat zagen op **920 × 61 mm**, 4 mm dik. De opening is 1,2 mm langer en 0,8 mm hoger. Meet de opening na als alle delen aan elkaar zitten, vóór je de plaat bestelt.
+Zet in `config.h` `MATRIX_OMGEKEERD` op `1`, want de prints zitten met de chips onder. Zet `MATRIX_MODULES` op het aantal schermen: `5` of `20`.
 
-Achter het plexiglas zie je een lange opening. Bij elke naad zit een zwarte verbinding van 5 mm breed. Die valt tussen twee blokken en houdt de delen heel. Is de tekst te donker, zet dan de helderheid hoger met de opdracht `helder 9`.
+![Doorsnede met de clips](img/klik.png)
 
-Andere plaat? Pas `ruit`, `ruit_l` en `ruit_h` aan. Met `ruit = 0` krijg je weer losse vensters zonder plaat.
+## Aanpassen
 
-![Achterkant](img/achterkant.png)
+Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 20) en `deel` (`1` t/m `7` of `bed1` t/m `bed4`), en maak een nieuwe STL. Met `deel = "controle"` zie je of er iets botst: het beeld moet leeg zijn.
 
-Andere leds? Zet `led_d` op 5. Meer of minder prints? Zet `blokken` op 5, 10, 15 en zo verder.
+| Klopt niet | Verander |
+| --- | --- |
+| Led te strak of te los | `led_klem`, nu 0,05 mm per kant |
+| LDR te strak of te los | `ldr_klem`, nu 0,1 mm per kant |
+| Dopje te los of te strak | `dop_klem`, nu 0,1 mm |
+| Clips te zwaar of te licht | `klik_haak`, nu 1,6 mm |
+
+Nagemeten: ledprint 226 × 87 × 1,6 mm, scherm 53 × 38 mm, 45,72 mm van scherm tot scherm, 13 mm van de voorkant van een scherm tot de print, 19 mm van scherm tot rand aan de chipkant en 14 mm aan de andere kant.
