@@ -101,7 +101,7 @@ Ledprint 1 krijgt GND twee keer, en dat hoort zo. De dikke draad van `P1` is voo
 | `CP_OUT` | klok in (pin 3 van IC12) |
 | `D_OUT` | data in (pin 2 van IC12) |
 
-En zo verder naar print 3 en 4. De eerste print hangt links, als je ervoor staat met de 4094-chips boven.
+En zo verder naar print 3 en 4. In de [voorkant](../voorkant/README.md) zitten de 4094-chips onder. Van voren gezien hangt de eerste print dan rechts, van achter gezien links. Zet daarbij `MATRIX_OMGEKEERD` op `1`.
 
 ## Extern scherm
 

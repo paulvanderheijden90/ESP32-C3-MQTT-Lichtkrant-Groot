@@ -24,7 +24,7 @@ Je hebt het voor deze print nog een keer nodig. Bestel het, behalve als je er ee
 | ☐ | Q2 | 1 | NPN-transistor SS8050 | € 0,20 | [link](<https://www.tinytronics.nl/en/switches/transistors-and-mosfets/transistors/npn-transistor-ss8050>) |
 | ☐ | J1 + J2 (plek A) of J12 + J13 (plek B) | 2 | Female header 8 pins | € 0,22 per stuk | [link](<https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/8-pins-header-female>) |
 | ☐ | LDR | 1 | Lichtsensor GL5528 | niet nagekeken | [link](<https://www.tinytronics.nl/nl/sensoren/optisch/licht-en-kleur/gl5528-ldr-lichtgevoelige-weerstand>) |
-| ☐ | LED 1 LED 2 | 2 | Led 3 mm geel (andere kleur mag ook) | € 0,10 per stuk | [link](<https://www.tinytronics.nl/en/components/leds/leds/yellow-led-3mm-diffused>) |
+| ☐ | LED 1 LED 2 | 2 | Led 5 mm geel (andere kleur mag ook) | niet nagekeken | |
 
 ## 3. Per set of zakje
 
@@ -71,7 +71,7 @@ De grote lichtkrant en de kleine P2000-print gebruiken grotendeels dezelfde onde
 | Relais, schroefklem, BC557, SS8050, LDR | 4 van elk |
 | Female header 8 pins | 8 |
 | Male header 40 pins | 5 |
-| Led 3 mm | 8 |
+| Led 5 mm | 8 |
 | Weerstandset | 2 (met 1 set heb je precies genoeg 10k) |
 | Diodeset, elco 5 stuks, 100 nF 10 stuks, jumpers | 1 van elk |
 | 74AHCT125, IC-voet, voeding | 1 per grote lichtkrant |
