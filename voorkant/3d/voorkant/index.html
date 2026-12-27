@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<title>Lichtkrant voorkant in 3D</title>
+<meta name="claude:search" content="3D-kijker van de geprinte voorkant van een P2000-lichtkrant. Draai het model met je vinger of muis, zoom in, haal het uit elkaar en zet ledprints, plexiglas en dopjes aan of uit. Onder het scherm staat witte tekst. Versie voor 5 en 20 schermen.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dfe3e6,#1d2226);--ink:light-dark(#14181b,#f1f3f4);--vlak:light-dark(#fff,#2b3238);--rand:light-dark(#8b959c,#66727b);--aan:#b3261e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{flex:1;position:relative;min-height:0}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-3px}
+h1{position:absolute;left:16px;top:12px;margin:0;font-size:20px;line-height:1.2;pointer-events:none;background:var(--bg);padding:6px 10px;border-radius:6px;margin-left:-10px}
+h1 small{display:block;font-size:14px;font-weight:400;margin-top:3px}
+#fout{position:absolute;inset:40% 24px auto;text-align:center}
+</style>
+<main><canvas id="beeld" tabindex="0" aria-label="3D-model van de voorkant. Draai met de pijltjestoetsen, zoom met plus en min."></canvas>
+<h1>Voorkant lichtkrant<small id="maat">302,6 × 125 mm</small></h1><p id="fout">Model laden…</p></main>
+<style>
+nav{padding:10px 12px 14px;display:grid;gap:8px;width:100%;max-width:640px;margin:0 auto}
+nav div{display:flex;gap:8px}
+button{flex:1;min-height:44px;padding:4px 6px;border:1px solid var(--rand);border-radius:6px;background:var(--vlak);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+button[aria-pressed=true]{background:var(--aan);border-color:var(--aan);color:#fff}
+button:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+label{display:flex;align-items:center;gap:12px;font-size:15px;min-height:44px;white-space:nowrap}
+input{flex:1;accent-color:var(--aan);height:44px}
+</style>
+<nav>
+<div role="group" aria-label="Kijkrichting"><button data-kijk="voor">Voor</button><button data-kijk="achter">Achter</button><button data-kijk="clip">Clip</button><button data-kijk="tekst">Tekst</button></div>
+<div role="group" aria-label="Onderdelen"><button data-toon="print" aria-pressed="true">Ledprint</button><button data-toon="ruit" aria-pressed="true">Plexiglas</button><button data-toon="dop" aria-pressed="false">Dopjes</button></div>
+<div role="group" aria-label="Welk ontwerp"><button data-n="5" aria-pressed="true">5 schermen</button><button data-n="20" aria-pressed="false">20 schermen</button><button data-n="0" aria-pressed="false">Proefstuk</button></div>
+<label for="uit">Uit elkaar<input type="range" id="uit" min="0" max="100" value="0"></label>
+</nav>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="delen.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s), fout=$('#fout');
+try{
+// maten uit voorkant.scad
+const STEEK=45.72, BB=38.1, BH=53.3, PH=87, YO=PH-14.2-BH, PLAAT=5.7, DIEP=13, ZP=PLAAT+DIEP, X0=-37, Y0=-19, Y1=106;
+const naad=i=>i*3*STEEK;
+const canvas=$('#beeld'), r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+r.setPixelRatio(Math.min(devicePixelRatio||1,2));
+r.outputEncoding=THREE.sRGBEncoding;
+const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(35,1,5,6000), ctl=new THREE.OrbitControls(cam,canvas);
+ctl.minDistance=40; ctl.maxDistance=4000; ctl.addEventListener('change',()=>teken());
+scene.add(new THREE.HemisphereLight(0xffffff,0x59626a,.75));
+for(const [x,y,z,k] of [[300,500,600,.65],[-400,300,-600,.65],[0,-500,200,.2]]){const l=new THREE.DirectionalLight(0xffffff,k);l.position.set(x,y,z);scene.add(l)}
+const kl=c=>new THREE.Color(c).convertSRGBToLinear();
+const stof=(c,o={})=>new THREE.MeshStandardMaterial({color:kl(c),roughness:.7,metalness:0,...o});
+const zwart=stof(0x434a50,{flatShading:true,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1}), lijn=new THREE.LineBasicMaterial({color:kl(0xb9c3ca),transparent:true,opacity:.55});
+const wit=new THREE.MeshBasicMaterial({color:0xffffff}), groen=stof(0x1a7a44), blok=stof(0x121416), led0=stof(0x7d8388), led1=new THREE.MeshBasicMaterial({color:kl(0xff3426)}), soldeer=stof(0xe8b13a), rood=stof(0xe01b1b,{transparent:true,opacity:.35,depthWrite:false}), dopm=stof(0x5d666d);
+const lees=(s,T)=>new T(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer), vormen={};
+function vorm(n){
+  if(vormen[n])return vormen[n];
+  const p=lees(DELEN[n].v,Int16Array), g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.BufferAttribute(Float32Array.from(p,v=>v/100),3));
+  g.setIndex(new THREE.BufferAttribute(lees(DELEN[n].i,Uint16Array),1));
+  g.computeVertexNormals();
+  return vormen[n]={g,e:new THREE.EdgesGeometry(g,30)};
+}
+// 5x7-letters voor op de schermen, elke rij van links naar rechts
+const L={P:'11110 10001 10001 11110 10000 10000 10000',2:'01110 10001 00001 00010 00100 01000 11111',0:'01110 10001 10011 10101 11001 10001 01110',T:'11111 00100 00100 00100 00100 00100 00100',E:'11111 10000 10000 11110 10000 10000 11111',S:'01111 10000 10000 01110 00001 00001 11110',' ':'00000 00000 00000 00000 00000 00000 00000'};
+const toon={print:true,ruit:true,dop:false}; let n=5, B, model, laag={};
+function doos(b,h,d,m,x,y,z,g){const q=new THREE.Mesh(new THREE.BoxGeometry(b,h,d),m);q.position.set(x+b/2,y+h/2,z+d/2);g.add(q);return q}
+function bouw(){
+  if(model){scene.remove(model);model.traverse(o=>{if(o.geometry&&!o.userData.vast)o.geometry.dispose()})}
+  B=n*STEEK; model=new THREE.Group(); laag={plaat:new THREE.Group(),print:new THREE.Group(),ruit:new THREE.Group(),dop:new THREE.Group()};
+  if(!n)return proef();
+  const lijst=Array.from({length:n===5?2:7},(_,i)=>n+'-'+(i+1));
+  lijst.forEach((d,i)=>{const v=vorm(d), m=new THREE.Mesh(v.g,zwart), e=new THREE.LineSegments(v.e,lijn);
+    const w=DELEN[n+'-w'+(i+1)]&&new THREE.Mesh(vorm(n+'-w'+(i+1)).g,wit);
+    for(const o of w?[m,e,w]:[m,e]){o.position.x=i?naad(i):X0;o.userData.vast=1;laag.plaat.add(o)}});
+  for(let p=0;p<n/5;p++){
+    const x=p*5*STEEK; doos(226,PH,1.6,groen,x+.5,0,ZP,laag.print);
+    for(const q of[19.5,23.3,27.4,32.1,35.9]){const s=new THREE.Mesh(new THREE.SphereGeometry(1.4,14,8),soldeer);s.position.set(x+q,3.7,ZP+1.6);s.scale.z=.7;laag.print.add(s)}
+  }
+  const tekst=(n===5?'P2000':'P2000 TEST P2000 TEST').slice(0,n), aan=[], uit=[];
+  for(let i=0;i<n;i++){
+    const x=i*STEEK+(STEEK-BB)/2; doos(BB,BH,DIEP,blok,x,YO,PLAAT+.05,laag.print);
+    const rij=(L[tekst[n-1-i]]||L[' ']).split(' ');
+    for(let k=0;k<5;k++)for(let q=0;q<7;q++)(rij[q][k]==='1'?aan:uit).push([x+BB/2+(2-k)*7.62,YO+BH/2+(3-q)*7.62,PLAAT-.05]);
+  }
+  for(const [l,m] of[[aan,led1],[uit,led0]]){
+    const g=new THREE.CircleGeometry(2.5,20);g.rotateY(Math.PI);const im=new THREE.InstancedMesh(g,m,l.length), t=new THREE.Matrix4();
+    l.forEach((p,i)=>im.setMatrixAt(i,t.makeTranslation(...p)));im.frustumCulled=false;laag.print.add(im);
+  }
+  doos(Math.floor(B+5.6),61,4,rood,B/2-Math.floor(B+5.6)/2,YO+BH/2-30.5,.05,laag.ruit);
+  const sp=(5*STEEK+62)/4, sx=[0,1,2].map(k=>X0+6+k*sp).concat([B+31-sp,B+31]);
+  if(n===20)for(let i=1;i<6;i++)sx.push(naad(i)+47.8,naad(i)+47.8+1.5*STEEK);
+  for(const x of sx)for(const y of[Y0+6,Y1-6]){const c=new THREE.Mesh(new THREE.CylinderGeometry(3.9,3.9,2,32),dopm);c.rotation.x=Math.PI/2;c.position.set(x,y,1.02);laag.dop.add(c)}
+  for(const k in laag)model.add(laag[k]);
+  model.rotation.y=Math.PI; model.position.set(B/2,-(Y0+Y1)/2,8);   // voorkant naar je toe
+  scene.add(model); stand();
+  $('#maat').textContent=(n===5?'302,6':'988,4')+' × 125 mm';
+}
+function proef(){   // de 2 proefstukken, van -30..24 opgeschoven naar 0..54
+  B=54; laag.deel2=new THREE.Group(); laag.wit=new THREE.Group();
+  for(const [d,g,m] of[['p-1',laag.plaat,zwart],['p-2',laag.deel2,zwart],['p-w1',laag.wit,wit],['p-w2',laag.wit,wit]]){
+    const v=vorm(d), o=[new THREE.Mesh(v.g,m)]; if(m===zwart)o.push(new THREE.LineSegments(v.e,lijn)); for(const q of o){q.userData.vast=1;g.add(q)}}
+  doos(62,PH,1.6,groen,-4,0,ZP,laag.print);
+  for(const k in laag)model.add(laag[k]);
+  model.rotation.y=Math.PI; model.position.set(B/2,-(Y0+Y1)/2,8); scene.add(model); stand();
+  $('#maat').textContent='Proefstuk, 54 × 103 mm';
+}
+function stand(){
+  const u=$('#uit').value/100;
+  laag.print.position.z=u*70; laag.ruit.position.z=-u*45; laag.dop.position.z=-u*25;
+  if(laag.deel2){laag.deel2.position.z=u*30; laag.wit.position.z=-u*25}
+  for(const k in toon)laag[k].visible=toon[k]; teken();
+}
+const punt=(x,y,z)=>new THREE.Vector3(B/2-x,y-(Y0+Y1)/2,8-z);
+let nu='voor';
+function kijk(w){
+  nu=w; const s=Math.tan(cam.fov*Math.PI/360), b=B+74, past=(br,h)=>Math.max(h/2/s,br/2/s/cam.aspect)*1.12;
+  let d,v,t=new THREE.Vector3();
+  if(w==='voor'){d=past(b,135);v=[.28,.22,1]}
+  if(w==='achter'){d=past(b,135);v=[-.3,.5,-1]}
+  if(w==='clip'){t=punt(n?22:12,2,17);d=past(56,40);v=[-.75,.75,-.75]}
+  if(w==='tekst'){t=punt(B/2,5,0);d=past(n?170:64,40);v=[.12,.1,1]}
+  ctl.target.copy(t); cam.position.copy(t).add(new THREE.Vector3(...v).normalize().multiplyScalar(d)); ctl.update(); teken();
+}
+let wacht=0; function teken(){if(!wacht)wacht=requestAnimationFrame(()=>{wacht=0;r.render(scene,cam)})}
+let eerste=true, zelf=false; ctl.addEventListener('start',()=>zelf=true);
+function maat(){const m=canvas.parentElement;if(!m.clientWidth||!m.clientHeight)return;r.setSize(m.clientWidth,m.clientHeight,false);cam.aspect=m.clientWidth/m.clientHeight;cam.updateProjectionMatrix();if(eerste||!zelf)kijk(nu);eerste=false;r.render(scene,cam)}
+bouw(); new ResizeObserver(maat).observe(canvas.parentElement); maat();
+$$('[data-kijk]').forEach(b=>b.onclick=()=>{zelf=false;if(b.dataset.kijk==='clip'){$('#uit').value=0;stand()}kijk(b.dataset.kijk)});
+$$('[data-toon]').forEach(b=>b.onclick=()=>{const k=b.dataset.toon;toon[k]=!toon[k];b.setAttribute('aria-pressed',toon[k]);stand()});
+$$('[data-n]').forEach(b=>b.onclick=()=>{n=+b.dataset.n;$$('[data-n]').forEach(q=>q.setAttribute('aria-pressed',q===b));bouw();zelf=false;kijk(nu)});
+$('#uit').oninput=stand;
+canvas.addEventListener('keydown',e=>{
+  const s=new THREE.Spherical().setFromVector3(cam.position.clone().sub(ctl.target)), k=e.key;
+  if(k==='ArrowLeft')s.theta-=.15;else if(k==='ArrowRight')s.theta+=.15;else if(k==='ArrowUp')s.phi-=.15;else if(k==='ArrowDown')s.phi+=.15;else if(k==='+'||k==='=')s.radius*=.88;else if(k==='-')s.radius*=1.14;else return;
+  e.preventDefault();s.makeSafe();zelf=true;cam.position.copy(ctl.target).add(new THREE.Vector3().setFromSpherical(s));ctl.update();teken();
+});
+fout.remove();
+}catch(e){console.error(e);fout.textContent='Het 3D-beeld kan hier niet geladen worden. Probeer een andere browser of kijk of je internet hebt.'}
+}
+</script></body></html>

@@ -4,6 +4,11 @@ Zwarte voorplaat om te 3D-printen, voor in een gat in de plank. De ledprints kli
 
 ![Voorkant voor 20 schermen](img/voorkant.png)
 
+**In 3D bekijken:** download de map `3d/voorkant` of `3d/proefstuk` en open `index.html` in je browser (internet nodig). Je kunt het model draaien, inzoomen en uit elkaar halen.
+
+- Render van de voorkant: [render-voorkant.png](img/render-voorkant.png)
+- Render van het proefstuk, stap voor stap: [render-proefstuk.png](img/render-proefstuk.png)
+
 ## Maten
 
 | | 5 schermen (1 ledprint) | 20 schermen (4 ledprints) |
