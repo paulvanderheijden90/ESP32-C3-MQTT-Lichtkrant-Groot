@@ -20,6 +20,10 @@ Leg de delen eerst tegen elkaar en meet de opening na. Zaag en bestel daarna pas
 
 De bestanden zijn klaar voor een bed van 256 × 256 mm. Zet skirt en brim uit: een bed is tot 252 mm diep. De dopjes liggen er al bij.
 
+**Eerst testen:** print `stl/proefstuk.stl`, 1 keer, 24 × 103 mm, zonder support. Dat is een strook met 1 clipje onder en 1 boven. De kant met de 2 ribbels is de onderkant, daar hoort de kant van de ledprint met de 4094-chips. Klik de ledprint er een paar keer in en uit.
+
+![Proefstuk](img/proefstuk.png)
+
 **5 schermen:** print `stl/5-schermen/alles-in-1.stl`, 1 keer.
 
 **20 schermen:** print deze 4 bedden, elk 1 keer.
@@ -57,7 +61,7 @@ Andere tekst: verander `tekst` in `voorkant.scad`. Geen tekst: zet `tekst` op `"
 1. Leg de delen met de voorkant naar beneden tegen elkaar, op nummer. Van achter gezien zit deel 1 links.
 2. **Leds (5 mm):** duw ze van achter in de 2 ronde gaten, tot ze niet verder gaan. De led steekt niet uit. Aan de voorkant zie je een gat van 3 mm.
 3. **LDR:** duw hem van achter in het ovale gat aan de andere kant. De platte kanten van de LDR horen boven en onder. De LDR kijkt naar voren, de pootjes naar achter.
-4. **Ledprints:** de 4094-chips aan de onderkant. De eerste print, met de draden naar de ESP, zit van achter gezien links, bij de 2 leds. Zet de bovenrand onder de clips en druk dan de onderkant vast, clip voor clip. Eruit: duw de clips onder naar buiten en kantel de print omhoog.
+4. **Ledprints:** de 4094-chips aan de onderkant. De eerste print, met de draden naar de ESP, zit van achter gezien links, bij de 2 leds. Zet de bovenrand onder de clips en druk dan de onderkant vast, clip voor clip. Onderaan rust de print op de ribbels naast de clips, die dragen het gewicht. Eruit: duw de clips onder naar buiten en kantel de print omhoog.
 5. Schuif het geheel in het gat en schroef het vast met schroeven van 3 mm met platte kop (kop hoogstens 6,6 mm). Druk de dopjes erin, gladde kant naar voren.
 6. Leg het plexiglas er als laatste in, met een paar stukjes dun dubbelzijdig tape van 3 mm breed op de rand. Geen secondelijm: die maakt plexiglas wit.
 
@@ -67,13 +71,15 @@ Zet in `config.h` `MATRIX_OMGEKEERD` op `1`, want de prints zitten met de chips 
 
 ## Aanpassen
 
-Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 20) en `deel` (`1` t/m `7` of `bed1` t/m `bed4`), en maak een nieuwe STL. Met `deel = "controle"` zie je of er iets botst: het beeld moet leeg zijn.
+Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 20) en `deel` (`1` t/m `7`, `bed1` t/m `bed4` of `proefstuk`), en maak een nieuwe STL. Met `deel = "controle"` zie je of er iets botst: het beeld moet leeg zijn.
 
 | Klopt niet | Verander |
 | --- | --- |
 | Led te strak of te los | `led_klem`, nu 0,05 mm per kant |
 | LDR te strak of te los | `ldr_klem`, nu 0,1 mm per kant |
 | Dopje te los of te strak | `dop_klem`, nu 0,1 mm |
-| Clips te zwaar of te licht | `klik_haak`, nu 1,6 mm |
+| Clips te zwaar of te licht | `klik_dik`, nu 1,6 mm (dunner = lichter) |
+| Print schiet los of gaat er niet in | `klik_haak`, nu 1,2 mm |
+| Print past niet tussen de ribbels en de bovenste clips | `ribbel_ruim`, nu 0,2 mm, altijd kleiner dan `klik_ruim` |
 
 Nagemeten: ledprint 226 × 87 × 1,6 mm, scherm 53 × 38 mm, 45,72 mm van scherm tot scherm, 13 mm van de voorkant van een scherm tot de print, 19 mm van scherm tot rand aan de chipkant en 14 mm aan de andere kant.

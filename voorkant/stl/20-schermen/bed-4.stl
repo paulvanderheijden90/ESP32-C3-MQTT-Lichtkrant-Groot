@@ -2326,15 +2326,15 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 2.7 14 5.7
-      vertex 2.9 19.3 5.7
+      vertex 3.5 18.7 5.7
       vertex 2.7 20.2 5.7
     endloop
   endfacet
-  facet normal 0 -0 1
+  facet normal 0 0 1
     outer loop
-      vertex 2.7 20.2 5.7
       vertex 4.21 39.3 5.7
       vertex 2.4 35.5 5.7
+      vertex 3.5 18.7 5.7
     endloop
   endfacet
   facet normal 0 0 1
@@ -2367,37 +2367,37 @@ solid OpenSCAD_Model
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 16.1 14.3 5.7
+      vertex 15.5 14.7032 5.7
       vertex 16.3 14 5.7
-      vertex 16.1 19.3 5.7
+      vertex 15.5 18.7 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 2.9 14.3 5.7
+      vertex 3.5 14.7032 5.7
       vertex 16.3 14 5.7
-      vertex 16.1 14.3 5.7
+      vertex 15.5 14.7032 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 2.9 14.3 5.7
+      vertex 3.5 14.7032 5.7
       vertex 2.7 14 5.7
       vertex 16.3 14 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 2.9 19.3 5.7
+      vertex 3.5 18.7 5.7
       vertex 2.7 14 5.7
-      vertex 2.9 14.3 5.7
+      vertex 3.5 14.7032 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 4.21 39.3 5.7
+      vertex 3.5 18.7 5.7
+      vertex 2.4 35.5 5.7
       vertex 2.7 20.2 5.7
-      vertex 2.9 19.3 5.7
     endloop
   endfacet
   facet normal 0 0 1
@@ -2438,7 +2438,7 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 16.3 20.2 5.7
-      vertex 16.1 19.3 5.7
+      vertex 15.5 18.7 5.7
       vertex 16.3 14 5.7
     endloop
   endfacet
@@ -2451,7 +2451,7 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 2.9 19.3 5.7
+      vertex 3.5 18.7 5.7
       vertex 16.3 20.2 5.7
       vertex 4.21 39.3 5.7
     endloop
@@ -2459,35 +2459,35 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 16.3 20.2 5.7
-      vertex 2.9 19.3 5.7
-      vertex 16.1 19.3 5.7
+      vertex 3.5 18.7 5.7
+      vertex 15.5 18.7 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 29.46 105.7 5.7
+      vertex 28.86 106.3 5.7
       vertex 29.66 111 5.7
-      vertex 29.46 110.7 5.7
+      vertex 28.86 110.297 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 29.66 111 5.7
-      vertex 16.26 110.7 5.7
-      vertex 29.46 110.7 5.7
+      vertex 16.86 110.297 5.7
+      vertex 28.86 110.297 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 16.26 110.7 5.7
+      vertex 16.86 110.297 5.7
       vertex 16.06 111 5.7
-      vertex 16.26 105.7 5.7
+      vertex 16.86 106.3 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
       vertex 16.06 111 5.7
-      vertex 16.26 110.7 5.7
+      vertex 16.86 110.297 5.7
       vertex 29.66 111 5.7
     endloop
   endfacet
@@ -2557,28 +2557,28 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 29.66 111 5.7
-      vertex 29.46 105.7 5.7
+      vertex 28.86 106.3 5.7
       vertex 29.66 104.5 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 16.26 105.7 5.7
+      vertex 16.86 106.3 5.7
       vertex 29.66 104.5 5.7
-      vertex 29.46 105.7 5.7
+      vertex 28.86 106.3 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 16.06 104.5 5.7
       vertex 29.66 104.5 5.7
-      vertex 16.26 105.7 5.7
+      vertex 16.86 106.3 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 16.06 104.5 5.7
-      vertex 16.26 105.7 5.7
+      vertex 16.86 106.3 5.7
       vertex 16.06 111 5.7
     endloop
   endfacet
@@ -2605,29 +2605,29 @@ solid OpenSCAD_Model
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 75.18 105.7 5.7
+      vertex 74.58 106.3 5.7
       vertex 75.38 111 5.7
-      vertex 75.18 110.7 5.7
+      vertex 74.58 110.297 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 75.38 111 5.7
-      vertex 61.98 110.7 5.7
-      vertex 75.18 110.7 5.7
+      vertex 62.58 110.297 5.7
+      vertex 74.58 110.297 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 61.98 110.7 5.7
+      vertex 62.58 110.297 5.7
       vertex 61.78 111 5.7
-      vertex 61.98 105.7 5.7
+      vertex 62.58 106.3 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
       vertex 61.78 111 5.7
-      vertex 61.98 110.7 5.7
+      vertex 62.58 110.297 5.7
       vertex 75.38 111 5.7
     endloop
   endfacet
@@ -2641,15 +2641,15 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 75.38 20.2 5.7
-      vertex 75.18 19.3 5.7
+      vertex 74.58 18.7 5.7
       vertex 75.38 14 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 75.38 20.2 5.7
-      vertex 61.98 19.3 5.7
-      vertex 75.18 19.3 5.7
+      vertex 62.58 18.7 5.7
+      vertex 74.58 18.7 5.7
     endloop
   endfacet
   facet normal 0 0 1
@@ -2662,7 +2662,7 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 61.78 14 5.7
-      vertex 61.98 19.3 5.7
+      vertex 62.58 18.7 5.7
       vertex 61.78 20.2 5.7
     endloop
   endfacet
@@ -2670,7 +2670,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 75.38 20.2 5.7
       vertex 61.78 20.2 5.7
-      vertex 61.98 19.3 5.7
+      vertex 62.58 18.7 5.7
     endloop
   endfacet
   facet normal -0 0 1
@@ -2809,28 +2809,28 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 75.38 111 5.7
-      vertex 75.18 105.7 5.7
+      vertex 74.58 106.3 5.7
       vertex 75.38 104.5 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 61.98 105.7 5.7
+      vertex 62.58 106.3 5.7
       vertex 75.38 104.5 5.7
-      vertex 75.18 105.7 5.7
+      vertex 74.58 106.3 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 61.78 104.5 5.7
       vertex 75.38 104.5 5.7
-      vertex 61.98 105.7 5.7
+      vertex 62.58 106.3 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 61.78 104.5 5.7
-      vertex 61.98 105.7 5.7
+      vertex 62.58 106.3 5.7
       vertex 61.78 111 5.7
     endloop
   endfacet
@@ -2857,57 +2857,57 @@ solid OpenSCAD_Model
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 75.18 14.3 5.7
+      vertex 74.58 14.7032 5.7
       vertex 75.38 14 5.7
-      vertex 75.18 19.3 5.7
+      vertex 74.58 18.7 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 61.98 14.3 5.7
+      vertex 62.58 14.7032 5.7
       vertex 75.38 14 5.7
-      vertex 75.18 14.3 5.7
+      vertex 74.58 14.7032 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 61.98 14.3 5.7
+      vertex 62.58 14.7032 5.7
       vertex 61.78 14 5.7
       vertex 75.38 14 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 61.98 19.3 5.7
+      vertex 62.58 18.7 5.7
       vertex 61.78 14 5.7
-      vertex 61.98 14.3 5.7
+      vertex 62.58 14.7032 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 120.9 105.7 5.7
+      vertex 120.3 106.3 5.7
       vertex 121.1 111 5.7
-      vertex 120.9 110.7 5.7
+      vertex 120.3 110.297 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 121.1 111 5.7
-      vertex 107.7 110.7 5.7
-      vertex 120.9 110.7 5.7
+      vertex 108.3 110.297 5.7
+      vertex 120.3 110.297 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 107.7 110.7 5.7
+      vertex 108.3 110.297 5.7
       vertex 107.5 111 5.7
-      vertex 107.7 105.7 5.7
+      vertex 108.3 106.3 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
       vertex 107.5 111 5.7
-      vertex 107.7 110.7 5.7
+      vertex 108.3 110.297 5.7
       vertex 121.1 111 5.7
     endloop
   endfacet
@@ -2921,15 +2921,15 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 121.1 20.2 5.7
-      vertex 120.9 19.3 5.7
+      vertex 120.3 18.7 5.7
       vertex 121.1 14 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 121.1 20.2 5.7
-      vertex 107.7 19.3 5.7
-      vertex 120.9 19.3 5.7
+      vertex 108.3 18.7 5.7
+      vertex 120.3 18.7 5.7
     endloop
   endfacet
   facet normal 0 0 1
@@ -2942,7 +2942,7 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 107.5 14 5.7
-      vertex 107.7 19.3 5.7
+      vertex 108.3 18.7 5.7
       vertex 107.5 20.2 5.7
     endloop
   endfacet
@@ -2950,7 +2950,7 @@ solid OpenSCAD_Model
     outer loop
       vertex 121.1 20.2 5.7
       vertex 107.5 20.2 5.7
-      vertex 107.7 19.3 5.7
+      vertex 108.3 18.7 5.7
     endloop
   endfacet
   facet normal -0 0 1
@@ -3068,28 +3068,28 @@ solid OpenSCAD_Model
   facet normal 0 0 1
     outer loop
       vertex 121.1 111 5.7
-      vertex 120.9 105.7 5.7
+      vertex 120.3 106.3 5.7
       vertex 121.1 104.5 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 107.7 105.7 5.7
+      vertex 108.3 106.3 5.7
       vertex 121.1 104.5 5.7
-      vertex 120.9 105.7 5.7
+      vertex 120.3 106.3 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 107.5 104.5 5.7
       vertex 121.1 104.5 5.7
-      vertex 107.7 105.7 5.7
+      vertex 108.3 106.3 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
       vertex 107.5 104.5 5.7
-      vertex 107.7 105.7 5.7
+      vertex 108.3 106.3 5.7
       vertex 107.5 111 5.7
     endloop
   endfacet
@@ -3151,30 +3151,30 @@ solid OpenSCAD_Model
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 120.9 14.3 5.7
+      vertex 120.3 14.7032 5.7
       vertex 121.1 14 5.7
-      vertex 120.9 19.3 5.7
+      vertex 120.3 18.7 5.7
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 107.7 14.3 5.7
+      vertex 108.3 14.7032 5.7
       vertex 121.1 14 5.7
-      vertex 120.9 14.3 5.7
+      vertex 120.3 14.7032 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 107.7 14.3 5.7
+      vertex 108.3 14.7032 5.7
       vertex 107.5 14 5.7
       vertex 121.1 14 5.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 107.7 19.3 5.7
+      vertex 108.3 18.7 5.7
       vertex 107.5 14 5.7
-      vertex 107.7 14.3 5.7
+      vertex 108.3 14.7032 5.7
     endloop
   endfacet
   facet normal 0 -0.707107 -0.707107
@@ -4645,678 +4645,6 @@ solid OpenSCAD_Model
       vertex -7.62939e-07 125 5.7
       vertex 137.16 125 1
       vertex -7.62939e-07 125 1
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 16.1 14.3 2.2
-      vertex 16.1 19.3 5.7
-      vertex 16.1 19.3 2.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 16.1 19.3 5.7
-      vertex 16.1 14.3 2.2
-      vertex 16.1 14.3 5.7
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 16.1 19.3 2.2
-      vertex 15.5 19.1918 2.2
-      vertex 16.1 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 16.1 19.3 2.2
-      vertex 3.5 19.1918 2.2
-      vertex 15.5 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 2.9 14.3 2.2
-      vertex 3.5 19.1918 2.2
-      vertex 2.9 19.3 2.2
-    endloop
-  endfacet
-  facet normal -0 0 1
-    outer loop
-      vertex 2.9 19.3 2.2
-      vertex 3.5 19.1918 2.2
-      vertex 16.1 19.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 15.5 14.3 2.2
-      vertex 16.1 14.3 2.2
-      vertex 15.5 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 3.5 14.3 2.2
-      vertex 16.1 14.3 2.2
-      vertex 15.5 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 -0
-    outer loop
-      vertex 3.5 14.3 2.2
-      vertex 2.9 14.3 2.2
-      vertex 16.1 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 3.5 19.1918 2.2
-      vertex 2.9 14.3 2.2
-      vertex 3.5 14.3 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 2.9 14.3 5.7
-      vertex 2.9 19.3 2.2
-      vertex 2.9 19.3 5.7
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 2.9 19.3 2.2
-      vertex 2.9 14.3 5.7
-      vertex 2.9 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 2.9 19.3 2.2
-      vertex 16.1 19.3 5.7
-      vertex 2.9 19.3 5.7
-    endloop
-  endfacet
-  facet normal 0 -1 -0
-    outer loop
-      vertex 16.1 19.3 5.7
-      vertex 2.9 19.3 2.2
-      vertex 16.1 19.3 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 16.1 14.3 2.2
-      vertex 2.9 14.3 5.7
-      vertex 16.1 14.3 5.7
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 2.9 14.3 5.7
-      vertex 16.1 14.3 2.2
-      vertex 2.9 14.3 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 29.46 105.7 2.2
-      vertex 29.46 110.7 5.7
-      vertex 29.46 110.7 2.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 29.46 110.7 5.7
-      vertex 29.46 105.7 2.2
-      vertex 29.46 105.7 5.7
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 28.86 105.808 2.2
-      vertex 29.46 110.7 2.2
-      vertex 28.86 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 29.46 110.7 2.2
-      vertex 16.86 110.7 2.2
-      vertex 28.86 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 16.86 110.7 2.2
-      vertex 16.26 110.7 2.2
-      vertex 16.86 105.808 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 16.26 110.7 2.2
-      vertex 16.86 110.7 2.2
-      vertex 29.46 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 29.46 110.7 2.2
-      vertex 28.86 105.808 2.2
-      vertex 29.46 105.7 2.2
-    endloop
-  endfacet
-  facet normal -0 0 1
-    outer loop
-      vertex 16.86 105.808 2.2
-      vertex 29.46 105.7 2.2
-      vertex 28.86 105.808 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 16.86 105.808 2.2
-      vertex 16.26 105.7 2.2
-      vertex 29.46 105.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 16.26 105.7 2.2
-      vertex 16.86 105.808 2.2
-      vertex 16.26 110.7 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 16.26 105.7 5.7
-      vertex 16.26 110.7 2.2
-      vertex 16.26 110.7 5.7
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 16.26 110.7 2.2
-      vertex 16.26 105.7 5.7
-      vertex 16.26 105.7 2.2
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 16.26 110.7 2.2
-      vertex 29.46 110.7 5.7
-      vertex 16.26 110.7 5.7
-    endloop
-  endfacet
-  facet normal 0 -1 -0
-    outer loop
-      vertex 29.46 110.7 5.7
-      vertex 16.26 110.7 2.2
-      vertex 29.46 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 29.46 105.7 2.2
-      vertex 16.26 105.7 5.7
-      vertex 29.46 105.7 5.7
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 16.26 105.7 5.7
-      vertex 29.46 105.7 2.2
-      vertex 16.26 105.7 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 75.18 14.3 2.2
-      vertex 75.18 19.3 5.7
-      vertex 75.18 19.3 2.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 75.18 19.3 5.7
-      vertex 75.18 14.3 2.2
-      vertex 75.18 14.3 5.7
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 75.18 19.3 2.2
-      vertex 74.58 19.1918 2.2
-      vertex 75.18 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 75.18 19.3 2.2
-      vertex 62.58 19.1918 2.2
-      vertex 74.58 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 61.98 14.3 2.2
-      vertex 62.58 19.1918 2.2
-      vertex 61.98 19.3 2.2
-    endloop
-  endfacet
-  facet normal -0 0 1
-    outer loop
-      vertex 61.98 19.3 2.2
-      vertex 62.58 19.1918 2.2
-      vertex 75.18 19.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 74.58 14.3 2.2
-      vertex 75.18 14.3 2.2
-      vertex 74.58 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 62.58 14.3 2.2
-      vertex 75.18 14.3 2.2
-      vertex 74.58 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 -0
-    outer loop
-      vertex 62.58 14.3 2.2
-      vertex 61.98 14.3 2.2
-      vertex 75.18 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 62.58 19.1918 2.2
-      vertex 61.98 14.3 2.2
-      vertex 62.58 14.3 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 61.98 14.3 5.7
-      vertex 61.98 19.3 2.2
-      vertex 61.98 19.3 5.7
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 61.98 19.3 2.2
-      vertex 61.98 14.3 5.7
-      vertex 61.98 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 61.98 19.3 2.2
-      vertex 75.18 19.3 5.7
-      vertex 61.98 19.3 5.7
-    endloop
-  endfacet
-  facet normal 0 -1 -0
-    outer loop
-      vertex 75.18 19.3 5.7
-      vertex 61.98 19.3 2.2
-      vertex 75.18 19.3 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 75.18 14.3 2.2
-      vertex 61.98 14.3 5.7
-      vertex 75.18 14.3 5.7
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 61.98 14.3 5.7
-      vertex 75.18 14.3 2.2
-      vertex 61.98 14.3 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 75.18 105.7 2.2
-      vertex 75.18 110.7 5.7
-      vertex 75.18 110.7 2.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 75.18 110.7 5.7
-      vertex 75.18 105.7 2.2
-      vertex 75.18 105.7 5.7
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 74.58 105.808 2.2
-      vertex 75.18 110.7 2.2
-      vertex 74.58 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 75.18 110.7 2.2
-      vertex 62.58 110.7 2.2
-      vertex 74.58 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 62.58 110.7 2.2
-      vertex 61.98 110.7 2.2
-      vertex 62.58 105.808 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 61.98 110.7 2.2
-      vertex 62.58 110.7 2.2
-      vertex 75.18 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 75.18 110.7 2.2
-      vertex 74.58 105.808 2.2
-      vertex 75.18 105.7 2.2
-    endloop
-  endfacet
-  facet normal -0 0 1
-    outer loop
-      vertex 62.58 105.808 2.2
-      vertex 75.18 105.7 2.2
-      vertex 74.58 105.808 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 62.58 105.808 2.2
-      vertex 61.98 105.7 2.2
-      vertex 75.18 105.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 61.98 105.7 2.2
-      vertex 62.58 105.808 2.2
-      vertex 61.98 110.7 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 61.98 105.7 5.7
-      vertex 61.98 110.7 2.2
-      vertex 61.98 110.7 5.7
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 61.98 110.7 2.2
-      vertex 61.98 105.7 5.7
-      vertex 61.98 105.7 2.2
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 61.98 110.7 2.2
-      vertex 75.18 110.7 5.7
-      vertex 61.98 110.7 5.7
-    endloop
-  endfacet
-  facet normal 0 -1 -0
-    outer loop
-      vertex 75.18 110.7 5.7
-      vertex 61.98 110.7 2.2
-      vertex 75.18 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 75.18 105.7 2.2
-      vertex 61.98 105.7 5.7
-      vertex 75.18 105.7 5.7
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 61.98 105.7 5.7
-      vertex 75.18 105.7 2.2
-      vertex 61.98 105.7 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 120.9 14.3 2.2
-      vertex 120.9 19.3 5.7
-      vertex 120.9 19.3 2.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 120.9 19.3 5.7
-      vertex 120.9 14.3 2.2
-      vertex 120.9 14.3 5.7
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 120.9 19.3 2.2
-      vertex 120.3 19.1918 2.2
-      vertex 120.9 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 120.9 19.3 2.2
-      vertex 108.3 19.1918 2.2
-      vertex 120.3 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 107.7 14.3 2.2
-      vertex 108.3 19.1918 2.2
-      vertex 107.7 19.3 2.2
-    endloop
-  endfacet
-  facet normal -0 0 1
-    outer loop
-      vertex 107.7 19.3 2.2
-      vertex 108.3 19.1918 2.2
-      vertex 120.9 19.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 120.3 14.3 2.2
-      vertex 120.9 14.3 2.2
-      vertex 120.3 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 108.3 14.3 2.2
-      vertex 120.9 14.3 2.2
-      vertex 120.3 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 -0
-    outer loop
-      vertex 108.3 14.3 2.2
-      vertex 107.7 14.3 2.2
-      vertex 120.9 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 108.3 19.1918 2.2
-      vertex 107.7 14.3 2.2
-      vertex 108.3 14.3 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 107.7 14.3 5.7
-      vertex 107.7 19.3 2.2
-      vertex 107.7 19.3 5.7
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 107.7 19.3 2.2
-      vertex 107.7 14.3 5.7
-      vertex 107.7 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 107.7 19.3 2.2
-      vertex 120.9 19.3 5.7
-      vertex 107.7 19.3 5.7
-    endloop
-  endfacet
-  facet normal 0 -1 -0
-    outer loop
-      vertex 120.9 19.3 5.7
-      vertex 107.7 19.3 2.2
-      vertex 120.9 19.3 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 120.9 14.3 2.2
-      vertex 107.7 14.3 5.7
-      vertex 120.9 14.3 5.7
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 107.7 14.3 5.7
-      vertex 120.9 14.3 2.2
-      vertex 107.7 14.3 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 120.9 105.7 2.2
-      vertex 120.9 110.7 5.7
-      vertex 120.9 110.7 2.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 120.9 110.7 5.7
-      vertex 120.9 105.7 2.2
-      vertex 120.9 105.7 5.7
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 120.3 105.808 2.2
-      vertex 120.9 110.7 2.2
-      vertex 120.3 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 120.9 110.7 2.2
-      vertex 108.3 110.7 2.2
-      vertex 120.3 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 108.3 110.7 2.2
-      vertex 107.7 110.7 2.2
-      vertex 108.3 105.808 2.2
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 107.7 110.7 2.2
-      vertex 108.3 110.7 2.2
-      vertex 120.9 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 120.9 110.7 2.2
-      vertex 120.3 105.808 2.2
-      vertex 120.9 105.7 2.2
-    endloop
-  endfacet
-  facet normal -0 0 1
-    outer loop
-      vertex 108.3 105.808 2.2
-      vertex 120.9 105.7 2.2
-      vertex 120.3 105.808 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 108.3 105.808 2.2
-      vertex 107.7 105.7 2.2
-      vertex 120.9 105.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0 1
-    outer loop
-      vertex 107.7 105.7 2.2
-      vertex 108.3 105.808 2.2
-      vertex 107.7 110.7 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 107.7 105.7 5.7
-      vertex 107.7 110.7 2.2
-      vertex 107.7 110.7 5.7
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 107.7 110.7 2.2
-      vertex 107.7 105.7 5.7
-      vertex 107.7 105.7 2.2
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 107.7 110.7 2.2
-      vertex 120.9 110.7 5.7
-      vertex 107.7 110.7 5.7
-    endloop
-  endfacet
-  facet normal 0 -1 -0
-    outer loop
-      vertex 120.9 110.7 5.7
-      vertex 107.7 110.7 2.2
-      vertex 120.9 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 120.9 105.7 2.2
-      vertex 107.7 105.7 5.7
-      vertex 120.9 105.7 5.7
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 107.7 105.7 5.7
-      vertex 120.9 105.7 2.2
-      vertex 107.7 105.7 2.2
     endloop
   endfacet
   facet normal -1 0 0
@@ -7489,20 +6817,6 @@ solid OpenSCAD_Model
       vertex 43.8342 6.5221 0
     endloop
   endfacet
-  facet normal 0.555613 0.831441 -0
-    outer loop
-      vertex 45.8 2.5359 0
-      vertex 45.365 2.82659 2.2
-      vertex 45.8 2.5359 2.2
-    endloop
-  endfacet
-  facet normal 0.555613 0.831441 0
-    outer loop
-      vertex 45.365 2.82659 2.2
-      vertex 45.8 2.5359 0
-      vertex 45.365 2.82659 0
-    endloop
-  endfacet
   facet normal 0.997861 -0.0653646 0
     outer loop
       vertex 43.8 6 2.2
@@ -7529,6 +6843,20 @@ solid OpenSCAD_Model
       vertex 44.6266 3.56495 0
       vertex 44.9716 3.17157 2.2
       vertex 44.9716 3.17157 0
+    endloop
+  endfacet
+  facet normal -0.555613 -0.831441 0
+    outer loop
+      vertex 49.8 9.4641 0
+      vertex 50.235 9.17341 2.2
+      vertex 49.8 9.4641 2.2
+    endloop
+  endfacet
+  facet normal -0.555613 -0.831441 -0
+    outer loop
+      vertex 50.235 9.17341 2.2
+      vertex 49.8 9.4641 0
+      vertex 50.235 9.17341 0
     endloop
   endfacet
   facet normal -0.195087 0.980786 0
@@ -7657,20 +6985,6 @@ solid OpenSCAD_Model
       vertex 46.7647 2.1363 0
     endloop
   endfacet
-  facet normal -0.555613 -0.831441 0
-    outer loop
-      vertex 49.8 9.4641 0
-      vertex 50.235 9.17341 2.2
-      vertex 49.8 9.4641 2.2
-    endloop
-  endfacet
-  facet normal -0.555613 -0.831441 -0
-    outer loop
-      vertex 50.235 9.17341 2.2
-      vertex 49.8 9.4641 0
-      vertex 50.235 9.17341 0
-    endloop
-  endfacet
   facet normal -0.94692 0.321469 0
     outer loop
       vertex 51.4955 4.46927 0
@@ -7767,6 +7081,20 @@ solid OpenSCAD_Model
       vertex 50.6284 8.82843 2.2
       vertex 50.235 9.17341 0
       vertex 50.6284 8.82843 0
+    endloop
+  endfacet
+  facet normal 0.555613 0.831441 -0
+    outer loop
+      vertex 45.8 2.5359 0
+      vertex 45.365 2.82659 2.2
+      vertex 45.8 2.5359 2.2
+    endloop
+  endfacet
+  facet normal 0.555613 0.831441 0
+    outer loop
+      vertex 45.365 2.82659 2.2
+      vertex 45.8 2.5359 0
+      vertex 45.365 2.82659 0
     endloop
   endfacet
   facet normal 0.896887 -0.44226 0
@@ -10849,20 +10177,6 @@ solid OpenSCAD_Model
       vertex 43.8342 119.522 0
     endloop
   endfacet
-  facet normal 0.556022 0.831167 -0
-    outer loop
-      vertex 45.8 115.536 0
-      vertex 45.365 115.827 2.2
-      vertex 45.8 115.536 2.2
-    endloop
-  endfacet
-  facet normal 0.556022 0.831167 0
-    outer loop
-      vertex 45.365 115.827 2.2
-      vertex 45.8 115.536 0
-      vertex 45.365 115.827 0
-    endloop
-  endfacet
   facet normal 0.997861 -0.0653771 0
     outer loop
       vertex 43.8 119 2.2
@@ -10889,6 +10203,20 @@ solid OpenSCAD_Model
       vertex 44.6266 116.565 0
       vertex 44.9716 116.172 2.2
       vertex 44.9716 116.172 0
+    endloop
+  endfacet
+  facet normal -0.556022 -0.831167 0
+    outer loop
+      vertex 49.8 122.464 0
+      vertex 50.235 122.173 2.2
+      vertex 49.8 122.464 2.2
+    endloop
+  endfacet
+  facet normal -0.556022 -0.831167 -0
+    outer loop
+      vertex 50.235 122.173 2.2
+      vertex 49.8 122.464 0
+      vertex 50.235 122.173 0
     endloop
   endfacet
   facet normal -0.19494 0.980815 0
@@ -11017,20 +10345,6 @@ solid OpenSCAD_Model
       vertex 46.7647 115.136 0
     endloop
   endfacet
-  facet normal -0.556022 -0.831167 0
-    outer loop
-      vertex 49.8 122.464 0
-      vertex 50.235 122.173 2.2
-      vertex 49.8 122.464 2.2
-    endloop
-  endfacet
-  facet normal -0.556022 -0.831167 -0
-    outer loop
-      vertex 50.235 122.173 2.2
-      vertex 49.8 122.464 0
-      vertex 50.235 122.173 0
-    endloop
-  endfacet
   facet normal -0.947028 0.32115 0
     outer loop
       vertex 51.4955 117.469 0
@@ -11127,6 +10441,20 @@ solid OpenSCAD_Model
       vertex 50.6284 121.828 2.2
       vertex 50.235 122.173 0
       vertex 50.6284 121.828 0
+    endloop
+  endfacet
+  facet normal 0.556022 0.831167 -0
+    outer loop
+      vertex 45.8 115.536 0
+      vertex 45.365 115.827 2.2
+      vertex 45.8 115.536 2.2
+    endloop
+  endfacet
+  facet normal 0.556022 0.831167 0
+    outer loop
+      vertex 45.365 115.827 2.2
+      vertex 45.8 115.536 0
+      vertex 45.365 115.827 0
     endloop
   endfacet
   facet normal 0.896786 -0.442465 0
@@ -14209,20 +13537,6 @@ solid OpenSCAD_Model
       vertex 112.414 6.5221 0
     endloop
   endfacet
-  facet normal 0.555613 0.831441 -0
-    outer loop
-      vertex 114.38 2.5359 0
-      vertex 113.945 2.82659 2.2
-      vertex 114.38 2.5359 2.2
-    endloop
-  endfacet
-  facet normal 0.555613 0.831441 0
-    outer loop
-      vertex 113.945 2.82659 2.2
-      vertex 114.38 2.5359 0
-      vertex 113.945 2.82659 0
-    endloop
-  endfacet
   facet normal 0.997886 -0.064984 0
     outer loop
       vertex 112.38 6 2.2
@@ -14249,6 +13563,20 @@ solid OpenSCAD_Model
       vertex 113.207 3.56495 0
       vertex 113.552 3.17157 2.2
       vertex 113.552 3.17157 0
+    endloop
+  endfacet
+  facet normal -0.555613 -0.831441 0
+    outer loop
+      vertex 118.38 9.4641 0
+      vertex 118.815 9.17341 2.2
+      vertex 118.38 9.4641 2.2
+    endloop
+  endfacet
+  facet normal -0.555613 -0.831441 -0
+    outer loop
+      vertex 118.815 9.17341 2.2
+      vertex 118.38 9.4641 0
+      vertex 118.815 9.17341 0
     endloop
   endfacet
   facet normal -0.19516 0.980771 0
@@ -14377,20 +13705,6 @@ solid OpenSCAD_Model
       vertex 115.345 2.1363 0
     endloop
   endfacet
-  facet normal -0.555613 -0.831441 0
-    outer loop
-      vertex 118.38 9.4641 0
-      vertex 118.815 9.17341 2.2
-      vertex 118.38 9.4641 2.2
-    endloop
-  endfacet
-  facet normal -0.555613 -0.831441 -0
-    outer loop
-      vertex 118.815 9.17341 2.2
-      vertex 118.38 9.4641 0
-      vertex 118.815 9.17341 0
-    endloop
-  endfacet
   facet normal -0.947036 0.321126 0
     outer loop
       vertex 120.076 4.46927 0
@@ -14487,6 +13801,20 @@ solid OpenSCAD_Model
       vertex 119.208 8.82843 2.2
       vertex 118.815 9.17341 0
       vertex 119.208 8.82843 0
+    endloop
+  endfacet
+  facet normal 0.555613 0.831441 -0
+    outer loop
+      vertex 114.38 2.5359 0
+      vertex 113.945 2.82659 2.2
+      vertex 114.38 2.5359 2.2
+    endloop
+  endfacet
+  facet normal 0.555613 0.831441 0
+    outer loop
+      vertex 113.945 2.82659 2.2
+      vertex 114.38 2.5359 0
+      vertex 113.945 2.82659 0
     endloop
   endfacet
   facet normal 0.896432 -0.443182 0
@@ -17569,20 +16897,6 @@ solid OpenSCAD_Model
       vertex 112.414 119.522 0
     endloop
   endfacet
-  facet normal 0.556022 0.831167 -0
-    outer loop
-      vertex 114.38 115.536 0
-      vertex 113.945 115.827 2.2
-      vertex 114.38 115.536 2.2
-    endloop
-  endfacet
-  facet normal 0.556022 0.831167 0
-    outer loop
-      vertex 113.945 115.827 2.2
-      vertex 114.38 115.536 0
-      vertex 113.945 115.827 0
-    endloop
-  endfacet
   facet normal 0.997886 -0.0649964 0
     outer loop
       vertex 112.38 119 2.2
@@ -17609,6 +16923,20 @@ solid OpenSCAD_Model
       vertex 113.207 116.565 0
       vertex 113.552 116.172 2.2
       vertex 113.552 116.172 0
+    endloop
+  endfacet
+  facet normal -0.556022 -0.831167 0
+    outer loop
+      vertex 118.38 122.464 0
+      vertex 118.815 122.173 2.2
+      vertex 118.38 122.464 2.2
+    endloop
+  endfacet
+  facet normal -0.556022 -0.831167 -0
+    outer loop
+      vertex 118.815 122.173 2.2
+      vertex 118.38 122.464 0
+      vertex 118.815 122.173 0
     endloop
   endfacet
   facet normal -0.195013 0.980801 0
@@ -17737,20 +17065,6 @@ solid OpenSCAD_Model
       vertex 115.345 115.136 0
     endloop
   endfacet
-  facet normal -0.556022 -0.831167 0
-    outer loop
-      vertex 118.38 122.464 0
-      vertex 118.815 122.173 2.2
-      vertex 118.38 122.464 2.2
-    endloop
-  endfacet
-  facet normal -0.556022 -0.831167 -0
-    outer loop
-      vertex 118.815 122.173 2.2
-      vertex 118.38 122.464 0
-      vertex 118.815 122.173 0
-    endloop
-  endfacet
   facet normal -0.947145 0.320807 0
     outer loop
       vertex 120.076 117.469 0
@@ -17847,6 +17161,20 @@ solid OpenSCAD_Model
       vertex 119.208 121.828 2.2
       vertex 118.815 122.173 0
       vertex 119.208 121.828 0
+    endloop
+  endfacet
+  facet normal 0.556022 0.831167 -0
+    outer loop
+      vertex 114.38 115.536 0
+      vertex 113.945 115.827 2.2
+      vertex 114.38 115.536 2.2
+    endloop
+  endfacet
+  facet normal 0.556022 0.831167 0
+    outer loop
+      vertex 113.945 115.827 2.2
+      vertex 114.38 115.536 0
+      vertex 113.945 115.827 0
     endloop
   endfacet
   facet normal 0.89633 -0.443387 0
@@ -19349,23 +18677,30 @@ solid OpenSCAD_Model
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 2.7 20.2 18.7
-      vertex 2.7 14 15.69
-      vertex 2.7 20.2 5.7
+      vertex 2.7 13.9 18.7
+      vertex 2.7 18.8 22.8
+      vertex 2.7 17.8 23.8
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 2.7 13.9 18.7
-      vertex 2.7 14 15.69
+      vertex 2.7 18.8 18.7
+      vertex 2.7 20.2 5.7
       vertex 2.7 20.2 18.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 2.7 14 15.69
+      vertex 2.7 18.8 22.8
       vertex 2.7 13.9 18.7
-      vertex 2.7 13.9 15.69
+      vertex 2.7 18.8 18.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 2.7 18.8 18.7
+      vertex 2.7 14 15.69
+      vertex 2.7 20.2 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -19375,18 +18710,67 @@ solid OpenSCAD_Model
       vertex 2.7 14 5.7
     endloop
   endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 2.7 13.9 18.7
+      vertex 2.7 17.8 23.8
+      vertex 2.7 13.9 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 2.7 18.8 18.7
+      vertex 2.7 13.9 18.7
+      vertex 2.7 14 15.69
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 2.7 13.9 18.7
+      vertex 2.7 13.9 15.69
+      vertex 2.7 14 15.69
+    endloop
+  endfacet
   facet normal -0 0 1
     outer loop
       vertex 0.7 20.2 18.7
-      vertex 2.7 13.9 18.7
+      vertex 2.7 18.8 18.7
       vertex 2.7 20.2 18.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 2.7 13.9 18.7
+      vertex 2.7 18.8 18.7
       vertex 0.7 20.2 18.7
+      vertex 0.7 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0.7 13.9 15.69
       vertex 0.7 13.9 18.7
+      vertex 0.7 14 15.69
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0.7 20.2 5.7
+      vertex 0.7 18.8 18.7
+      vertex 0.7 20.2 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0.7 13.9 18.7
+      vertex 0.7 18.8 22.8
+      vertex 0.7 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0.7 14 15.69
+      vertex 0.7 18.8 18.7
+      vertex 0.7 20.2 5.7
     endloop
   endfacet
   facet normal -1 0 0
@@ -19398,23 +18782,23 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 0.7 20.2 5.7
+      vertex 0.7 13.9 18.7
+      vertex 0.7 18.8 18.7
       vertex 0.7 14 15.69
-      vertex 0.7 20.2 18.7
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
+      vertex 0.7 18.8 22.8
       vertex 0.7 13.9 18.7
-      vertex 0.7 14 15.69
-      vertex 0.7 13.9 15.69
+      vertex 0.7 17.8 23.8
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
-      vertex 0.7 14 15.69
+      vertex 0.7 17.8 23.8
       vertex 0.7 13.9 18.7
-      vertex 0.7 20.2 18.7
+      vertex 0.7 13.9 23.8
     endloop
   endfacet
   facet normal 0 1 -0
@@ -19445,25 +18829,88 @@ solid OpenSCAD_Model
       vertex 2.7 13.9 15.69
     endloop
   endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 0.7 17.8 23.8
+      vertex 2.7 13.9 23.8
+      vertex 2.7 17.8 23.8
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 2.7 13.9 23.8
+      vertex 0.7 17.8 23.8
+      vertex 0.7 13.9 23.8
+    endloop
+  endfacet
+  facet normal 0 0.707107 0.707107
+    outer loop
+      vertex 2.7 18.8 22.8
+      vertex 0.7 17.8 23.8
+      vertex 2.7 17.8 23.8
+    endloop
+  endfacet
+  facet normal 0 0.707107 0.707107
+    outer loop
+      vertex 0.7 17.8 23.8
+      vertex 2.7 18.8 22.8
+      vertex 0.7 18.8 22.8
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0.7 13.9 18.7
+      vertex 2.7 13.9 23.8
+      vertex 0.7 13.9 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 2.7 13.9 23.8
+      vertex 0.7 13.9 18.7
+      vertex 2.7 13.9 18.7
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 2.7 18.8 18.7
+      vertex 0.7 18.8 22.8
+      vertex 2.7 18.8 22.8
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0.7 18.8 22.8
+      vertex 2.7 18.8 18.7
+      vertex 0.7 18.8 18.7
+    endloop
+  endfacet
   facet normal 1 0 0
     outer loop
-      vertex 18.3 20.2 18.7
-      vertex 18.3 14 15.69
-      vertex 18.3 20.2 5.7
+      vertex 18.3 13.9 18.7
+      vertex 18.3 18.8 22.8
+      vertex 18.3 17.8 23.8
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 18.3 13.9 18.7
-      vertex 18.3 14 15.69
+      vertex 18.3 18.8 18.7
+      vertex 18.3 20.2 5.7
       vertex 18.3 20.2 18.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 18.3 14 15.69
+      vertex 18.3 18.8 22.8
       vertex 18.3 13.9 18.7
-      vertex 18.3 13.9 15.69
+      vertex 18.3 18.8 18.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 18.3 18.8 18.7
+      vertex 18.3 14 15.69
+      vertex 18.3 20.2 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -19473,18 +18920,67 @@ solid OpenSCAD_Model
       vertex 18.3 14 5.7
     endloop
   endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 18.3 13.9 18.7
+      vertex 18.3 17.8 23.8
+      vertex 18.3 13.9 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 18.3 18.8 18.7
+      vertex 18.3 13.9 18.7
+      vertex 18.3 14 15.69
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 18.3 13.9 18.7
+      vertex 18.3 13.9 15.69
+      vertex 18.3 14 15.69
+    endloop
+  endfacet
   facet normal -0 0 1
     outer loop
       vertex 16.3 20.2 18.7
-      vertex 18.3 13.9 18.7
+      vertex 18.3 18.8 18.7
       vertex 18.3 20.2 18.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 18.3 13.9 18.7
+      vertex 18.3 18.8 18.7
       vertex 16.3 20.2 18.7
+      vertex 16.3 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 16.3 13.9 15.69
       vertex 16.3 13.9 18.7
+      vertex 16.3 14 15.69
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 16.3 20.2 5.7
+      vertex 16.3 18.8 18.7
+      vertex 16.3 20.2 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 16.3 13.9 18.7
+      vertex 16.3 18.8 22.8
+      vertex 16.3 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 16.3 14 15.69
+      vertex 16.3 18.8 18.7
+      vertex 16.3 20.2 5.7
     endloop
   endfacet
   facet normal -1 0 0
@@ -19496,23 +18992,23 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 16.3 20.2 5.7
+      vertex 16.3 13.9 18.7
+      vertex 16.3 18.8 18.7
       vertex 16.3 14 15.69
-      vertex 16.3 20.2 18.7
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
+      vertex 16.3 18.8 22.8
       vertex 16.3 13.9 18.7
-      vertex 16.3 14 15.69
-      vertex 16.3 13.9 15.69
+      vertex 16.3 17.8 23.8
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
-      vertex 16.3 14 15.69
+      vertex 16.3 17.8 23.8
       vertex 16.3 13.9 18.7
-      vertex 16.3 20.2 18.7
+      vertex 16.3 13.9 23.8
     endloop
   endfacet
   facet normal 0 1 -0
@@ -19543,354 +19039,242 @@ solid OpenSCAD_Model
       vertex 18.3 13.9 15.69
     endloop
   endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 15.7 3.59999
-      vertex 3.5 18.7 20.6
-      vertex 3.5 18.7 2.79999
-    endloop
-  endfacet
-  facet normal -1 0 -0
-    outer loop
-      vertex 3.5 17.1 24.28
-      vertex 3.5 18.7 20.6
-      vertex 3.5 15.7 3.59999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 18.7 20.6
-      vertex 3.5 17.1 24.28
-      vertex 3.5 18.7 24.28
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 15.29 2.61005
-      vertex 3.5 18.7 2.79999
-      vertex 3.5 19.1918 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 18.7 2.79999
-      vertex 3.5 15.6523 3.23764
-      vertex 3.5 15.7 3.59999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 18.7 2.79999
-      vertex 3.5 15.5124 2.89999
-      vertex 3.5 15.6523 3.23764
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 3.5 18.7 2.79999
-      vertex 3.5 15.29 2.61005
-      vertex 3.5 15.5124 2.89999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 19.1918 2.2
-      vertex 3.5 15 2.38756
-      vertex 3.5 15.29 2.61005
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 19.1918 2.2
-      vertex 3.5 14.6624 2.2477
-      vertex 3.5 15 2.38756
-    endloop
-  endfacet
-  facet normal -1 0 -0
-    outer loop
-      vertex 3.5 14.6624 2.2477
-      vertex 3.5 19.1918 2.2
-      vertex 3.5 14.3 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 3.5 18.7 20.6
-      vertex 3.5 20.6 22
-      vertex 3.5 20.6 21.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 3.5 20.6 22
-      vertex 3.5 18.7 20.6
-      vertex 3.5 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 15.5 18.7 20.6
-      vertex 15.5 20.6 22
-      vertex 15.5 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 15.5 20.6 22
-      vertex 15.5 18.7 20.6
-      vertex 15.5 20.6 21.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 15.5 17.1 24.28
-      vertex 15.5 18.7 20.6
-      vertex 15.5 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 15.5 18.7 20.6
-      vertex 15.5 17.1 24.28
-      vertex 15.5 15.7 3.59999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 15.5 18.7 20.6
-      vertex 15.5 15.7 3.59999
-      vertex 15.5 18.7 2.79999
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 15.5 15.6523 3.23764
-      vertex 15.5 18.7 2.79999
-      vertex 15.5 15.7 3.59999
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 15.5 15.5124 2.89999
-      vertex 15.5 18.7 2.79999
-      vertex 15.5 15.6523 3.23764
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 15.5 15.29 2.61005
-      vertex 15.5 18.7 2.79999
-      vertex 15.5 15.5124 2.89999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 15.5 18.7 2.79999
-      vertex 15.5 15.29 2.61005
-      vertex 15.5 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 15.5 15 2.38756
-      vertex 15.5 19.1918 2.2
-      vertex 15.5 15.29 2.61005
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 15.5 14.6624 2.2477
-      vertex 15.5 19.1918 2.2
-      vertex 15.5 15 2.38756
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 15.5 19.1918 2.2
-      vertex 15.5 14.6624 2.2477
-      vertex 15.5 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 15.5 18.7 2.79999
-      vertex 3.5 18.7 20.6
-      vertex 15.5 18.7 20.6
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 3.5 18.7 20.6
-      vertex 15.5 18.7 2.79999
-      vertex 3.5 18.7 2.79999
-    endloop
-  endfacet
-  facet normal 0 0.301131 -0.953583
-    outer loop
-      vertex 3.5 18.7 20.6
-      vertex 15.5 20.6 21.2
-      vertex 15.5 18.7 20.6
-    endloop
-  endfacet
-  facet normal 0 0.301131 -0.953583
-    outer loop
-      vertex 15.5 20.6 21.2
-      vertex 3.5 18.7 20.6
-      vertex 3.5 20.6 21.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 15.5 20.6 21.2
-      vertex 3.5 20.6 22
-      vertex 15.5 20.6 22
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 3.5 20.6 22
-      vertex 15.5 20.6 21.2
-      vertex 3.5 20.6 21.2
-    endloop
-  endfacet
-  facet normal 0 0.768221 0.640184
-    outer loop
-      vertex 15.5 20.6 22
-      vertex 3.5 18.7 24.28
-      vertex 15.5 18.7 24.28
-    endloop
-  endfacet
-  facet normal 0 0.768221 0.640184
-    outer loop
-      vertex 3.5 18.7 24.28
-      vertex 15.5 20.6 22
-      vertex 3.5 20.6 22
-    endloop
-  endfacet
   facet normal -0 0 1
     outer loop
-      vertex 3.5 18.7 24.28
-      vertex 15.5 17.1 24.28
-      vertex 15.5 18.7 24.28
+      vertex 16.3 17.8 23.8
+      vertex 18.3 13.9 23.8
+      vertex 18.3 17.8 23.8
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 15.5 17.1 24.28
-      vertex 3.5 18.7 24.28
-      vertex 3.5 17.1 24.28
+      vertex 18.3 13.9 23.8
+      vertex 16.3 17.8 23.8
+      vertex 16.3 13.9 23.8
     endloop
   endfacet
-  facet normal 0 -0.997716 0.0675436
+  facet normal 0 0.707107 0.707107
     outer loop
-      vertex 3.5 15.7 3.59999
-      vertex 15.5 17.1 24.28
-      vertex 3.5 17.1 24.28
+      vertex 18.3 18.8 22.8
+      vertex 16.3 17.8 23.8
+      vertex 18.3 17.8 23.8
     endloop
   endfacet
-  facet normal 0 -0.997716 0.0675436
+  facet normal 0 0.707107 0.707107
     outer loop
-      vertex 15.5 17.1 24.28
-      vertex 3.5 15.7 3.59999
-      vertex 15.5 15.7 3.59999
+      vertex 16.3 17.8 23.8
+      vertex 18.3 18.8 22.8
+      vertex 16.3 18.8 22.8
     endloop
   endfacet
-  facet normal 0 -0.991446 0.130515
+  facet normal 0 -1 0
     outer loop
-      vertex 3.5 15.6523 3.23764
-      vertex 15.5 15.7 3.59999
-      vertex 3.5 15.7 3.59999
+      vertex 16.3 13.9 18.7
+      vertex 18.3 13.9 23.8
+      vertex 16.3 13.9 23.8
     endloop
   endfacet
-  facet normal 0 -0.991446 0.130515
+  facet normal 0 -1 -0
     outer loop
-      vertex 15.5 15.7 3.59999
-      vertex 3.5 15.6523 3.23764
-      vertex 15.5 15.6523 3.23764
+      vertex 18.3 13.9 23.8
+      vertex 16.3 13.9 18.7
+      vertex 18.3 13.9 18.7
     endloop
   endfacet
-  facet normal 0 -0.92384 0.382779
+  facet normal 0 1 -0
     outer loop
-      vertex 3.5 15.5124 2.89999
-      vertex 15.5 15.6523 3.23764
-      vertex 3.5 15.6523 3.23764
+      vertex 18.3 18.8 18.7
+      vertex 16.3 18.8 22.8
+      vertex 18.3 18.8 22.8
     endloop
   endfacet
-  facet normal 0 -0.92384 0.382779
+  facet normal 0 1 0
     outer loop
-      vertex 15.5 15.6523 3.23764
-      vertex 3.5 15.5124 2.89999
-      vertex 15.5 15.5124 2.89999
+      vertex 16.3 18.8 22.8
+      vertex 18.3 18.8 18.7
+      vertex 16.3 18.8 18.7
     endloop
   endfacet
-  facet normal 0 -0.793457 0.608626
+  facet normal -1 0 0
     outer loop
-      vertex 3.5 15.29 2.61005
-      vertex 15.5 15.5124 2.89999
-      vertex 3.5 15.5124 2.89999
+      vertex 3.5 17.1 13.15
+      vertex 3.5 18.7 20.6
+      vertex 3.5 18.7 5.7
     endloop
   endfacet
-  facet normal 0 -0.793457 0.608626
+  facet normal -1 0 0
     outer loop
-      vertex 15.5 15.5124 2.89999
-      vertex 3.5 15.29 2.61005
-      vertex 15.5 15.29 2.61005
+      vertex 3.5 17.1 23.8
+      vertex 3.5 18.7 20.6
+      vertex 3.5 17.1 13.15
     endloop
   endfacet
-  facet normal 0 -0.608701 0.793399
+  facet normal -1 0 -0
     outer loop
-      vertex 3.5 15.29 2.61005
-      vertex 15.5 15 2.38756
-      vertex 15.5 15.29 2.61005
+      vertex 3.5 17.1 13.15
+      vertex 3.5 18.7 5.7
+      vertex 3.5 14.7032 5.7
     endloop
   endfacet
-  facet normal 0 -0.608701 0.793399
+  facet normal -1 0 0
     outer loop
-      vertex 15.5 15 2.38756
-      vertex 3.5 15.29 2.61005
-      vertex 3.5 15 2.38756
+      vertex 3.5 18.7 20.6
+      vertex 3.5 20.2 22
+      vertex 3.5 20.2 21.2
     endloop
   endfacet
-  facet normal 0 -0.382734 0.923859
+  facet normal -1 -0 0
     outer loop
-      vertex 3.5 15 2.38756
-      vertex 15.5 14.6624 2.2477
-      vertex 15.5 15 2.38756
+      vertex 3.5 20.2 22
+      vertex 3.5 18.7 20.6
+      vertex 3.5 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.382734 0.923859
+  facet normal -1 0 0
     outer loop
-      vertex 15.5 14.6624 2.2477
-      vertex 3.5 15 2.38756
-      vertex 3.5 14.6624 2.2477
+      vertex 3.5 18.7 20.6
+      vertex 3.5 17.1 23.8
+      vertex 3.5 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.130497 0.991449
+  facet normal 1 0 0
     outer loop
-      vertex 3.5 14.6624 2.2477
-      vertex 15.5 14.3 2.2
-      vertex 15.5 14.6624 2.2477
+      vertex 15.5 18.7 20.6
+      vertex 15.5 20.2 22
+      vertex 15.5 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.130497 0.991449
+  facet normal 1 0 0
     outer loop
-      vertex 15.5 14.3 2.2
-      vertex 3.5 14.6624 2.2477
-      vertex 3.5 14.3 2.2
+      vertex 15.5 20.2 22
+      vertex 15.5 18.7 20.6
+      vertex 15.5 20.2 21.2
     endloop
   endfacet
-  facet normal 0 0.773389 0.633932
+  facet normal 1 -0 0
     outer loop
-      vertex 15.5 19.1918 2.2
-      vertex 3.5 18.7 2.79999
-      vertex 15.5 18.7 2.79999
+      vertex 15.5 17.1 23.8
+      vertex 15.5 18.7 20.6
+      vertex 15.5 18.7 23.8
     endloop
   endfacet
-  facet normal 0 0.773389 0.633932
+  facet normal 1 0 0
     outer loop
-      vertex 3.5 18.7 2.79999
-      vertex 15.5 19.1918 2.2
-      vertex 3.5 19.1918 2.2
+      vertex 15.5 18.7 20.6
+      vertex 15.5 17.1 23.8
+      vertex 15.5 17.1 13.15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 15.5 18.7 20.6
+      vertex 15.5 17.1 13.15
+      vertex 15.5 18.7 5.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 15.5 18.7 5.7
+      vertex 15.5 17.1 13.15
+      vertex 15.5 14.7032 5.7
+    endloop
+  endfacet
+  facet normal 0 0.371391 -0.928477
+    outer loop
+      vertex 3.5 18.7 20.6
+      vertex 15.5 20.2 21.2
+      vertex 15.5 18.7 20.6
+    endloop
+  endfacet
+  facet normal 0 0.371391 -0.928477
+    outer loop
+      vertex 15.5 20.2 21.2
+      vertex 3.5 18.7 20.6
+      vertex 3.5 20.2 21.2
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 15.5 20.2 21.2
+      vertex 3.5 20.2 22
+      vertex 15.5 20.2 22
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 3.5 20.2 22
+      vertex 15.5 20.2 21.2
+      vertex 3.5 20.2 21.2
+    endloop
+  endfacet
+  facet normal 0 0.768221 0.640184
+    outer loop
+      vertex 15.5 20.2 22
+      vertex 3.5 18.7 23.8
+      vertex 15.5 18.7 23.8
+    endloop
+  endfacet
+  facet normal 0 0.768221 0.640184
+    outer loop
+      vertex 3.5 18.7 23.8
+      vertex 15.5 20.2 22
+      vertex 3.5 20.2 22
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 3.5 18.7 23.8
+      vertex 15.5 17.1 23.8
+      vertex 15.5 18.7 23.8
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 15.5 17.1 23.8
+      vertex 3.5 18.7 23.8
+      vertex 3.5 17.1 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 3.5 17.1 13.15
+      vertex 15.5 17.1 23.8
+      vertex 3.5 17.1 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 15.5 17.1 23.8
+      vertex 3.5 17.1 13.15
+      vertex 15.5 17.1 13.15
+    endloop
+  endfacet
+  facet normal 0 -0.951948 0.306259
+    outer loop
+      vertex 3.5 14.7032 5.7
+      vertex 15.5 17.1 13.15
+      vertex 3.5 17.1 13.15
+    endloop
+  endfacet
+  facet normal 0 -0.951948 0.306259
+    outer loop
+      vertex 15.5 17.1 13.15
+      vertex 3.5 14.7032 5.7
+      vertex 15.5 14.7032 5.7
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 15.5 18.7 5.7
+      vertex 3.5 18.7 20.6
+      vertex 15.5 18.7 20.6
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 3.5 18.7 20.6
+      vertex 15.5 18.7 5.7
+      vertex 3.5 18.7 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -20091,373 +19475,212 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 16.86 106.3 20.6
-      vertex 16.86 109.3 3.59999
-      vertex 16.86 106.3 2.79999
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 16.86 109.348 3.23764
-      vertex 16.86 106.3 2.79999
-      vertex 16.86 109.3 3.59999
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 16.86 109.488 2.89999
-      vertex 16.86 106.3 2.79999
-      vertex 16.86 109.348 3.23764
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 16.86 109.71 2.61005
-      vertex 16.86 106.3 2.79999
-      vertex 16.86 109.488 2.89999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 16.86 105.808 2.2
-      vertex 16.86 109.71 2.61005
-      vertex 16.86 110 2.38756
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 16.86 105.808 2.2
-      vertex 16.86 110 2.38756
-      vertex 16.86 110.338 2.2477
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 16.86 109.71 2.61005
-      vertex 16.86 105.808 2.2
-      vertex 16.86 106.3 2.79999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 16.86 105.808 2.2
-      vertex 16.86 110.338 2.2477
-      vertex 16.86 110.7 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 16.86 109.3 3.59999
-      vertex 16.86 106.3 20.6
-      vertex 16.86 107.9 24.28
+      vertex 16.86 106.3 5.7
+      vertex 16.86 107.9 13.15
+      vertex 16.86 110.297 5.7
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
       vertex 16.86 106.3 20.6
-      vertex 16.86 106.3 24.28
-      vertex 16.86 107.9 24.28
+      vertex 16.86 107.9 13.15
+      vertex 16.86 106.3 5.7
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 16.86 104.4 22
+      vertex 16.86 107.9 13.15
       vertex 16.86 106.3 20.6
-      vertex 16.86 104.4 21.2
+      vertex 16.86 107.9 23.8
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
       vertex 16.86 106.3 20.6
-      vertex 16.86 104.4 22
-      vertex 16.86 106.3 24.28
+      vertex 16.86 106.3 23.8
+      vertex 16.86 107.9 23.8
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 16.86 104.8 22
+      vertex 16.86 106.3 20.6
+      vertex 16.86 104.8 21.2
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 16.86 106.3 20.6
+      vertex 16.86 104.8 22
+      vertex 16.86 106.3 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 28.86 106.3 20.6
+      vertex 28.86 107.9 23.8
+      vertex 28.86 106.3 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 28.86 107.9 23.8
+      vertex 28.86 106.3 20.6
+      vertex 28.86 107.9 13.15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 28.86 107.9 13.15
+      vertex 28.86 106.3 5.7
+      vertex 28.86 110.297 5.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 28.86 106.3 5.7
+      vertex 28.86 107.9 13.15
+      vertex 28.86 106.3 20.6
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 28.86 104.4 22
+      vertex 28.86 104.8 22
       vertex 28.86 106.3 20.6
-      vertex 28.86 106.3 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 106.3 20.6
-      vertex 28.86 104.4 22
-      vertex 28.86 104.4 21.2
+      vertex 28.86 106.3 23.8
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
       vertex 28.86 106.3 20.6
-      vertex 28.86 107.9 24.28
-      vertex 28.86 106.3 24.28
+      vertex 28.86 104.8 22
+      vertex 28.86 104.8 21.2
     endloop
   endfacet
-  facet normal 1 0 0
+  facet normal 0 -0.371391 -0.928477
     outer loop
-      vertex 28.86 107.9 24.28
+      vertex 16.86 104.8 21.2
       vertex 28.86 106.3 20.6
-      vertex 28.86 109.3 3.59999
+      vertex 28.86 104.8 21.2
     endloop
   endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 106.3 2.79999
-      vertex 28.86 109.3 3.59999
-      vertex 28.86 106.3 20.6
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 109.3 3.59999
-      vertex 28.86 106.3 2.79999
-      vertex 28.86 109.348 3.23764
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 106.3 2.79999
-      vertex 28.86 109.488 2.89999
-      vertex 28.86 109.348 3.23764
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 28.86 106.3 2.79999
-      vertex 28.86 109.71 2.61005
-      vertex 28.86 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 105.808 2.2
-      vertex 28.86 109.71 2.61005
-      vertex 28.86 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 109.71 2.61005
-      vertex 28.86 105.808 2.2
-      vertex 28.86 110 2.38756
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 110.338 2.2477
-      vertex 28.86 105.808 2.2
-      vertex 28.86 110.7 2.2
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 28.86 110 2.38756
-      vertex 28.86 105.808 2.2
-      vertex 28.86 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 16.86 106.3 2.79999
-      vertex 28.86 106.3 20.6
-      vertex 16.86 106.3 20.6
-    endloop
-  endfacet
-  facet normal 0 -1 -0
+  facet normal -0 -0.371391 -0.928477
     outer loop
       vertex 28.86 106.3 20.6
-      vertex 16.86 106.3 2.79999
-      vertex 28.86 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 0 -0.301131 -0.953583
-    outer loop
-      vertex 16.86 104.4 21.2
-      vertex 28.86 106.3 20.6
-      vertex 28.86 104.4 21.2
-    endloop
-  endfacet
-  facet normal -0 -0.301131 -0.953583
-    outer loop
-      vertex 28.86 106.3 20.6
-      vertex 16.86 104.4 21.2
+      vertex 16.86 104.8 21.2
       vertex 16.86 106.3 20.6
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 16.86 104.4 21.2
-      vertex 28.86 104.4 22
-      vertex 16.86 104.4 22
+      vertex 16.86 104.8 21.2
+      vertex 28.86 104.8 22
+      vertex 16.86 104.8 22
     endloop
   endfacet
   facet normal 0 -1 -0
     outer loop
-      vertex 28.86 104.4 22
-      vertex 16.86 104.4 21.2
-      vertex 28.86 104.4 21.2
+      vertex 28.86 104.8 22
+      vertex 16.86 104.8 21.2
+      vertex 28.86 104.8 21.2
     endloop
   endfacet
   facet normal 0 -0.768221 0.640184
     outer loop
-      vertex 16.86 104.4 22
-      vertex 28.86 106.3 24.28
-      vertex 16.86 106.3 24.28
+      vertex 16.86 104.8 22
+      vertex 28.86 106.3 23.8
+      vertex 16.86 106.3 23.8
     endloop
   endfacet
   facet normal 0 -0.768221 0.640184
     outer loop
-      vertex 28.86 106.3 24.28
-      vertex 16.86 104.4 22
-      vertex 28.86 104.4 22
+      vertex 28.86 106.3 23.8
+      vertex 16.86 104.8 22
+      vertex 28.86 104.8 22
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 16.86 107.9 24.28
-      vertex 28.86 106.3 24.28
-      vertex 28.86 107.9 24.28
+      vertex 16.86 107.9 23.8
+      vertex 28.86 106.3 23.8
+      vertex 28.86 107.9 23.8
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 28.86 106.3 24.28
-      vertex 16.86 107.9 24.28
-      vertex 16.86 106.3 24.28
+      vertex 28.86 106.3 23.8
+      vertex 16.86 107.9 23.8
+      vertex 16.86 106.3 23.8
     endloop
   endfacet
-  facet normal 0 0.997716 0.0675436
+  facet normal 0 1 -0
     outer loop
-      vertex 28.86 109.3 3.59999
-      vertex 16.86 107.9 24.28
-      vertex 28.86 107.9 24.28
+      vertex 28.86 107.9 13.15
+      vertex 16.86 107.9 23.8
+      vertex 28.86 107.9 23.8
     endloop
   endfacet
-  facet normal 0 0.997716 0.0675436
+  facet normal 0 1 0
     outer loop
-      vertex 16.86 107.9 24.28
-      vertex 28.86 109.3 3.59999
-      vertex 16.86 109.3 3.59999
+      vertex 16.86 107.9 23.8
+      vertex 28.86 107.9 13.15
+      vertex 16.86 107.9 13.15
     endloop
   endfacet
-  facet normal 0 0.99134 0.131321
+  facet normal 0 0.951941 0.306282
     outer loop
-      vertex 28.86 109.348 3.23764
-      vertex 16.86 109.3 3.59999
-      vertex 28.86 109.3 3.59999
+      vertex 28.86 110.297 5.7
+      vertex 16.86 107.9 13.15
+      vertex 28.86 107.9 13.15
     endloop
   endfacet
-  facet normal 0 0.99134 0.131321
+  facet normal 0 0.951941 0.306282
     outer loop
-      vertex 16.86 109.3 3.59999
-      vertex 28.86 109.348 3.23764
-      vertex 16.86 109.348 3.23764
+      vertex 16.86 107.9 13.15
+      vertex 28.86 110.297 5.7
+      vertex 16.86 110.297 5.7
     endloop
   endfacet
-  facet normal 0 0.923743 0.383012
+  facet normal 0 -1 0
     outer loop
-      vertex 28.86 109.488 2.89999
-      vertex 16.86 109.348 3.23764
-      vertex 28.86 109.348 3.23764
+      vertex 16.86 106.3 5.7
+      vertex 28.86 106.3 20.6
+      vertex 16.86 106.3 20.6
     endloop
   endfacet
-  facet normal 0 0.923743 0.383012
+  facet normal 0 -1 -0
     outer loop
-      vertex 16.86 109.348 3.23764
-      vertex 28.86 109.488 2.89999
-      vertex 16.86 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 0 0.793986 0.607936
-    outer loop
-      vertex 28.86 109.71 2.61005
-      vertex 16.86 109.488 2.89999
-      vertex 28.86 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 0 0.793986 0.607936
-    outer loop
-      vertex 16.86 109.488 2.89999
-      vertex 28.86 109.71 2.61005
-      vertex 16.86 109.71 2.61005
-    endloop
-  endfacet
-  facet normal -0 0.608701 0.793399
-    outer loop
-      vertex 16.86 110 2.38756
-      vertex 28.86 109.71 2.61005
-      vertex 28.86 110 2.38756
-    endloop
-  endfacet
-  facet normal 0 0.608701 0.793399
-    outer loop
-      vertex 28.86 109.71 2.61005
-      vertex 16.86 110 2.38756
-      vertex 16.86 109.71 2.61005
-    endloop
-  endfacet
-  facet normal -0 0.382347 0.924019
-    outer loop
-      vertex 16.86 110.338 2.2477
-      vertex 28.86 110 2.38756
-      vertex 28.86 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 0.382347 0.924019
-    outer loop
-      vertex 28.86 110 2.38756
-      vertex 16.86 110.338 2.2477
-      vertex 16.86 110 2.38756
-    endloop
-  endfacet
-  facet normal -0 0.130639 0.99143
-    outer loop
-      vertex 16.86 110.7 2.2
-      vertex 28.86 110.338 2.2477
-      vertex 28.86 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0.130639 0.99143
-    outer loop
-      vertex 28.86 110.338 2.2477
-      vertex 16.86 110.7 2.2
-      vertex 16.86 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 -0.773263 0.634086
-    outer loop
-      vertex 16.86 105.808 2.2
-      vertex 28.86 106.3 2.79999
-      vertex 16.86 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 0 -0.773263 0.634086
-    outer loop
-      vertex 28.86 106.3 2.79999
-      vertex 16.86 105.808 2.2
-      vertex 28.86 105.808 2.2
+      vertex 28.86 106.3 20.6
+      vertex 16.86 106.3 5.7
+      vertex 28.86 106.3 5.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 61.78 20.2 18.7
-      vertex 61.78 14 15.69
-      vertex 61.78 20.2 5.7
+      vertex 61.78 13.9 18.7
+      vertex 61.78 18.8 22.8
+      vertex 61.78 17.8 23.8
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 61.78 13.9 18.7
-      vertex 61.78 14 15.69
+      vertex 61.78 18.8 18.7
+      vertex 61.78 20.2 5.7
       vertex 61.78 20.2 18.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 61.78 14 15.69
+      vertex 61.78 18.8 22.8
       vertex 61.78 13.9 18.7
-      vertex 61.78 13.9 15.69
+      vertex 61.78 18.8 18.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 61.78 18.8 18.7
+      vertex 61.78 14 15.69
+      vertex 61.78 20.2 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -20467,18 +19690,67 @@ solid OpenSCAD_Model
       vertex 61.78 14 5.7
     endloop
   endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 61.78 13.9 18.7
+      vertex 61.78 17.8 23.8
+      vertex 61.78 13.9 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 61.78 18.8 18.7
+      vertex 61.78 13.9 18.7
+      vertex 61.78 14 15.69
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 61.78 13.9 18.7
+      vertex 61.78 13.9 15.69
+      vertex 61.78 14 15.69
+    endloop
+  endfacet
   facet normal -0 0 1
     outer loop
       vertex 57.78 20.2 18.7
-      vertex 61.78 13.9 18.7
+      vertex 61.78 18.8 18.7
       vertex 61.78 20.2 18.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 61.78 13.9 18.7
+      vertex 61.78 18.8 18.7
       vertex 57.78 20.2 18.7
+      vertex 57.78 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 57.78 13.9 15.69
       vertex 57.78 13.9 18.7
+      vertex 57.78 14 15.69
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 57.78 20.2 5.7
+      vertex 57.78 18.8 18.7
+      vertex 57.78 20.2 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 57.78 13.9 18.7
+      vertex 57.78 18.8 22.8
+      vertex 57.78 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 57.78 14 15.69
+      vertex 57.78 18.8 18.7
+      vertex 57.78 20.2 5.7
     endloop
   endfacet
   facet normal -1 0 0
@@ -20490,23 +19762,23 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 57.78 20.2 5.7
+      vertex 57.78 13.9 18.7
+      vertex 57.78 18.8 18.7
       vertex 57.78 14 15.69
-      vertex 57.78 20.2 18.7
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
+      vertex 57.78 18.8 22.8
       vertex 57.78 13.9 18.7
-      vertex 57.78 14 15.69
-      vertex 57.78 13.9 15.69
+      vertex 57.78 17.8 23.8
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
-      vertex 57.78 14 15.69
+      vertex 57.78 17.8 23.8
       vertex 57.78 13.9 18.7
-      vertex 57.78 20.2 18.7
+      vertex 57.78 13.9 23.8
     endloop
   endfacet
   facet normal 0 1 -0
@@ -20537,25 +19809,88 @@ solid OpenSCAD_Model
       vertex 61.78 13.9 15.69
     endloop
   endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 57.78 17.8 23.8
+      vertex 61.78 13.9 23.8
+      vertex 61.78 17.8 23.8
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 61.78 13.9 23.8
+      vertex 57.78 17.8 23.8
+      vertex 57.78 13.9 23.8
+    endloop
+  endfacet
+  facet normal 0 0.707107 0.707107
+    outer loop
+      vertex 61.78 18.8 22.8
+      vertex 57.78 17.8 23.8
+      vertex 61.78 17.8 23.8
+    endloop
+  endfacet
+  facet normal 0 0.707107 0.707107
+    outer loop
+      vertex 57.78 17.8 23.8
+      vertex 61.78 18.8 22.8
+      vertex 57.78 18.8 22.8
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 57.78 13.9 18.7
+      vertex 61.78 13.9 23.8
+      vertex 57.78 13.9 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 61.78 13.9 23.8
+      vertex 57.78 13.9 18.7
+      vertex 61.78 13.9 18.7
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 61.78 18.8 18.7
+      vertex 57.78 18.8 22.8
+      vertex 61.78 18.8 22.8
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 57.78 18.8 22.8
+      vertex 61.78 18.8 18.7
+      vertex 57.78 18.8 18.7
+    endloop
+  endfacet
   facet normal 1 0 0
     outer loop
-      vertex 79.38 20.2 18.7
-      vertex 79.38 14 15.69
-      vertex 79.38 20.2 5.7
+      vertex 79.38 13.9 18.7
+      vertex 79.38 18.8 22.8
+      vertex 79.38 17.8 23.8
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 79.38 13.9 18.7
-      vertex 79.38 14 15.69
+      vertex 79.38 18.8 18.7
+      vertex 79.38 20.2 5.7
       vertex 79.38 20.2 18.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 79.38 14 15.69
+      vertex 79.38 18.8 22.8
       vertex 79.38 13.9 18.7
-      vertex 79.38 13.9 15.69
+      vertex 79.38 18.8 18.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 79.38 18.8 18.7
+      vertex 79.38 14 15.69
+      vertex 79.38 20.2 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -20565,18 +19900,67 @@ solid OpenSCAD_Model
       vertex 79.38 14 5.7
     endloop
   endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 79.38 13.9 18.7
+      vertex 79.38 17.8 23.8
+      vertex 79.38 13.9 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 79.38 18.8 18.7
+      vertex 79.38 13.9 18.7
+      vertex 79.38 14 15.69
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 79.38 13.9 18.7
+      vertex 79.38 13.9 15.69
+      vertex 79.38 14 15.69
+    endloop
+  endfacet
   facet normal -0 0 1
     outer loop
       vertex 75.38 20.2 18.7
-      vertex 79.38 13.9 18.7
+      vertex 79.38 18.8 18.7
       vertex 79.38 20.2 18.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 79.38 13.9 18.7
+      vertex 79.38 18.8 18.7
       vertex 75.38 20.2 18.7
+      vertex 75.38 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 75.38 13.9 15.69
       vertex 75.38 13.9 18.7
+      vertex 75.38 14 15.69
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 75.38 20.2 5.7
+      vertex 75.38 18.8 18.7
+      vertex 75.38 20.2 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 75.38 13.9 18.7
+      vertex 75.38 18.8 22.8
+      vertex 75.38 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 75.38 14 15.69
+      vertex 75.38 18.8 18.7
+      vertex 75.38 20.2 5.7
     endloop
   endfacet
   facet normal -1 0 0
@@ -20588,23 +19972,23 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 75.38 20.2 5.7
+      vertex 75.38 13.9 18.7
+      vertex 75.38 18.8 18.7
       vertex 75.38 14 15.69
-      vertex 75.38 20.2 18.7
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
+      vertex 75.38 18.8 22.8
       vertex 75.38 13.9 18.7
-      vertex 75.38 14 15.69
-      vertex 75.38 13.9 15.69
+      vertex 75.38 17.8 23.8
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
-      vertex 75.38 14 15.69
+      vertex 75.38 17.8 23.8
       vertex 75.38 13.9 18.7
-      vertex 75.38 20.2 18.7
+      vertex 75.38 13.9 23.8
     endloop
   endfacet
   facet normal 0 1 -0
@@ -20635,354 +20019,242 @@ solid OpenSCAD_Model
       vertex 79.38 13.9 15.69
     endloop
   endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 15.7 3.59999
-      vertex 62.58 18.7 20.6
-      vertex 62.58 18.7 2.79999
-    endloop
-  endfacet
-  facet normal -1 0 -0
-    outer loop
-      vertex 62.58 17.1 24.28
-      vertex 62.58 18.7 20.6
-      vertex 62.58 15.7 3.59999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 18.7 20.6
-      vertex 62.58 17.1 24.28
-      vertex 62.58 18.7 24.28
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 15.29 2.61005
-      vertex 62.58 18.7 2.79999
-      vertex 62.58 19.1918 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 18.7 2.79999
-      vertex 62.58 15.6523 3.23764
-      vertex 62.58 15.7 3.59999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 18.7 2.79999
-      vertex 62.58 15.5124 2.89999
-      vertex 62.58 15.6523 3.23764
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 62.58 18.7 2.79999
-      vertex 62.58 15.29 2.61005
-      vertex 62.58 15.5124 2.89999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 19.1918 2.2
-      vertex 62.58 15 2.38756
-      vertex 62.58 15.29 2.61005
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 19.1918 2.2
-      vertex 62.58 14.6624 2.2477
-      vertex 62.58 15 2.38756
-    endloop
-  endfacet
-  facet normal -1 0 -0
-    outer loop
-      vertex 62.58 14.6624 2.2477
-      vertex 62.58 19.1918 2.2
-      vertex 62.58 14.3 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 18.7 20.6
-      vertex 62.58 20.6 22
-      vertex 62.58 20.6 21.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 62.58 20.6 22
-      vertex 62.58 18.7 20.6
-      vertex 62.58 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 18.7 20.6
-      vertex 74.58 20.6 22
-      vertex 74.58 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 20.6 22
-      vertex 74.58 18.7 20.6
-      vertex 74.58 20.6 21.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 74.58 17.1 24.28
-      vertex 74.58 18.7 20.6
-      vertex 74.58 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 18.7 20.6
-      vertex 74.58 17.1 24.28
-      vertex 74.58 15.7 3.59999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 18.7 20.6
-      vertex 74.58 15.7 3.59999
-      vertex 74.58 18.7 2.79999
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 74.58 15.6523 3.23764
-      vertex 74.58 18.7 2.79999
-      vertex 74.58 15.7 3.59999
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 74.58 15.5124 2.89999
-      vertex 74.58 18.7 2.79999
-      vertex 74.58 15.6523 3.23764
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 15.29 2.61005
-      vertex 74.58 18.7 2.79999
-      vertex 74.58 15.5124 2.89999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 18.7 2.79999
-      vertex 74.58 15.29 2.61005
-      vertex 74.58 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 74.58 15 2.38756
-      vertex 74.58 19.1918 2.2
-      vertex 74.58 15.29 2.61005
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 74.58 14.6624 2.2477
-      vertex 74.58 19.1918 2.2
-      vertex 74.58 15 2.38756
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 19.1918 2.2
-      vertex 74.58 14.6624 2.2477
-      vertex 74.58 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 74.58 18.7 2.79999
-      vertex 62.58 18.7 20.6
-      vertex 74.58 18.7 20.6
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 62.58 18.7 20.6
-      vertex 74.58 18.7 2.79999
-      vertex 62.58 18.7 2.79999
-    endloop
-  endfacet
-  facet normal 0 0.301131 -0.953583
-    outer loop
-      vertex 62.58 18.7 20.6
-      vertex 74.58 20.6 21.2
-      vertex 74.58 18.7 20.6
-    endloop
-  endfacet
-  facet normal 0 0.301131 -0.953583
-    outer loop
-      vertex 74.58 20.6 21.2
-      vertex 62.58 18.7 20.6
-      vertex 62.58 20.6 21.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 74.58 20.6 21.2
-      vertex 62.58 20.6 22
-      vertex 74.58 20.6 22
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 62.58 20.6 22
-      vertex 74.58 20.6 21.2
-      vertex 62.58 20.6 21.2
-    endloop
-  endfacet
-  facet normal 0 0.768221 0.640184
-    outer loop
-      vertex 74.58 20.6 22
-      vertex 62.58 18.7 24.28
-      vertex 74.58 18.7 24.28
-    endloop
-  endfacet
-  facet normal 0 0.768221 0.640184
-    outer loop
-      vertex 62.58 18.7 24.28
-      vertex 74.58 20.6 22
-      vertex 62.58 20.6 22
-    endloop
-  endfacet
   facet normal -0 0 1
     outer loop
-      vertex 62.58 18.7 24.28
-      vertex 74.58 17.1 24.28
-      vertex 74.58 18.7 24.28
+      vertex 75.38 17.8 23.8
+      vertex 79.38 13.9 23.8
+      vertex 79.38 17.8 23.8
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 74.58 17.1 24.28
-      vertex 62.58 18.7 24.28
-      vertex 62.58 17.1 24.28
+      vertex 79.38 13.9 23.8
+      vertex 75.38 17.8 23.8
+      vertex 75.38 13.9 23.8
     endloop
   endfacet
-  facet normal 0 -0.997716 0.0675436
+  facet normal 0 0.707107 0.707107
     outer loop
-      vertex 62.58 15.7 3.59999
-      vertex 74.58 17.1 24.28
-      vertex 62.58 17.1 24.28
+      vertex 79.38 18.8 22.8
+      vertex 75.38 17.8 23.8
+      vertex 79.38 17.8 23.8
     endloop
   endfacet
-  facet normal 0 -0.997716 0.0675436
+  facet normal 0 0.707107 0.707107
     outer loop
-      vertex 74.58 17.1 24.28
-      vertex 62.58 15.7 3.59999
-      vertex 74.58 15.7 3.59999
+      vertex 75.38 17.8 23.8
+      vertex 79.38 18.8 22.8
+      vertex 75.38 18.8 22.8
     endloop
   endfacet
-  facet normal 0 -0.991446 0.130515
+  facet normal 0 -1 0
     outer loop
-      vertex 62.58 15.6523 3.23764
-      vertex 74.58 15.7 3.59999
-      vertex 62.58 15.7 3.59999
+      vertex 75.38 13.9 18.7
+      vertex 79.38 13.9 23.8
+      vertex 75.38 13.9 23.8
     endloop
   endfacet
-  facet normal 0 -0.991446 0.130515
+  facet normal 0 -1 -0
     outer loop
-      vertex 74.58 15.7 3.59999
-      vertex 62.58 15.6523 3.23764
-      vertex 74.58 15.6523 3.23764
+      vertex 79.38 13.9 23.8
+      vertex 75.38 13.9 18.7
+      vertex 79.38 13.9 18.7
     endloop
   endfacet
-  facet normal 0 -0.92384 0.382779
+  facet normal 0 1 -0
     outer loop
-      vertex 62.58 15.5124 2.89999
-      vertex 74.58 15.6523 3.23764
-      vertex 62.58 15.6523 3.23764
+      vertex 79.38 18.8 18.7
+      vertex 75.38 18.8 22.8
+      vertex 79.38 18.8 22.8
     endloop
   endfacet
-  facet normal 0 -0.92384 0.382779
+  facet normal 0 1 0
     outer loop
-      vertex 74.58 15.6523 3.23764
-      vertex 62.58 15.5124 2.89999
-      vertex 74.58 15.5124 2.89999
+      vertex 75.38 18.8 22.8
+      vertex 79.38 18.8 18.7
+      vertex 75.38 18.8 18.7
     endloop
   endfacet
-  facet normal 0 -0.793457 0.608626
+  facet normal -1 0 0
     outer loop
-      vertex 62.58 15.29 2.61005
-      vertex 74.58 15.5124 2.89999
-      vertex 62.58 15.5124 2.89999
+      vertex 62.58 17.1 13.15
+      vertex 62.58 18.7 20.6
+      vertex 62.58 18.7 5.7
     endloop
   endfacet
-  facet normal 0 -0.793457 0.608626
+  facet normal -1 0 0
     outer loop
-      vertex 74.58 15.5124 2.89999
-      vertex 62.58 15.29 2.61005
-      vertex 74.58 15.29 2.61005
+      vertex 62.58 17.1 23.8
+      vertex 62.58 18.7 20.6
+      vertex 62.58 17.1 13.15
     endloop
   endfacet
-  facet normal 0 -0.608701 0.793399
+  facet normal -1 0 -0
     outer loop
-      vertex 62.58 15.29 2.61005
-      vertex 74.58 15 2.38756
-      vertex 74.58 15.29 2.61005
+      vertex 62.58 17.1 13.15
+      vertex 62.58 18.7 5.7
+      vertex 62.58 14.7032 5.7
     endloop
   endfacet
-  facet normal 0 -0.608701 0.793399
+  facet normal -1 0 0
     outer loop
-      vertex 74.58 15 2.38756
-      vertex 62.58 15.29 2.61005
-      vertex 62.58 15 2.38756
+      vertex 62.58 18.7 20.6
+      vertex 62.58 20.2 22
+      vertex 62.58 20.2 21.2
     endloop
   endfacet
-  facet normal 0 -0.382734 0.923859
+  facet normal -1 -0 0
     outer loop
-      vertex 62.58 15 2.38756
-      vertex 74.58 14.6624 2.2477
-      vertex 74.58 15 2.38756
+      vertex 62.58 20.2 22
+      vertex 62.58 18.7 20.6
+      vertex 62.58 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.382734 0.923859
+  facet normal -1 0 0
     outer loop
-      vertex 74.58 14.6624 2.2477
-      vertex 62.58 15 2.38756
-      vertex 62.58 14.6624 2.2477
+      vertex 62.58 18.7 20.6
+      vertex 62.58 17.1 23.8
+      vertex 62.58 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.130497 0.991449
+  facet normal 1 0 0
     outer loop
-      vertex 62.58 14.6624 2.2477
-      vertex 74.58 14.3 2.2
-      vertex 74.58 14.6624 2.2477
+      vertex 74.58 18.7 20.6
+      vertex 74.58 20.2 22
+      vertex 74.58 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.130497 0.991449
+  facet normal 1 0 0
     outer loop
-      vertex 74.58 14.3 2.2
-      vertex 62.58 14.6624 2.2477
-      vertex 62.58 14.3 2.2
+      vertex 74.58 20.2 22
+      vertex 74.58 18.7 20.6
+      vertex 74.58 20.2 21.2
     endloop
   endfacet
-  facet normal 0 0.773389 0.633932
+  facet normal 1 -0 0
     outer loop
-      vertex 74.58 19.1918 2.2
-      vertex 62.58 18.7 2.79999
-      vertex 74.58 18.7 2.79999
+      vertex 74.58 17.1 23.8
+      vertex 74.58 18.7 20.6
+      vertex 74.58 18.7 23.8
     endloop
   endfacet
-  facet normal 0 0.773389 0.633932
+  facet normal 1 0 0
     outer loop
-      vertex 62.58 18.7 2.79999
-      vertex 74.58 19.1918 2.2
-      vertex 62.58 19.1918 2.2
+      vertex 74.58 18.7 20.6
+      vertex 74.58 17.1 23.8
+      vertex 74.58 17.1 13.15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 74.58 18.7 20.6
+      vertex 74.58 17.1 13.15
+      vertex 74.58 18.7 5.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 74.58 18.7 5.7
+      vertex 74.58 17.1 13.15
+      vertex 74.58 14.7032 5.7
+    endloop
+  endfacet
+  facet normal 0 0.371391 -0.928477
+    outer loop
+      vertex 62.58 18.7 20.6
+      vertex 74.58 20.2 21.2
+      vertex 74.58 18.7 20.6
+    endloop
+  endfacet
+  facet normal 0 0.371391 -0.928477
+    outer loop
+      vertex 74.58 20.2 21.2
+      vertex 62.58 18.7 20.6
+      vertex 62.58 20.2 21.2
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 74.58 20.2 21.2
+      vertex 62.58 20.2 22
+      vertex 74.58 20.2 22
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 62.58 20.2 22
+      vertex 74.58 20.2 21.2
+      vertex 62.58 20.2 21.2
+    endloop
+  endfacet
+  facet normal 0 0.768221 0.640184
+    outer loop
+      vertex 74.58 20.2 22
+      vertex 62.58 18.7 23.8
+      vertex 74.58 18.7 23.8
+    endloop
+  endfacet
+  facet normal 0 0.768221 0.640184
+    outer loop
+      vertex 62.58 18.7 23.8
+      vertex 74.58 20.2 22
+      vertex 62.58 20.2 22
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 62.58 18.7 23.8
+      vertex 74.58 17.1 23.8
+      vertex 74.58 18.7 23.8
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 74.58 17.1 23.8
+      vertex 62.58 18.7 23.8
+      vertex 62.58 17.1 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 62.58 17.1 13.15
+      vertex 74.58 17.1 23.8
+      vertex 62.58 17.1 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 74.58 17.1 23.8
+      vertex 62.58 17.1 13.15
+      vertex 74.58 17.1 13.15
+    endloop
+  endfacet
+  facet normal 0 -0.951948 0.306259
+    outer loop
+      vertex 62.58 14.7032 5.7
+      vertex 74.58 17.1 13.15
+      vertex 62.58 17.1 13.15
+    endloop
+  endfacet
+  facet normal 0 -0.951948 0.306259
+    outer loop
+      vertex 74.58 17.1 13.15
+      vertex 62.58 14.7032 5.7
+      vertex 74.58 14.7032 5.7
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 74.58 18.7 5.7
+      vertex 62.58 18.7 20.6
+      vertex 74.58 18.7 20.6
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 62.58 18.7 20.6
+      vertex 74.58 18.7 5.7
+      vertex 62.58 18.7 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -21183,373 +20455,212 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 62.58 106.3 20.6
-      vertex 62.58 109.3 3.59999
-      vertex 62.58 106.3 2.79999
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 62.58 109.348 3.23764
-      vertex 62.58 106.3 2.79999
-      vertex 62.58 109.3 3.59999
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 62.58 109.488 2.89999
-      vertex 62.58 106.3 2.79999
-      vertex 62.58 109.348 3.23764
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 109.71 2.61005
-      vertex 62.58 106.3 2.79999
-      vertex 62.58 109.488 2.89999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 105.808 2.2
-      vertex 62.58 109.71 2.61005
-      vertex 62.58 110 2.38756
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 105.808 2.2
-      vertex 62.58 110 2.38756
-      vertex 62.58 110.338 2.2477
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 62.58 109.71 2.61005
-      vertex 62.58 105.808 2.2
-      vertex 62.58 106.3 2.79999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 105.808 2.2
-      vertex 62.58 110.338 2.2477
-      vertex 62.58 110.7 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 62.58 109.3 3.59999
-      vertex 62.58 106.3 20.6
-      vertex 62.58 107.9 24.28
+      vertex 62.58 106.3 5.7
+      vertex 62.58 107.9 13.15
+      vertex 62.58 110.297 5.7
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
       vertex 62.58 106.3 20.6
-      vertex 62.58 106.3 24.28
-      vertex 62.58 107.9 24.28
+      vertex 62.58 107.9 13.15
+      vertex 62.58 106.3 5.7
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 62.58 104.4 22
+      vertex 62.58 107.9 13.15
       vertex 62.58 106.3 20.6
-      vertex 62.58 104.4 21.2
+      vertex 62.58 107.9 23.8
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
       vertex 62.58 106.3 20.6
-      vertex 62.58 104.4 22
-      vertex 62.58 106.3 24.28
+      vertex 62.58 106.3 23.8
+      vertex 62.58 107.9 23.8
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 62.58 104.8 22
+      vertex 62.58 106.3 20.6
+      vertex 62.58 104.8 21.2
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 62.58 106.3 20.6
+      vertex 62.58 104.8 22
+      vertex 62.58 106.3 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 74.58 106.3 20.6
+      vertex 74.58 107.9 23.8
+      vertex 74.58 106.3 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 74.58 107.9 23.8
+      vertex 74.58 106.3 20.6
+      vertex 74.58 107.9 13.15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 74.58 107.9 13.15
+      vertex 74.58 106.3 5.7
+      vertex 74.58 110.297 5.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 74.58 106.3 5.7
+      vertex 74.58 107.9 13.15
+      vertex 74.58 106.3 20.6
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 74.58 104.4 22
+      vertex 74.58 104.8 22
       vertex 74.58 106.3 20.6
-      vertex 74.58 106.3 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 106.3 20.6
-      vertex 74.58 104.4 22
-      vertex 74.58 104.4 21.2
+      vertex 74.58 106.3 23.8
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
       vertex 74.58 106.3 20.6
-      vertex 74.58 107.9 24.28
-      vertex 74.58 106.3 24.28
+      vertex 74.58 104.8 22
+      vertex 74.58 104.8 21.2
     endloop
   endfacet
-  facet normal 1 0 0
+  facet normal 0 -0.371391 -0.928477
     outer loop
-      vertex 74.58 107.9 24.28
+      vertex 62.58 104.8 21.2
       vertex 74.58 106.3 20.6
-      vertex 74.58 109.3 3.59999
+      vertex 74.58 104.8 21.2
     endloop
   endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 106.3 2.79999
-      vertex 74.58 109.3 3.59999
-      vertex 74.58 106.3 20.6
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 109.3 3.59999
-      vertex 74.58 106.3 2.79999
-      vertex 74.58 109.348 3.23764
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 106.3 2.79999
-      vertex 74.58 109.488 2.89999
-      vertex 74.58 109.348 3.23764
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 74.58 106.3 2.79999
-      vertex 74.58 109.71 2.61005
-      vertex 74.58 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 105.808 2.2
-      vertex 74.58 109.71 2.61005
-      vertex 74.58 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 109.71 2.61005
-      vertex 74.58 105.808 2.2
-      vertex 74.58 110 2.38756
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 110.338 2.2477
-      vertex 74.58 105.808 2.2
-      vertex 74.58 110.7 2.2
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 74.58 110 2.38756
-      vertex 74.58 105.808 2.2
-      vertex 74.58 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 62.58 106.3 2.79999
-      vertex 74.58 106.3 20.6
-      vertex 62.58 106.3 20.6
-    endloop
-  endfacet
-  facet normal 0 -1 -0
+  facet normal -0 -0.371391 -0.928477
     outer loop
       vertex 74.58 106.3 20.6
-      vertex 62.58 106.3 2.79999
-      vertex 74.58 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 0 -0.301131 -0.953583
-    outer loop
-      vertex 62.58 104.4 21.2
-      vertex 74.58 106.3 20.6
-      vertex 74.58 104.4 21.2
-    endloop
-  endfacet
-  facet normal -0 -0.301131 -0.953583
-    outer loop
-      vertex 74.58 106.3 20.6
-      vertex 62.58 104.4 21.2
+      vertex 62.58 104.8 21.2
       vertex 62.58 106.3 20.6
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 62.58 104.4 21.2
-      vertex 74.58 104.4 22
-      vertex 62.58 104.4 22
+      vertex 62.58 104.8 21.2
+      vertex 74.58 104.8 22
+      vertex 62.58 104.8 22
     endloop
   endfacet
   facet normal 0 -1 -0
     outer loop
-      vertex 74.58 104.4 22
-      vertex 62.58 104.4 21.2
-      vertex 74.58 104.4 21.2
+      vertex 74.58 104.8 22
+      vertex 62.58 104.8 21.2
+      vertex 74.58 104.8 21.2
     endloop
   endfacet
   facet normal 0 -0.768221 0.640184
     outer loop
-      vertex 62.58 104.4 22
-      vertex 74.58 106.3 24.28
-      vertex 62.58 106.3 24.28
+      vertex 62.58 104.8 22
+      vertex 74.58 106.3 23.8
+      vertex 62.58 106.3 23.8
     endloop
   endfacet
   facet normal 0 -0.768221 0.640184
     outer loop
-      vertex 74.58 106.3 24.28
-      vertex 62.58 104.4 22
-      vertex 74.58 104.4 22
+      vertex 74.58 106.3 23.8
+      vertex 62.58 104.8 22
+      vertex 74.58 104.8 22
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 62.58 107.9 24.28
-      vertex 74.58 106.3 24.28
-      vertex 74.58 107.9 24.28
+      vertex 62.58 107.9 23.8
+      vertex 74.58 106.3 23.8
+      vertex 74.58 107.9 23.8
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 74.58 106.3 24.28
-      vertex 62.58 107.9 24.28
-      vertex 62.58 106.3 24.28
+      vertex 74.58 106.3 23.8
+      vertex 62.58 107.9 23.8
+      vertex 62.58 106.3 23.8
     endloop
   endfacet
-  facet normal 0 0.997716 0.0675436
+  facet normal 0 1 -0
     outer loop
-      vertex 74.58 109.3 3.59999
-      vertex 62.58 107.9 24.28
-      vertex 74.58 107.9 24.28
+      vertex 74.58 107.9 13.15
+      vertex 62.58 107.9 23.8
+      vertex 74.58 107.9 23.8
     endloop
   endfacet
-  facet normal 0 0.997716 0.0675436
+  facet normal 0 1 0
     outer loop
-      vertex 62.58 107.9 24.28
-      vertex 74.58 109.3 3.59999
-      vertex 62.58 109.3 3.59999
+      vertex 62.58 107.9 23.8
+      vertex 74.58 107.9 13.15
+      vertex 62.58 107.9 13.15
     endloop
   endfacet
-  facet normal 0 0.99134 0.131321
+  facet normal 0 0.951941 0.306282
     outer loop
-      vertex 74.58 109.348 3.23764
-      vertex 62.58 109.3 3.59999
-      vertex 74.58 109.3 3.59999
+      vertex 74.58 110.297 5.7
+      vertex 62.58 107.9 13.15
+      vertex 74.58 107.9 13.15
     endloop
   endfacet
-  facet normal 0 0.99134 0.131321
+  facet normal 0 0.951941 0.306282
     outer loop
-      vertex 62.58 109.3 3.59999
-      vertex 74.58 109.348 3.23764
-      vertex 62.58 109.348 3.23764
+      vertex 62.58 107.9 13.15
+      vertex 74.58 110.297 5.7
+      vertex 62.58 110.297 5.7
     endloop
   endfacet
-  facet normal 0 0.923743 0.383012
+  facet normal 0 -1 0
     outer loop
-      vertex 74.58 109.488 2.89999
-      vertex 62.58 109.348 3.23764
-      vertex 74.58 109.348 3.23764
+      vertex 62.58 106.3 5.7
+      vertex 74.58 106.3 20.6
+      vertex 62.58 106.3 20.6
     endloop
   endfacet
-  facet normal 0 0.923743 0.383012
+  facet normal 0 -1 -0
     outer loop
-      vertex 62.58 109.348 3.23764
-      vertex 74.58 109.488 2.89999
-      vertex 62.58 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 0 0.793986 0.607936
-    outer loop
-      vertex 74.58 109.71 2.61005
-      vertex 62.58 109.488 2.89999
-      vertex 74.58 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 0 0.793986 0.607936
-    outer loop
-      vertex 62.58 109.488 2.89999
-      vertex 74.58 109.71 2.61005
-      vertex 62.58 109.71 2.61005
-    endloop
-  endfacet
-  facet normal -0 0.608701 0.793399
-    outer loop
-      vertex 62.58 110 2.38756
-      vertex 74.58 109.71 2.61005
-      vertex 74.58 110 2.38756
-    endloop
-  endfacet
-  facet normal 0 0.608701 0.793399
-    outer loop
-      vertex 74.58 109.71 2.61005
-      vertex 62.58 110 2.38756
-      vertex 62.58 109.71 2.61005
-    endloop
-  endfacet
-  facet normal -0 0.382347 0.924019
-    outer loop
-      vertex 62.58 110.338 2.2477
-      vertex 74.58 110 2.38756
-      vertex 74.58 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 0.382347 0.924019
-    outer loop
-      vertex 74.58 110 2.38756
-      vertex 62.58 110.338 2.2477
-      vertex 62.58 110 2.38756
-    endloop
-  endfacet
-  facet normal -0 0.130639 0.99143
-    outer loop
-      vertex 62.58 110.7 2.2
-      vertex 74.58 110.338 2.2477
-      vertex 74.58 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0.130639 0.99143
-    outer loop
-      vertex 74.58 110.338 2.2477
-      vertex 62.58 110.7 2.2
-      vertex 62.58 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 -0.773263 0.634086
-    outer loop
-      vertex 62.58 105.808 2.2
-      vertex 74.58 106.3 2.79999
-      vertex 62.58 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 0 -0.773263 0.634086
-    outer loop
-      vertex 74.58 106.3 2.79999
-      vertex 62.58 105.808 2.2
-      vertex 74.58 105.808 2.2
+      vertex 74.58 106.3 20.6
+      vertex 62.58 106.3 5.7
+      vertex 74.58 106.3 5.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 107.5 20.2 18.7
-      vertex 107.5 14 15.69
-      vertex 107.5 20.2 5.7
+      vertex 107.5 13.9 18.7
+      vertex 107.5 18.8 22.8
+      vertex 107.5 17.8 23.8
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 107.5 13.9 18.7
-      vertex 107.5 14 15.69
+      vertex 107.5 18.8 18.7
+      vertex 107.5 20.2 5.7
       vertex 107.5 20.2 18.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 107.5 14 15.69
+      vertex 107.5 18.8 22.8
       vertex 107.5 13.9 18.7
-      vertex 107.5 13.9 15.69
+      vertex 107.5 18.8 18.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 107.5 18.8 18.7
+      vertex 107.5 14 15.69
+      vertex 107.5 20.2 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -21559,18 +20670,67 @@ solid OpenSCAD_Model
       vertex 107.5 14 5.7
     endloop
   endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 107.5 13.9 18.7
+      vertex 107.5 17.8 23.8
+      vertex 107.5 13.9 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 107.5 18.8 18.7
+      vertex 107.5 13.9 18.7
+      vertex 107.5 14 15.69
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 107.5 13.9 18.7
+      vertex 107.5 13.9 15.69
+      vertex 107.5 14 15.69
+    endloop
+  endfacet
   facet normal -0 0 1
     outer loop
       vertex 103.5 20.2 18.7
-      vertex 107.5 13.9 18.7
+      vertex 107.5 18.8 18.7
       vertex 107.5 20.2 18.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 107.5 13.9 18.7
+      vertex 107.5 18.8 18.7
       vertex 103.5 20.2 18.7
+      vertex 103.5 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 103.5 13.9 15.69
       vertex 103.5 13.9 18.7
+      vertex 103.5 14 15.69
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 103.5 20.2 5.7
+      vertex 103.5 18.8 18.7
+      vertex 103.5 20.2 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 103.5 13.9 18.7
+      vertex 103.5 18.8 22.8
+      vertex 103.5 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 103.5 14 15.69
+      vertex 103.5 18.8 18.7
+      vertex 103.5 20.2 5.7
     endloop
   endfacet
   facet normal -1 0 0
@@ -21582,23 +20742,23 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 103.5 20.2 5.7
+      vertex 103.5 13.9 18.7
+      vertex 103.5 18.8 18.7
       vertex 103.5 14 15.69
-      vertex 103.5 20.2 18.7
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
+      vertex 103.5 18.8 22.8
       vertex 103.5 13.9 18.7
-      vertex 103.5 14 15.69
-      vertex 103.5 13.9 15.69
+      vertex 103.5 17.8 23.8
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
-      vertex 103.5 14 15.69
+      vertex 103.5 17.8 23.8
       vertex 103.5 13.9 18.7
-      vertex 103.5 20.2 18.7
+      vertex 103.5 13.9 23.8
     endloop
   endfacet
   facet normal 0 1 -0
@@ -21629,25 +20789,88 @@ solid OpenSCAD_Model
       vertex 107.5 13.9 15.69
     endloop
   endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 103.5 17.8 23.8
+      vertex 107.5 13.9 23.8
+      vertex 107.5 17.8 23.8
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 107.5 13.9 23.8
+      vertex 103.5 17.8 23.8
+      vertex 103.5 13.9 23.8
+    endloop
+  endfacet
+  facet normal 0 0.707107 0.707107
+    outer loop
+      vertex 107.5 18.8 22.8
+      vertex 103.5 17.8 23.8
+      vertex 107.5 17.8 23.8
+    endloop
+  endfacet
+  facet normal 0 0.707107 0.707107
+    outer loop
+      vertex 103.5 17.8 23.8
+      vertex 107.5 18.8 22.8
+      vertex 103.5 18.8 22.8
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 103.5 13.9 18.7
+      vertex 107.5 13.9 23.8
+      vertex 103.5 13.9 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 107.5 13.9 23.8
+      vertex 103.5 13.9 18.7
+      vertex 107.5 13.9 18.7
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 107.5 18.8 18.7
+      vertex 103.5 18.8 22.8
+      vertex 107.5 18.8 22.8
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 103.5 18.8 22.8
+      vertex 107.5 18.8 18.7
+      vertex 103.5 18.8 18.7
+    endloop
+  endfacet
   facet normal 1 0 0
     outer loop
-      vertex 125.1 20.2 18.7
-      vertex 125.1 14 15.69
-      vertex 125.1 20.2 5.7
+      vertex 125.1 13.9 18.7
+      vertex 125.1 18.8 22.8
+      vertex 125.1 17.8 23.8
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 125.1 13.9 18.7
-      vertex 125.1 14 15.69
+      vertex 125.1 18.8 18.7
+      vertex 125.1 20.2 5.7
       vertex 125.1 20.2 18.7
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
-      vertex 125.1 14 15.69
+      vertex 125.1 18.8 22.8
       vertex 125.1 13.9 18.7
-      vertex 125.1 13.9 15.69
+      vertex 125.1 18.8 18.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 125.1 18.8 18.7
+      vertex 125.1 14 15.69
+      vertex 125.1 20.2 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -21657,18 +20880,67 @@ solid OpenSCAD_Model
       vertex 125.1 14 5.7
     endloop
   endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 125.1 13.9 18.7
+      vertex 125.1 17.8 23.8
+      vertex 125.1 13.9 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 125.1 18.8 18.7
+      vertex 125.1 13.9 18.7
+      vertex 125.1 14 15.69
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 125.1 13.9 18.7
+      vertex 125.1 13.9 15.69
+      vertex 125.1 14 15.69
+    endloop
+  endfacet
   facet normal -0 0 1
     outer loop
       vertex 121.1 20.2 18.7
-      vertex 125.1 13.9 18.7
+      vertex 125.1 18.8 18.7
       vertex 125.1 20.2 18.7
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 125.1 13.9 18.7
+      vertex 125.1 18.8 18.7
       vertex 121.1 20.2 18.7
+      vertex 121.1 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 121.1 13.9 15.69
       vertex 121.1 13.9 18.7
+      vertex 121.1 14 15.69
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 121.1 20.2 5.7
+      vertex 121.1 18.8 18.7
+      vertex 121.1 20.2 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 121.1 13.9 18.7
+      vertex 121.1 18.8 22.8
+      vertex 121.1 18.8 18.7
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 121.1 14 15.69
+      vertex 121.1 18.8 18.7
+      vertex 121.1 20.2 5.7
     endloop
   endfacet
   facet normal -1 0 0
@@ -21680,23 +20952,23 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 121.1 20.2 5.7
+      vertex 121.1 13.9 18.7
+      vertex 121.1 18.8 18.7
       vertex 121.1 14 15.69
-      vertex 121.1 20.2 18.7
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
+      vertex 121.1 18.8 22.8
       vertex 121.1 13.9 18.7
-      vertex 121.1 14 15.69
-      vertex 121.1 13.9 15.69
+      vertex 121.1 17.8 23.8
     endloop
   endfacet
-  facet normal -1 0 0
+  facet normal -1 -0 0
     outer loop
-      vertex 121.1 14 15.69
+      vertex 121.1 17.8 23.8
       vertex 121.1 13.9 18.7
-      vertex 121.1 20.2 18.7
+      vertex 121.1 13.9 23.8
     endloop
   endfacet
   facet normal 0 1 -0
@@ -21727,354 +20999,242 @@ solid OpenSCAD_Model
       vertex 125.1 13.9 15.69
     endloop
   endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 15.7 3.59999
-      vertex 108.3 18.7 20.6
-      vertex 108.3 18.7 2.79999
-    endloop
-  endfacet
-  facet normal -1 0 -0
-    outer loop
-      vertex 108.3 17.1 24.28
-      vertex 108.3 18.7 20.6
-      vertex 108.3 15.7 3.59999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 18.7 20.6
-      vertex 108.3 17.1 24.28
-      vertex 108.3 18.7 24.28
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 15.29 2.61005
-      vertex 108.3 18.7 2.79999
-      vertex 108.3 19.1918 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 18.7 2.79999
-      vertex 108.3 15.6523 3.23764
-      vertex 108.3 15.7 3.59999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 18.7 2.79999
-      vertex 108.3 15.5124 2.89999
-      vertex 108.3 15.6523 3.23764
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 108.3 18.7 2.79999
-      vertex 108.3 15.29 2.61005
-      vertex 108.3 15.5124 2.89999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 19.1918 2.2
-      vertex 108.3 15 2.38756
-      vertex 108.3 15.29 2.61005
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 19.1918 2.2
-      vertex 108.3 14.6624 2.2477
-      vertex 108.3 15 2.38756
-    endloop
-  endfacet
-  facet normal -1 0 -0
-    outer loop
-      vertex 108.3 14.6624 2.2477
-      vertex 108.3 19.1918 2.2
-      vertex 108.3 14.3 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 18.7 20.6
-      vertex 108.3 20.6 22
-      vertex 108.3 20.6 21.2
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 108.3 20.6 22
-      vertex 108.3 18.7 20.6
-      vertex 108.3 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 18.7 20.6
-      vertex 120.3 20.6 22
-      vertex 120.3 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 20.6 22
-      vertex 120.3 18.7 20.6
-      vertex 120.3 20.6 21.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 120.3 17.1 24.28
-      vertex 120.3 18.7 20.6
-      vertex 120.3 18.7 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 18.7 20.6
-      vertex 120.3 17.1 24.28
-      vertex 120.3 15.7 3.59999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 18.7 20.6
-      vertex 120.3 15.7 3.59999
-      vertex 120.3 18.7 2.79999
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 120.3 15.6523 3.23764
-      vertex 120.3 18.7 2.79999
-      vertex 120.3 15.7 3.59999
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 120.3 15.5124 2.89999
-      vertex 120.3 18.7 2.79999
-      vertex 120.3 15.6523 3.23764
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 15.29 2.61005
-      vertex 120.3 18.7 2.79999
-      vertex 120.3 15.5124 2.89999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 18.7 2.79999
-      vertex 120.3 15.29 2.61005
-      vertex 120.3 19.1918 2.2
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 120.3 15 2.38756
-      vertex 120.3 19.1918 2.2
-      vertex 120.3 15.29 2.61005
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 120.3 14.6624 2.2477
-      vertex 120.3 19.1918 2.2
-      vertex 120.3 15 2.38756
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 19.1918 2.2
-      vertex 120.3 14.6624 2.2477
-      vertex 120.3 14.3 2.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 120.3 18.7 2.79999
-      vertex 108.3 18.7 20.6
-      vertex 120.3 18.7 20.6
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 108.3 18.7 20.6
-      vertex 120.3 18.7 2.79999
-      vertex 108.3 18.7 2.79999
-    endloop
-  endfacet
-  facet normal 0 0.301131 -0.953583
-    outer loop
-      vertex 108.3 18.7 20.6
-      vertex 120.3 20.6 21.2
-      vertex 120.3 18.7 20.6
-    endloop
-  endfacet
-  facet normal 0 0.301131 -0.953583
-    outer loop
-      vertex 120.3 20.6 21.2
-      vertex 108.3 18.7 20.6
-      vertex 108.3 20.6 21.2
-    endloop
-  endfacet
-  facet normal 0 1 -0
-    outer loop
-      vertex 120.3 20.6 21.2
-      vertex 108.3 20.6 22
-      vertex 120.3 20.6 22
-    endloop
-  endfacet
-  facet normal 0 1 0
-    outer loop
-      vertex 108.3 20.6 22
-      vertex 120.3 20.6 21.2
-      vertex 108.3 20.6 21.2
-    endloop
-  endfacet
-  facet normal 0 0.768221 0.640184
-    outer loop
-      vertex 120.3 20.6 22
-      vertex 108.3 18.7 24.28
-      vertex 120.3 18.7 24.28
-    endloop
-  endfacet
-  facet normal 0 0.768221 0.640184
-    outer loop
-      vertex 108.3 18.7 24.28
-      vertex 120.3 20.6 22
-      vertex 108.3 20.6 22
-    endloop
-  endfacet
   facet normal -0 0 1
     outer loop
-      vertex 108.3 18.7 24.28
-      vertex 120.3 17.1 24.28
-      vertex 120.3 18.7 24.28
+      vertex 121.1 17.8 23.8
+      vertex 125.1 13.9 23.8
+      vertex 125.1 17.8 23.8
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 120.3 17.1 24.28
-      vertex 108.3 18.7 24.28
-      vertex 108.3 17.1 24.28
+      vertex 125.1 13.9 23.8
+      vertex 121.1 17.8 23.8
+      vertex 121.1 13.9 23.8
     endloop
   endfacet
-  facet normal 0 -0.997716 0.0675436
+  facet normal 0 0.707107 0.707107
     outer loop
-      vertex 108.3 15.7 3.59999
-      vertex 120.3 17.1 24.28
-      vertex 108.3 17.1 24.28
+      vertex 125.1 18.8 22.8
+      vertex 121.1 17.8 23.8
+      vertex 125.1 17.8 23.8
     endloop
   endfacet
-  facet normal 0 -0.997716 0.0675436
+  facet normal 0 0.707107 0.707107
     outer loop
-      vertex 120.3 17.1 24.28
-      vertex 108.3 15.7 3.59999
-      vertex 120.3 15.7 3.59999
+      vertex 121.1 17.8 23.8
+      vertex 125.1 18.8 22.8
+      vertex 121.1 18.8 22.8
     endloop
   endfacet
-  facet normal 0 -0.991446 0.130515
+  facet normal 0 -1 0
     outer loop
-      vertex 108.3 15.6523 3.23764
-      vertex 120.3 15.7 3.59999
-      vertex 108.3 15.7 3.59999
+      vertex 121.1 13.9 18.7
+      vertex 125.1 13.9 23.8
+      vertex 121.1 13.9 23.8
     endloop
   endfacet
-  facet normal 0 -0.991446 0.130515
+  facet normal 0 -1 -0
     outer loop
-      vertex 120.3 15.7 3.59999
-      vertex 108.3 15.6523 3.23764
-      vertex 120.3 15.6523 3.23764
+      vertex 125.1 13.9 23.8
+      vertex 121.1 13.9 18.7
+      vertex 125.1 13.9 18.7
     endloop
   endfacet
-  facet normal 0 -0.92384 0.382779
+  facet normal 0 1 -0
     outer loop
-      vertex 108.3 15.5124 2.89999
-      vertex 120.3 15.6523 3.23764
-      vertex 108.3 15.6523 3.23764
+      vertex 125.1 18.8 18.7
+      vertex 121.1 18.8 22.8
+      vertex 125.1 18.8 22.8
     endloop
   endfacet
-  facet normal 0 -0.92384 0.382779
+  facet normal 0 1 0
     outer loop
-      vertex 120.3 15.6523 3.23764
-      vertex 108.3 15.5124 2.89999
-      vertex 120.3 15.5124 2.89999
+      vertex 121.1 18.8 22.8
+      vertex 125.1 18.8 18.7
+      vertex 121.1 18.8 18.7
     endloop
   endfacet
-  facet normal 0 -0.793457 0.608626
+  facet normal -1 0 0
     outer loop
-      vertex 108.3 15.29 2.61005
-      vertex 120.3 15.5124 2.89999
-      vertex 108.3 15.5124 2.89999
+      vertex 108.3 17.1 13.15
+      vertex 108.3 18.7 20.6
+      vertex 108.3 18.7 5.7
     endloop
   endfacet
-  facet normal 0 -0.793457 0.608626
+  facet normal -1 0 0
     outer loop
-      vertex 120.3 15.5124 2.89999
-      vertex 108.3 15.29 2.61005
-      vertex 120.3 15.29 2.61005
+      vertex 108.3 17.1 23.8
+      vertex 108.3 18.7 20.6
+      vertex 108.3 17.1 13.15
     endloop
   endfacet
-  facet normal 0 -0.608701 0.793399
+  facet normal -1 0 -0
     outer loop
-      vertex 108.3 15.29 2.61005
-      vertex 120.3 15 2.38756
-      vertex 120.3 15.29 2.61005
+      vertex 108.3 17.1 13.15
+      vertex 108.3 18.7 5.7
+      vertex 108.3 14.7032 5.7
     endloop
   endfacet
-  facet normal 0 -0.608701 0.793399
+  facet normal -1 0 0
     outer loop
-      vertex 120.3 15 2.38756
-      vertex 108.3 15.29 2.61005
-      vertex 108.3 15 2.38756
+      vertex 108.3 18.7 20.6
+      vertex 108.3 20.2 22
+      vertex 108.3 20.2 21.2
     endloop
   endfacet
-  facet normal 0 -0.382734 0.923859
+  facet normal -1 -0 0
     outer loop
-      vertex 108.3 15 2.38756
-      vertex 120.3 14.6624 2.2477
-      vertex 120.3 15 2.38756
+      vertex 108.3 20.2 22
+      vertex 108.3 18.7 20.6
+      vertex 108.3 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.382734 0.923859
+  facet normal -1 0 0
     outer loop
-      vertex 120.3 14.6624 2.2477
-      vertex 108.3 15 2.38756
-      vertex 108.3 14.6624 2.2477
+      vertex 108.3 18.7 20.6
+      vertex 108.3 17.1 23.8
+      vertex 108.3 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.130497 0.991449
+  facet normal 1 0 0
     outer loop
-      vertex 108.3 14.6624 2.2477
-      vertex 120.3 14.3 2.2
-      vertex 120.3 14.6624 2.2477
+      vertex 120.3 18.7 20.6
+      vertex 120.3 20.2 22
+      vertex 120.3 18.7 23.8
     endloop
   endfacet
-  facet normal 0 -0.130497 0.991449
+  facet normal 1 0 0
     outer loop
-      vertex 120.3 14.3 2.2
-      vertex 108.3 14.6624 2.2477
-      vertex 108.3 14.3 2.2
+      vertex 120.3 20.2 22
+      vertex 120.3 18.7 20.6
+      vertex 120.3 20.2 21.2
     endloop
   endfacet
-  facet normal 0 0.773389 0.633932
+  facet normal 1 -0 0
     outer loop
-      vertex 120.3 19.1918 2.2
-      vertex 108.3 18.7 2.79999
-      vertex 120.3 18.7 2.79999
+      vertex 120.3 17.1 23.8
+      vertex 120.3 18.7 20.6
+      vertex 120.3 18.7 23.8
     endloop
   endfacet
-  facet normal 0 0.773389 0.633932
+  facet normal 1 0 0
     outer loop
-      vertex 108.3 18.7 2.79999
-      vertex 120.3 19.1918 2.2
-      vertex 108.3 19.1918 2.2
+      vertex 120.3 18.7 20.6
+      vertex 120.3 17.1 23.8
+      vertex 120.3 17.1 13.15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 120.3 18.7 20.6
+      vertex 120.3 17.1 13.15
+      vertex 120.3 18.7 5.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 120.3 18.7 5.7
+      vertex 120.3 17.1 13.15
+      vertex 120.3 14.7032 5.7
+    endloop
+  endfacet
+  facet normal 0 0.371391 -0.928477
+    outer loop
+      vertex 108.3 18.7 20.6
+      vertex 120.3 20.2 21.2
+      vertex 120.3 18.7 20.6
+    endloop
+  endfacet
+  facet normal 0 0.371391 -0.928477
+    outer loop
+      vertex 120.3 20.2 21.2
+      vertex 108.3 18.7 20.6
+      vertex 108.3 20.2 21.2
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 120.3 20.2 21.2
+      vertex 108.3 20.2 22
+      vertex 120.3 20.2 22
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 108.3 20.2 22
+      vertex 120.3 20.2 21.2
+      vertex 108.3 20.2 21.2
+    endloop
+  endfacet
+  facet normal 0 0.768221 0.640184
+    outer loop
+      vertex 120.3 20.2 22
+      vertex 108.3 18.7 23.8
+      vertex 120.3 18.7 23.8
+    endloop
+  endfacet
+  facet normal 0 0.768221 0.640184
+    outer loop
+      vertex 108.3 18.7 23.8
+      vertex 120.3 20.2 22
+      vertex 108.3 20.2 22
+    endloop
+  endfacet
+  facet normal -0 0 1
+    outer loop
+      vertex 108.3 18.7 23.8
+      vertex 120.3 17.1 23.8
+      vertex 120.3 18.7 23.8
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 120.3 17.1 23.8
+      vertex 108.3 18.7 23.8
+      vertex 108.3 17.1 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 108.3 17.1 13.15
+      vertex 120.3 17.1 23.8
+      vertex 108.3 17.1 23.8
+    endloop
+  endfacet
+  facet normal 0 -1 -0
+    outer loop
+      vertex 120.3 17.1 23.8
+      vertex 108.3 17.1 13.15
+      vertex 120.3 17.1 13.15
+    endloop
+  endfacet
+  facet normal 0 -0.951948 0.306259
+    outer loop
+      vertex 108.3 14.7032 5.7
+      vertex 120.3 17.1 13.15
+      vertex 108.3 17.1 13.15
+    endloop
+  endfacet
+  facet normal 0 -0.951948 0.306259
+    outer loop
+      vertex 120.3 17.1 13.15
+      vertex 108.3 14.7032 5.7
+      vertex 120.3 14.7032 5.7
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 120.3 18.7 5.7
+      vertex 108.3 18.7 20.6
+      vertex 120.3 18.7 20.6
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 108.3 18.7 20.6
+      vertex 120.3 18.7 5.7
+      vertex 108.3 18.7 5.7
     endloop
   endfacet
   facet normal 1 0 0
@@ -22275,352 +21435,184 @@ solid OpenSCAD_Model
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 108.3 106.3 20.6
-      vertex 108.3 109.3 3.59999
-      vertex 108.3 106.3 2.79999
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 108.3 109.348 3.23764
-      vertex 108.3 106.3 2.79999
-      vertex 108.3 109.3 3.59999
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 108.3 109.488 2.89999
-      vertex 108.3 106.3 2.79999
-      vertex 108.3 109.348 3.23764
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 109.71 2.61005
-      vertex 108.3 106.3 2.79999
-      vertex 108.3 109.488 2.89999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 105.808 2.2
-      vertex 108.3 109.71 2.61005
-      vertex 108.3 110 2.38756
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 105.808 2.2
-      vertex 108.3 110 2.38756
-      vertex 108.3 110.338 2.2477
-    endloop
-  endfacet
-  facet normal -1 -0 0
-    outer loop
-      vertex 108.3 109.71 2.61005
-      vertex 108.3 105.808 2.2
-      vertex 108.3 106.3 2.79999
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 105.808 2.2
-      vertex 108.3 110.338 2.2477
-      vertex 108.3 110.7 2.2
-    endloop
-  endfacet
-  facet normal -1 0 0
-    outer loop
-      vertex 108.3 109.3 3.59999
-      vertex 108.3 106.3 20.6
-      vertex 108.3 107.9 24.28
+      vertex 108.3 106.3 5.7
+      vertex 108.3 107.9 13.15
+      vertex 108.3 110.297 5.7
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
       vertex 108.3 106.3 20.6
-      vertex 108.3 106.3 24.28
-      vertex 108.3 107.9 24.28
+      vertex 108.3 107.9 13.15
+      vertex 108.3 106.3 5.7
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
-      vertex 108.3 104.4 22
+      vertex 108.3 107.9 13.15
       vertex 108.3 106.3 20.6
-      vertex 108.3 104.4 21.2
+      vertex 108.3 107.9 23.8
     endloop
   endfacet
   facet normal -1 0 0
     outer loop
       vertex 108.3 106.3 20.6
-      vertex 108.3 104.4 22
-      vertex 108.3 106.3 24.28
+      vertex 108.3 106.3 23.8
+      vertex 108.3 107.9 23.8
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 108.3 104.8 22
+      vertex 108.3 106.3 20.6
+      vertex 108.3 104.8 21.2
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 108.3 106.3 20.6
+      vertex 108.3 104.8 22
+      vertex 108.3 106.3 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 120.3 106.3 20.6
+      vertex 120.3 107.9 23.8
+      vertex 120.3 106.3 23.8
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 120.3 107.9 23.8
+      vertex 120.3 106.3 20.6
+      vertex 120.3 107.9 13.15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 120.3 107.9 13.15
+      vertex 120.3 106.3 5.7
+      vertex 120.3 110.297 5.7
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 120.3 106.3 5.7
+      vertex 120.3 107.9 13.15
+      vertex 120.3 106.3 20.6
     endloop
   endfacet
   facet normal 1 -0 0
     outer loop
-      vertex 120.3 104.4 22
+      vertex 120.3 104.8 22
       vertex 120.3 106.3 20.6
-      vertex 120.3 106.3 24.28
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 106.3 20.6
-      vertex 120.3 104.4 22
-      vertex 120.3 104.4 21.2
+      vertex 120.3 106.3 23.8
     endloop
   endfacet
   facet normal 1 0 0
     outer loop
       vertex 120.3 106.3 20.6
-      vertex 120.3 107.9 24.28
-      vertex 120.3 106.3 24.28
+      vertex 120.3 104.8 22
+      vertex 120.3 104.8 21.2
     endloop
   endfacet
-  facet normal 1 0 0
+  facet normal 0 -0.371391 -0.928477
     outer loop
-      vertex 120.3 107.9 24.28
+      vertex 108.3 104.8 21.2
       vertex 120.3 106.3 20.6
-      vertex 120.3 109.3 3.59999
+      vertex 120.3 104.8 21.2
     endloop
   endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 106.3 2.79999
-      vertex 120.3 109.3 3.59999
-      vertex 120.3 106.3 20.6
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 109.3 3.59999
-      vertex 120.3 106.3 2.79999
-      vertex 120.3 109.348 3.23764
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 106.3 2.79999
-      vertex 120.3 109.488 2.89999
-      vertex 120.3 109.348 3.23764
-    endloop
-  endfacet
-  facet normal 1 -0 0
-    outer loop
-      vertex 120.3 106.3 2.79999
-      vertex 120.3 109.71 2.61005
-      vertex 120.3 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 105.808 2.2
-      vertex 120.3 109.71 2.61005
-      vertex 120.3 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 109.71 2.61005
-      vertex 120.3 105.808 2.2
-      vertex 120.3 110 2.38756
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 110.338 2.2477
-      vertex 120.3 105.808 2.2
-      vertex 120.3 110.7 2.2
-    endloop
-  endfacet
-  facet normal 1 0 0
-    outer loop
-      vertex 120.3 110 2.38756
-      vertex 120.3 105.808 2.2
-      vertex 120.3 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 -1 0
-    outer loop
-      vertex 108.3 106.3 2.79999
-      vertex 120.3 106.3 20.6
-      vertex 108.3 106.3 20.6
-    endloop
-  endfacet
-  facet normal 0 -1 -0
+  facet normal -0 -0.371391 -0.928477
     outer loop
       vertex 120.3 106.3 20.6
-      vertex 108.3 106.3 2.79999
-      vertex 120.3 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 0 -0.301131 -0.953583
-    outer loop
-      vertex 108.3 104.4 21.2
-      vertex 120.3 106.3 20.6
-      vertex 120.3 104.4 21.2
-    endloop
-  endfacet
-  facet normal -0 -0.301131 -0.953583
-    outer loop
-      vertex 120.3 106.3 20.6
-      vertex 108.3 104.4 21.2
+      vertex 108.3 104.8 21.2
       vertex 108.3 106.3 20.6
     endloop
   endfacet
   facet normal 0 -1 0
     outer loop
-      vertex 108.3 104.4 21.2
-      vertex 120.3 104.4 22
-      vertex 108.3 104.4 22
+      vertex 108.3 104.8 21.2
+      vertex 120.3 104.8 22
+      vertex 108.3 104.8 22
     endloop
   endfacet
   facet normal 0 -1 -0
     outer loop
-      vertex 120.3 104.4 22
-      vertex 108.3 104.4 21.2
-      vertex 120.3 104.4 21.2
+      vertex 120.3 104.8 22
+      vertex 108.3 104.8 21.2
+      vertex 120.3 104.8 21.2
     endloop
   endfacet
   facet normal 0 -0.768221 0.640184
     outer loop
-      vertex 108.3 104.4 22
-      vertex 120.3 106.3 24.28
-      vertex 108.3 106.3 24.28
+      vertex 108.3 104.8 22
+      vertex 120.3 106.3 23.8
+      vertex 108.3 106.3 23.8
     endloop
   endfacet
   facet normal 0 -0.768221 0.640184
     outer loop
-      vertex 120.3 106.3 24.28
-      vertex 108.3 104.4 22
-      vertex 120.3 104.4 22
+      vertex 120.3 106.3 23.8
+      vertex 108.3 104.8 22
+      vertex 120.3 104.8 22
     endloop
   endfacet
   facet normal -0 0 1
     outer loop
-      vertex 108.3 107.9 24.28
-      vertex 120.3 106.3 24.28
-      vertex 120.3 107.9 24.28
+      vertex 108.3 107.9 23.8
+      vertex 120.3 106.3 23.8
+      vertex 120.3 107.9 23.8
     endloop
   endfacet
   facet normal 0 0 1
     outer loop
-      vertex 120.3 106.3 24.28
-      vertex 108.3 107.9 24.28
-      vertex 108.3 106.3 24.28
+      vertex 120.3 106.3 23.8
+      vertex 108.3 107.9 23.8
+      vertex 108.3 106.3 23.8
     endloop
   endfacet
-  facet normal 0 0.997716 0.0675436
+  facet normal 0 1 -0
     outer loop
-      vertex 120.3 109.3 3.59999
-      vertex 108.3 107.9 24.28
-      vertex 120.3 107.9 24.28
+      vertex 120.3 107.9 13.15
+      vertex 108.3 107.9 23.8
+      vertex 120.3 107.9 23.8
     endloop
   endfacet
-  facet normal 0 0.997716 0.0675436
+  facet normal 0 1 0
     outer loop
-      vertex 108.3 107.9 24.28
-      vertex 120.3 109.3 3.59999
-      vertex 108.3 109.3 3.59999
+      vertex 108.3 107.9 23.8
+      vertex 120.3 107.9 13.15
+      vertex 108.3 107.9 13.15
     endloop
   endfacet
-  facet normal 0 0.99134 0.131321
+  facet normal 0 0.951941 0.306282
     outer loop
-      vertex 120.3 109.348 3.23764
-      vertex 108.3 109.3 3.59999
-      vertex 120.3 109.3 3.59999
+      vertex 120.3 110.297 5.7
+      vertex 108.3 107.9 13.15
+      vertex 120.3 107.9 13.15
     endloop
   endfacet
-  facet normal 0 0.99134 0.131321
+  facet normal 0 0.951941 0.306282
     outer loop
-      vertex 108.3 109.3 3.59999
-      vertex 120.3 109.348 3.23764
-      vertex 108.3 109.348 3.23764
+      vertex 108.3 107.9 13.15
+      vertex 120.3 110.297 5.7
+      vertex 108.3 110.297 5.7
     endloop
   endfacet
-  facet normal 0 0.923743 0.383012
+  facet normal 0 -1 0
     outer loop
-      vertex 120.3 109.488 2.89999
-      vertex 108.3 109.348 3.23764
-      vertex 120.3 109.348 3.23764
+      vertex 108.3 106.3 5.7
+      vertex 120.3 106.3 20.6
+      vertex 108.3 106.3 20.6
     endloop
   endfacet
-  facet normal 0 0.923743 0.383012
+  facet normal 0 -1 -0
     outer loop
-      vertex 108.3 109.348 3.23764
-      vertex 120.3 109.488 2.89999
-      vertex 108.3 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 0 0.793986 0.607936
-    outer loop
-      vertex 120.3 109.71 2.61005
-      vertex 108.3 109.488 2.89999
-      vertex 120.3 109.488 2.89999
-    endloop
-  endfacet
-  facet normal 0 0.793986 0.607936
-    outer loop
-      vertex 108.3 109.488 2.89999
-      vertex 120.3 109.71 2.61005
-      vertex 108.3 109.71 2.61005
-    endloop
-  endfacet
-  facet normal -0 0.608701 0.793399
-    outer loop
-      vertex 108.3 110 2.38756
-      vertex 120.3 109.71 2.61005
-      vertex 120.3 110 2.38756
-    endloop
-  endfacet
-  facet normal 0 0.608701 0.793399
-    outer loop
-      vertex 120.3 109.71 2.61005
-      vertex 108.3 110 2.38756
-      vertex 108.3 109.71 2.61005
-    endloop
-  endfacet
-  facet normal -0 0.382347 0.924019
-    outer loop
-      vertex 108.3 110.338 2.2477
-      vertex 120.3 110 2.38756
-      vertex 120.3 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 0.382347 0.924019
-    outer loop
-      vertex 120.3 110 2.38756
-      vertex 108.3 110.338 2.2477
-      vertex 108.3 110 2.38756
-    endloop
-  endfacet
-  facet normal -0 0.130639 0.99143
-    outer loop
-      vertex 108.3 110.7 2.2
-      vertex 120.3 110.338 2.2477
-      vertex 120.3 110.7 2.2
-    endloop
-  endfacet
-  facet normal 0 0.130639 0.99143
-    outer loop
-      vertex 120.3 110.338 2.2477
-      vertex 108.3 110.7 2.2
-      vertex 108.3 110.338 2.2477
-    endloop
-  endfacet
-  facet normal 0 -0.773263 0.634086
-    outer loop
-      vertex 108.3 105.808 2.2
-      vertex 120.3 106.3 2.79999
-      vertex 108.3 106.3 2.79999
-    endloop
-  endfacet
-  facet normal 0 -0.773263 0.634086
-    outer loop
-      vertex 120.3 106.3 2.79999
-      vertex 108.3 105.808 2.2
-      vertex 120.3 105.808 2.2
+      vertex 120.3 106.3 20.6
+      vertex 108.3 106.3 5.7
+      vertex 120.3 106.3 5.7
     endloop
   endfacet
 endsolid OpenSCAD_Model
