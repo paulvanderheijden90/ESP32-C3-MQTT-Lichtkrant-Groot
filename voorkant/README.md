@@ -56,7 +56,7 @@ Zwart PETG, 0,2 mm, 4 wanden, voorkant op het bed. **Zet support aan, alleen van
 Onder het scherm staat BRANDWEER STEENBERGEN, in letters van 8,6 mm hoog. De letters print je los en druk je erin, net als de dopjes.
 
 1. Print `stl/letters.stl`, 1 keer, in wit PETG, 0,2 mm, zonder support. Dat zijn alle 20 letters, voor 5 en voor 20 schermen. De kant die je ziet ligt op het bed.
-2. Zet in de voorkant geen support in de uitsparingen van de letters (support blokkeren in je slicer).
+2. Zet in de voorkant geen support in de uitsparingen van de letters (support blokkeren in je slicer). In de gaatjes van A, B, D en R staan kleine zwarte eilandjes: maak het bed goed schoon en kijk of die in de eerste laag blijven plakken.
 3. Druk de letters van voren in de uitsparingen. Zit er een los, zet hem dan vast met een klein beetje lijm.
 
 Andere tekst: verander `tekst` in `voorkant.scad`, alleen hoofdletters en cijfers. Maak daarna ook de letters opnieuw met `deel = "letters"`. Geen tekst: zet `tekst` op `""`. De vorm en de speling staan in `letters.scad`, dat bestand hoort in dezelfde map.
