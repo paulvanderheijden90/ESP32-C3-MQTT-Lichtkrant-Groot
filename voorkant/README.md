@@ -20,7 +20,10 @@ Leg de delen eerst tegen elkaar en meet de opening na. Zaag en bestel daarna pas
 
 De bestanden zijn klaar voor een bed van 256 × 256 mm. Zet skirt en brim uit: een bed is tot 252 mm diep. De dopjes liggen er al bij.
 
-**Eerst testen:** print `stl/proefstuk.stl`, 1 keer, 24 × 103 mm, zonder support. Dat is een strook met 1 clipje onder en 1 boven. Beide kanten zijn gelijk, dus je kunt hem niet verkeerd om houden. Klik de ledprint er een paar keer in en uit.
+**Eerst testen:** print `stl/proefstuk/alles-in-1.stl`, 1 keer, met support vanaf het bed. Dat zijn 2 stukken van 103 mm hoog, elk met 1 clipje onder en 1 boven. Test hiermee:
+
+- **Zwaluwstaarten:** leg de stukken plat op tafel, voorkant naar beneden, en druk het stuk met de staarten van bovenaf in het andere stuk tot het klikt.
+- **Clips:** klik de ledprint er een paar keer in en uit.
 
 ![Proefstuk](img/proefstuk.png)
 
@@ -43,7 +46,7 @@ Kleiner bed? In de map `los/` staat elk deel apart, dat past op 180 × 180 mm. L
 
 ## Instellingen
 
-Zwart PETG, 0,2 mm, 4 wanden, voorkant op het bed. **Zet support aan, alleen vanaf het bed.** Dat is nodig onder de rand waar het plexiglas op ligt. Haal ook het support uit de schroefgaten. PLA kan, maar de clips breken dan sneller.
+Zwart PETG, 0,2 mm, 4 wanden, voorkant op het bed. **Zet support aan, alleen vanaf het bed.** Dat is nodig onder de rand waar het plexiglas op ligt en onder de zwaluwstaarten. Haal ook het support uit de schroefgaten. PLA kan, maar de clips breken dan sneller.
 
 ## Witte tekst
 
@@ -58,7 +61,10 @@ Andere tekst: verander `tekst` in `voorkant.scad`. Geen tekst: zet `tekst` op `"
 
 ![Achterkant voor 5 schermen](img/5-schermen.png)
 
-1. Leg de delen met de voorkant naar beneden tegen elkaar, op nummer. Van achter gezien zit deel 1 links.
+1. Leg de delen met de voorkant naar beneden op een vlakke tafel, op nummer. Van achter gezien zit deel 1 links. Druk de zwaluwstaarten van deel 2 van bovenaf in deel 1 tot ze klikken, daarna deel 3 in deel 2, enzovoort. Haal eerst het support onder de staarten weg.
+
+   ![Zwaluwstaarten](img/verbinding.png)
+
 2. **Leds (5 mm):** duw ze van achter in de 2 ronde gaten, tot ze niet verder gaan. De led steekt niet uit. Aan de voorkant zie je een gat van 3 mm.
 3. **LDR:** duw hem van achter in het ovale gat aan de andere kant. De platte kanten van de LDR horen boven en onder. De LDR kijkt naar voren, de pootjes naar achter.
 4. **Ledprints:** de 4094-chips aan de onderkant. De eerste print, met de draden naar de ESP, zit van achter gezien links, bij de 2 leds. Zet de bovenrand onder de clips en druk dan de onderkant vast, clip voor clip. De print rust op de ribbels naast de onderste clips, die dragen het gewicht. Eruit: duw de clips onder naar buiten en kantel de print omhoog.
@@ -71,13 +77,15 @@ Zet in `config.h` `MATRIX_OMGEKEERD` op `1`, want de prints zitten met de chips 
 
 ## Aanpassen
 
-Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 20) en `deel` (`1` t/m `7`, `bed1` t/m `bed4` of `proefstuk`), en maak een nieuwe STL. Met `deel = "controle"` zie je of er iets botst: het beeld moet leeg zijn.
+Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 20) en `deel` (`1` t/m `7`, `bed1` t/m `bed4`, of `proefstuk`), en maak een nieuwe STL. Met `deel = "controle"` zie je of er iets botst: het beeld moet leeg zijn.
 
 | Klopt niet | Verander |
 | --- | --- |
 | Led te strak of te los | `led_klem`, nu 0,05 mm per kant |
 | LDR te strak of te los | `ldr_klem`, nu 0,1 mm per kant |
 | Dopje te los of te strak | `dop_klem`, nu 0,1 mm |
+| Zwaluwstaart te strak of te los | `staart_ruim`, nu 0,1 mm per kant |
+| Zwaluwstaart klikt te zwaar of te licht | `staart_klik`, nu 0,25 mm |
 | Clips te zwaar of te licht | `klik_dik`, nu 1,6 mm (dunner = lichter) |
 | Print schiet los of gaat er niet in | `klik_haak`, nu 1,2 mm |
 | Print past niet tussen de ribbels | `ribbel_ruim`, nu 0,2 mm, altijd kleiner dan `klik_ruim` |
