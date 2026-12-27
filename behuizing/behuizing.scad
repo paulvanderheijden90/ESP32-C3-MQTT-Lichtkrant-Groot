@@ -8,6 +8,8 @@
 //  x = van links naar rechts, y = van onder naar boven, zoals de tekst op de print staat.
 // =====================================================================
 
+include <../voorkant/letters.scad>
+
 /* [Print] */
 print_b   = 112;
 print_h   = 72;
@@ -42,8 +44,12 @@ lip_ruim  = 0.25;
 x_onder   = [8, 95];
 x_boven   = [25, 100];
 
+/* [Tekst] */
+tekst_h    = 9;     // hoogte van de letters
+tekst_diep = 1.6;   // diepte van de uitsparing, de losse witte letters zijn 0,15 mm dunner
+
 /* [Welk deel] */
-deel = "alles";     // [alles, bak, deksel, open, controle_deksel, controle_print]
+deel = "alles";     // [alles, bak, deksel, letters, open, controle_deksel, controle_print]
 
 $fn = 48; e = 0.01;
 xa = -ruim_l;  xb = print_b + ruim_r;
@@ -118,10 +124,8 @@ module deksel() {
             blok(wand - 1, bodem, r_hoek - 1);
         }
         for (i = [0:7]) translate([62 + i*6, 22, H - 1]) hull() for (y = [0, 30]) translate([0, y, 0]) cylinder(d = 2, h = 9, $fn = 20);
-        translate([28, 37, H + bodem - 0.6]) linear_extrude(2) {
-            text("LICHTKRANT", size = 6, halign = "center", valign = "center", font = "DejaVu Sans:style=Bold");
-            translate([0, -10]) text("5V", size = 6, halign = "center", valign = "center", font = "DejaVu Sans:style=Bold");
-        }
+        translate([(xa + xb)/2, 60, H + bodem - tekst_diep]) tekst_gat("LICHTKRANT", tekst_h, 9);
+        translate([28, 22, H + bodem - tekst_diep]) tekst_gat("5V", tekst_h, 9);
     }
     for (x = x_onder) lip(x);
     translate([0, ya + yb, 0]) mirror([0, 1, 0]) for (x = x_boven) lip(x);
@@ -151,6 +155,7 @@ module printje() {                     // alleen om te bekijken en te controlere
 if (deel == "alles") { bak(); translate([0, yb - ya + 20, H + bodem]) mirror([0, 0, 1]) deksel(); }
 else if (deel == "bak") bak();
 else if (deel == "deksel") translate([0, 0, H + bodem]) rotate([180, 0, 0]) deksel();
+else if (deel == "letters") tekst_bed("LICHTKRANT5V", tekst_h, tekst_diep, 6);
 else if (deel == "open") { color("#3a3f47") bak(); printje(); color("#3a3f47") translate([0, 0, 38]) deksel(); }
 else if (deel == "controle_deksel") intersection() { bak(); deksel(); }
 else if (deel == "controle_print") intersection() { union() { bak(); deksel(); } printje(); }

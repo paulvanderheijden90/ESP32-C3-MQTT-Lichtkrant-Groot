@@ -20,12 +20,15 @@ Leg de delen eerst tegen elkaar en meet de opening na. Zaag en bestel daarna pas
 
 De bestanden zijn klaar voor een bed van 256 × 256 mm. Zet skirt en brim uit: een bed is tot 252 mm diep. De dopjes liggen er al bij.
 
-**Eerst testen:** print `stl/proefstuk/alles-in-1.stl`, 1 keer, met support vanaf het bed. Dat zijn 2 stukken van 103 mm hoog, elk met 1 clipje onder en 1 boven. Test hiermee:
+**Eerst testen:** print `stl/proefstuk/alles-in-1.stl`, 1 keer, met support vanaf het bed. Dat zijn 2 stukken van 103 mm hoog, elk met 1 clipje onder, 1 boven en 1 letter. Print `stl/proefstuk/letters.stl` apart in wit. Test hiermee:
 
 - **Zwaluwstaarten:** leg de stukken plat op tafel, voorkant naar beneden, en druk het stuk met de staarten van bovenaf in het andere stuk tot het klikt.
 - **Clips:** klik de ledprint er een paar keer in en uit.
+- **Letters:** druk de B en de R van voren in de uitsparingen.
 
-![Proefstuk](img/proefstuk.png)
+![Proefstuk van achter](img/proefstuk.png)
+
+![Proefstuk van voren, met de losse letters](img/proefstuk-voor.png)
 
 **5 schermen:** print `stl/5-schermen/alles-in-1.stl`, 1 keer.
 
@@ -48,14 +51,15 @@ Kleiner bed? In de map `los/` staat elk deel apart, dat past op 180 × 180 mm. L
 
 Zwart PETG, 0,2 mm, 4 wanden, voorkant op het bed. **Zet support aan, alleen vanaf het bed.** Dat is nodig onder de rand waar het plexiglas op ligt en onder de zwaluwstaarten. Haal ook het support uit de schroefgaten. PLA kan, maar de clips breken dan sneller.
 
-## Witte tekst
+## Witte letters
 
-Onder het scherm staat BRANDWEER STEENBERGEN, 0,6 mm diep.
+Onder het scherm staat BRANDWEER STEENBERGEN, in letters van 8,6 mm hoog. De letters print je los en druk je erin, net als de dopjes.
 
-- **Printer met 1 kleur:** vul de letters met witte verf en veeg de voorkant schoon.
-- **Printer met 2 kleuren:** laad het `wit`-bestand samen met het deel als één object en zet het op wit. Bij 5 schermen is dat `alles-in-1-wit.stl`. Bij 20 schermen zijn dat `bed-2-wit.stl` en `bed-3-wit.stl`; op bed 1 en 4 staan geen letters.
+1. Print `stl/letters.stl`, 1 keer, in wit PETG, 0,2 mm, zonder support. Dat zijn alle 20 letters, voor 5 en voor 20 schermen. De kant die je ziet ligt op het bed.
+2. Zet in de voorkant geen support in de uitsparingen van de letters (support blokkeren in je slicer).
+3. Druk de letters van voren in de uitsparingen. Zit er een los, zet hem dan vast met een klein beetje lijm.
 
-Andere tekst: verander `tekst` in `voorkant.scad`. Geen tekst: zet `tekst` op `""`.
+Andere tekst: verander `tekst` in `voorkant.scad`, alleen hoofdletters en cijfers. Maak daarna ook de letters opnieuw met `deel = "letters"`. Geen tekst: zet `tekst` op `""`. De vorm en de speling staan in `letters.scad`, dat bestand hoort in dezelfde map.
 
 ## In elkaar zetten
 
@@ -77,7 +81,7 @@ Zet in `config.h` `MATRIX_OMGEKEERD` op `1`, want de prints zitten met de chips 
 
 ## Aanpassen
 
-Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 20) en `deel` (`1` t/m `7`, `bed1` t/m `bed4`, of `proefstuk`), en maak een nieuwe STL. Met `deel = "controle"` zie je of er iets botst: het beeld moet leeg zijn.
+Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 20) en `deel` (`1` t/m `7`, `bed1` t/m `bed4`, `proefstuk`, `letters` of `proefletters`), en maak een nieuwe STL. Met `deel = "controle"` zie je of er iets botst: het beeld moet leeg zijn.
 
 | Klopt niet | Verander |
 | --- | --- |
@@ -86,6 +90,7 @@ Open `voorkant.scad` in [OpenSCAD](https://openscad.org), kies `blokken` (5 of 2
 | Dopje te los of te strak | `dop_klem`, nu 0,1 mm |
 | Zwaluwstaart te strak of te los | `staart_ruim`, nu 0,1 mm per kant |
 | Zwaluwstaart klikt te zwaar of te licht | `staart_klik`, nu 0,25 mm |
+| Letters te strak of te los | `letter_klem` in `letters.scad`, nu 0 mm. Strakker: -0,05, losser: 0,05 |
 | Clips te zwaar of te licht | `klik_dik`, nu 1,6 mm (dunner = lichter) |
 | Print schiet los of gaat er niet in | `klik_haak`, nu 1,2 mm |
 | Print past niet tussen de ribbels | `ribbel_ruim`, nu 0,2 mm, altijd kleiner dan `klik_ruim` |

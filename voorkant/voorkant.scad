@@ -10,6 +10,8 @@
 //  Links en rechts = zoals je ervoor staat. Let op: van voren gezien loopt x van rechts naar links.
 // =====================================================================
 
+include <letters.scad>
+
 /* [Lichtkrant] */
 blokken    = 20;     // 5 per ledprint: 5, 10, 15 of 20
 per_deel   = 3;      // blokken per printdeel (3 past op een bed van 180 mm)
@@ -70,6 +72,7 @@ staart_b    = 9;     // breedte aan het eind
 staart_ruim = 0.1;   // speling op de schuine kanten. Gaat hij er niet in: hoger, te los: lager
 staart_klik = 0.25;  // zo ver steekt het klikribbeltje uit, 0 = geen klik
 staart_voor = 2;     // zo dik blijft de voorkant voor de staart langs
+staart_voor_t = 3.2; // en bij de staart achter de tekst
 
 /* [Leds en LDR] */
 led_d      = 5;      // 3 of 5 mm
@@ -86,9 +89,7 @@ ldr_klem   = 0.1;    // zoveel drukken de ribbels per kant. LDR te strak: lager,
 tekst      = "BRANDWEER STEENBERGEN";   // onder het scherm, "" = geen tekst
 tekst_h    = 9;      // hoogte van de letters
 tekst_y    = 0.8;    // onderkant van de letters, geteld vanaf de onderkant van de print
-tekst_diep = 0.6;    // 3 lagen van 0,2 mm, dan schijnt zwart niet door het wit
-tekst_dx   = blokken == 5 ? -0.41 : blokken == 20 ? -2.19 : 0;   // kleine verschuiving: de naad valt dan tussen 2 letters
-wit        = false;  // true = alleen de witte letters van dit deel
+tekst_diep = 2;      // diepte van de uitsparing, de losse witte letters zijn 0,15 mm dunner
 
 /* [Schroeven] */
 schroef_d  = 3.4;
@@ -98,7 +99,7 @@ dop_diep   = 2.2;    // zo diep ligt de schroefkop onder de voorkant, 0 = gelijk
 dop_klem   = 0.1;    // ribbels op het dopje: hoger = strakker
 
 /* [Welk deel] */
-deel = "alles";      // [alles, 1, 2, 3, 4, 5, 6, 7, bed1, bed2, bed3, bed4, dopjes, proefstuk, proefstuk1, proefstuk2, beeld, controle]
+deel = "alles";      // [alles, 1, 2, 3, 4, 5, 6, 7, bed1, bed2, bed3, bed4, dopjes, proefstuk, proefstuk1, proefstuk2, letters, proefletters, beeld, controle]
 
 $fn = 48; e = 0.01;
 B  = blokken * steek;                         // breedte van alle blokken met hun tussenruimte
@@ -169,24 +170,25 @@ module staart_vorm(r, kop) {                  // naad op x = 0, de staart steekt
     h = (staart_b - staart_hals)/2/staart_l;  k = staart_hals/2 + r*sqrt(1 + h*h);  l = staart_l + kop;
     polygon([[0.01, k], [-l, k + h*l], [-l, -k - h*l], [0.01, -k]]);
 }
-module staart_ribbel(r) intersection() {      // klikribbeltje op de schuine kanten
+function staart_v(y) = y == staart_y[1] ? staart_voor_t : staart_voor;
+module staart_ribbel(r, v) intersection() {      // klikribbeltje op de schuine kanten
     hull() {
-        translate([0, 0, 3.4]) linear_extrude(e) staart_vorm(r, 0);
-        translate([0, 0, 3.9]) linear_extrude(e) staart_vorm(r + staart_klik, 0);
-        translate([0, 0, 4.4]) linear_extrude(e) staart_vorm(r, 0);
+        translate([0, 0, (v + plaat)/2 - 0.45]) linear_extrude(e) staart_vorm(r, 0);
+        translate([0, 0, (v + plaat)/2 + 0.05]) linear_extrude(e) staart_vorm(r + staart_klik, 0);
+        translate([0, 0, (v + plaat)/2 + 0.55]) linear_extrude(e) staart_vorm(r, 0);
     }
     translate([-staart_l, -20, 0]) cube([staart_l - 1, 40, 9]);
 }
-module staart() {                             // vast aan het deel rechts van de naad, van onderen iets smaller zodat hij er makkelijk in gaat
+module staart(v) {                             // vast aan het deel rechts van de naad, van onderen iets smaller zodat hij er makkelijk in gaat
     hull() {
-        translate([0, 0, staart_voor + 0.2]) linear_extrude(e) staart_vorm(-0.4, -0.4);
-        translate([0, 0, staart_voor + 0.7]) linear_extrude(plaat - staart_voor - 0.8) staart_vorm(0, 0);
+        translate([0, 0, v + 0.2]) linear_extrude(e) staart_vorm(-0.4, -0.4);
+        translate([0, 0, v + 0.7]) linear_extrude(plaat - v - 0.8) staart_vorm(0, 0);
     }
-    if (staart_klik) staart_ribbel(0);
+    if (staart_klik) staart_ribbel(0, v);
 }
-module staart_gat() {                         // uitsparing in het deel links van de naad, open aan de achterkant
-    translate([0, 0, staart_voor]) linear_extrude(9) staart_vorm(staart_ruim, 0.3);
-    if (staart_klik) staart_ribbel(staart_ruim);
+module staart_gat(v) {                         // uitsparing in het deel links van de naad, open aan de achterkant
+    translate([0, 0, v]) linear_extrude(9) staart_vorm(staart_ruim, 0.3);
+    if (staart_klik) staart_ribbel(staart_ruim, v);
 }
 
 led_z = 1;                                    // dikte van het voorkantje bij de led
@@ -241,10 +243,9 @@ module dopje() {                              // gladde kant op het bed = de kan
     for (a = [0 : 60 : 300]) rotate(a) translate([dop_d/2 - 0.4 + dop_klem, 0, 0.6]) cylinder(d1 = 0.5, d2 = 0.8, h = dop_diep - 0.8 - e);
 }
 
-module letters(t, m, z = 0) {                 // t = tekst, m = hart van de tekst
-    if (len(t) > 0) translate([m, tekst_y, z]) linear_extrude(tekst_diep - z) mirror([1, 0]) scale([0.82, 1])
-        text(t, size = tekst_h, font = "Liberation Sans:style=Bold", halign = "center", spacing = 1.1);
-}
+naden = [for (i = [1 : 1 : nd - 1]) naad(i)];
+tekst_m = B/2 + (len(tekst) > 1 && nd > 1 ? schuif(tekst, tekst_h, B/2, B/2 + dichtst([for (n = naden) n - B/2])) : 0);   // hart van de tekst, zo valt de naad tussen 2 letters
+module letters(t, m) if (len(t) > 0) translate([m, tekst_y, -e]) mirror([1, 0, 0]) tekst_gat(t, tekst_h, tekst_diep + e);
 
 module stuk(a, b, van, tot, ldrs) {          // ldrs = plek van de LDR, leeg = geen
     difference() {
@@ -255,49 +256,48 @@ module stuk(a, b, van, tot, ldrs) {          // ldrs = plek van de LDR, leeg = g
             translate([p[0], p[1], plaat_dun]) cylinder(d = 10.5, h = 9);
         for (x = schroeven(a, b), y = [Y0 + flens/2, Y1 - flens/2])
             translate([x, y, -e]) schroefgat();
-        letters(tekst, B/2 - tekst_dx, -e);
-        if (b != X1) for (y = staart_y) translate([b, y, 0]) staart_gat();
+        letters(tekst, tekst_m);
+        if (b != X1) for (y = staart_y) translate([b, y, 0]) staart_gat(staart_v(y));
         for (p = ldrs) translate([p[0], p[1], -e]) cylinder(d = ldr_d + 2, h = 9);
         if (a == X0) for (k = [0, 1]) translate([led_x[k], led_y[k], -e]) cylinder(d = led_d + led_ruim + 1.5, h = 9);
     }
     if (ruit) spijlen(a, b, van, tot);
-    if (a != X0) for (y = staart_y) translate([a, y, 0]) staart();
+    if (a != X0) for (y = staart_y) translate([a, y, 0]) staart(staart_v(y));
     for (i = [van : tot]) { klik(onder(i), i % 5 == 0 ? steun_hoek : steun_b); translate([0, print_h, 0]) mirror([0, 1, 0]) klik(midden(i)); }
     for (p = ldrs) translate([p[0], p[1], 0]) ldr_houder();
     if (a == X0) for (k = [0, 1]) translate([led_x[k], led_y[k], 0]) led_houder();
 }
-module proefstuk(k) {                         // strook zo dik als de voorplaat, met 1 clipje onder en 1 boven. k = 1: met uitsparingen, k = 2: met staarten
+module proefstuk(k) {                         // strook zo dik als de voorplaat, met 1 clipje onder, 1 boven en 1 letter. k = 1: met uitsparingen, k = 2: met staarten
     x = k == 1 ? -30 : 0;  b = k == 1 ? 30 : 24;  // de naad ligt op x = 0
     difference() {
         union() {
             translate([x, -rand_af - rand_dik - 1, 0]) cube([b, print_h + 2*(rand_af + rand_dik + 1), plaat]);
             for (y = [-rand_af - rand_dik, print_h + rand_af]) translate([x, y, plaat - e]) cube([b, rand_dik, rand_hoog]);
         }
-        if (k == 1) for (y = [staart_y[1], staart_y[2]]) translate([0, y, 0]) staart_gat();
+        letters(k == 1 ? "R" : "B", k == 1 ? -9 : 12);
+        if (k == 1) for (y = [staart_y[1], staart_y[2]]) translate([0, y, 0]) staart_gat(staart_v(y));
     }
-    if (k == 2) for (y = [staart_y[1], staart_y[2]]) translate([0, y, 0]) staart();
+    if (k == 2) for (y = [staart_y[1], staart_y[2]]) translate([0, y, 0]) staart(staart_v(y));
     translate([x + 12, 0, 0]) { klik(0); translate([0, print_h, 0]) mirror([0, 1, 0]) klik(0); }
-}
-module wit_n(i) intersection() {              // de witte letters die in deel i vallen
-    letters(tekst, B/2 - tekst_dx);
-    translate([naad(i), Y0, -1]) cube([naad(i + 1) - naad(i), Y1 - Y0, 9]);
 }
 module deel_n(i) { stuk(naad(i), naad(i + 1), i*per_deel, min(blokken, (i+1)*per_deel) - 1, i == nd - 1 ? [ldr_p] : []); }
 // delen en dopjes samen op een bed van 256 x 256 mm (nummers vanaf 0). Bij 5 is er 1 bed, bij 20 zijn het er 4
 bedden = blokken == 5 ? [[0, 1]] : [[0, nd - 1], [1, 2], [3, 4], [5]];
 module bed(k) {
     d = bedden[k];
-    for (q = [0 : len(d) - 1]) translate([-naad(d[q]), -Y0 + q*127, 0]) if (wit) wit_n(d[q]); else deel_n(d[q]);
-    if (!wit && len(d) == 2) for (q = [0 : 9]) translate([naad(d[1] + 1) - naad(d[1]) + 9 + (q % 3)*13, 140 + floor(q/3)*13, 0]) dopje();
+    for (q = [0 : len(d) - 1]) translate([-naad(d[q]), -Y0 + q*127, 0]) deel_n(d[q]);
+    if (len(d) == 2) for (q = [0 : 9]) translate([naad(d[1] + 1) - naad(d[1]) + 9 + (q % 3)*13, 140 + floor(q/3)*13, 0]) dopje();
 }
-if (deel == "alles") for (i = [0 : nd-1]) if (wit) wit_n(i); else deel_n(i);
+if (deel == "alles") for (i = [0 : nd-1]) deel_n(i);
 // deel 1 = rechts (met de 2 leds), het hoogste nummer = links (met de LDR). Leg ze op volgorde.
-else if (len(search(deel[0], "1234567")) > 0) let (i = search(deel[0], "1234567")[0]) translate([-naad(i), 0, 0]) if (wit) wit_n(i); else deel_n(i);
+else if (len(search(deel[0], "1234567")) > 0) let (i = search(deel[0], "1234567")[0]) translate([-naad(i), 0, 0]) deel_n(i);
 else if (search("bed", deel) == [0, 1, 2]) bed(search(deel[3], "1234")[0]);
 else if (deel == "dopjes") for (x = [0 : 4], y = [0 : 1]) translate([x*12, y*12, 0]) dopje();
 else if (deel == "proefstuk") { proefstuk(1); translate([12, 0, 0]) proefstuk(2); }
 else if (deel == "proefstuk1") proefstuk(1);
 else if (deel == "proefstuk2") proefstuk(2);
+else if (deel == "letters") tekst_bed(tekst, tekst_h, tekst_diep);
+else if (deel == "proefletters") tekst_bed("BR", tekst_h, tekst_diep);
 else if (deel == "controle") intersection() {   // moet leeg zijn: plaat, blokken, prints, soldeerpunten, leds en LDR raken de voorkant niet
     for (i = [0 : nd-1]) deel_n(i);
     union() {
@@ -319,7 +319,7 @@ else if (deel == "controle") intersection() {   // moet leeg zijn: plaat, blokke
 }
 else if (deel == "beeld") rotate([90, 0, 180]) {   // alleen om te bekijken
     color("#222") for (i = [0 : nd-1]) deel_n(i);
-    color("white") letters(tekst, B/2 - tekst_dx);
+    color("white") letters(tekst, tekst_m);
     for (i = [0 : blokken-1]) translate([i*steek + (steek - blok_b)/2, yo, (ruit ? plaat : lip) + 0.05]) { color("#111") cube([blok_b, blok_h, blok_diep]);
         for (k = [0:4], r = [0:6]) color((k*3 + r*5 + i*7) % 4 == 0 ? "#f33" : "#777") translate([3.8 + k*7.62, 3.8 + r*7.62, -0.1]) cylinder(d = 5, h = 0.2, $fn = 20); }
     color("#1a7a44") for (p = [0 : blokken/5 - 1]) translate([p*5*steek + print_x, 0, z_print]) cube([print_b, print_h, print_dik]);
