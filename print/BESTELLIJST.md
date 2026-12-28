@@ -2,7 +2,9 @@
 
 Prijzen en voorraad zijn nagekeken in december 2026 en kunnen veranderd zijn.
 
-## 1. Nieuw: dit zit niet op de P2000ESP-print
+Deze lijst geldt voor print v1.1 van Lichtkrant Groot en Lichtkrant Klein.
+
+## 1. Bijzondere onderdelen
 
 Dit bestel je zeker.
 
@@ -12,9 +14,9 @@ Dit bestel je zeker.
 | ☐ | U1 voet | 1 | IC-voet 14 pins | € 0,35 | [link](<https://www.tinytronics.nl/en/components/sockets/14-pins-ic-socket>) |
 | ☐ | Voeding | 1 | Mean Well 5V 10A (LRS-50-5) | € 19,25 | [link](<https://www.tinytronics.nl/nl/power/voedingen/5v/mean-well-voeding-5v-10a-switching-power-supply-lrs-50-5>) |
 
-## 2. Zelfde soort onderdeel als op de P2000ESP-print
+## 2. Losse onderdelen
 
-Je hebt het voor deze print nog een keer nodig. Bestel het, behalve als je er een over hebt.
+Bestel ze, behalve als je er een over hebt.
 
 | ✓ | Plek | Aantal | Onderdeel | Prijs | TinyTronics |
 | --- | --- | --- | --- | --- | --- |
@@ -64,7 +66,7 @@ Zit er meer in dan je voor één print nodig hebt. Heb je het al, dan hoef je di
 
 ## Meer printen tegelijk
 
-De grote lichtkrant en de kleine P2000-print gebruiken grotendeels dezelfde onderdelen. Voor 2 grote en 2 kleine printen samen:
+Lichtkrant Groot en Klein gebruiken op print v1.1 dezelfde onderdelen. Voor 2 grote en 2 kleine printen samen:
 
 | Onderdeel | Aantal |
 | --- | --- |
@@ -72,8 +74,7 @@ De grote lichtkrant en de kleine P2000-print gebruiken grotendeels dezelfde onde
 | Female header 8 pins | 8 |
 | Male header 40 pins | 5 |
 | Led 5 mm | 8 |
-| Weerstandset | 2 (met 1 set heb je precies genoeg 10k) |
+| Weerstandset | 2 (je hebt 28 × 10k nodig) |
 | Diodeset, elco 5 stuks, 100 nF 10 stuks, jumpers | 1 van elk |
-| 74AHCT125, IC-voet, voeding | 1 per grote lichtkrant |
-
-**Let op:** op de kleine P2000-print v1.0 moet de SS8050 andersom dan getekend. Zie het soldeerplan daar.
+| 74AHCT125, IC-voet | 4 |
+| Voeding 5V 10A | 1 per grote lichtkrant |

@@ -36,7 +36,7 @@ De Pi bepaalt dit per soort melding, met het lijstje `DOEN` in `config.py` op de
 
 ## Aansluiten
 
-![Aansluitschema](../print-v1.1/Lichtkrant-Groot-print-v1.1-aansluitschema.png)
+![Aansluitschema](../print/Lichtkrant-Groot-print-v1.1-aansluitschema.png)
 
 | Van | Naar | Pin van de ESP32-C3 |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ De Pi bepaalt dit per soort melding, met het lijstje `DOEN` in `config.py` op de
 | Schermpje van de C3 | zit op het bordje | GPIO 5 (SDA), 6 (SCL) |
 | Extern scherm, naar keuze | ESP, gekruist | GPIO 5 (**SCL**), 6 (**SDA**) |
 
-Volgende ledprint: `CP_OUT`, `STR_OUT` en `D_OUT` naar klok, strobe en data. De weerstanden en de 74AHCT125 zitten op de [print](../print-v1.1/README.md).
+Volgende ledprint: `CP_OUT`, `STR_OUT` en `D_OUT` naar klok, strobe en data. De weerstanden en de 74AHCT125 zitten op de [print](../print/README.md).
 
 **Let op**
 

@@ -1,47 +1,31 @@
-# Print v1.0
+# Print v1.1
 
-> **Oude print.** Bestel [print v1.1](../print-v1.1/README.md): 100 × 60 mm en zonder 5V-strip. Deze map is voor wie v1.0 al heeft.
+Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. De pinnen zijn gelijk aan die in de software.
 
-Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 × 72 mm, 2 lagen. Zelfde opbouw als print v1.0 van Lichtkrant Klein. De pinnen zijn gelijk aan die in de software.
+100 × 60 mm, 2 lagen. Alle P2000-prints hebben deze maat, met de schroefgaten op dezelfde plek: 92 × 52 mm hart op hart, 4 mm van de rand.
 
-![Aansluitschema](Lichtkrant-Groot-print-v1.0-aansluitschema.png)
+![Aansluitschema](Lichtkrant-Groot-print-v1.1-aansluitschema.png)
 
 > **Geen 230V aansluiten.** Het relais op deze print is voor maximaal 30V en 5A.
 
-> **Nog niet gemaakt en getest.** De print is met de computer gecontroleerd (geen open verbindingen of kortsluitingen). Bestel eerst het kleinste aantal. Leg vóór het bestellen je eigen ESP op de afdruk op ware grootte.
+> **Nog niet gemaakt en getest.** Met de computer gecontroleerd: geen open verbindingen of kortsluitingen, en de schakeling is nagelopen. Print eerst `Lichtkrant-Groot-print-v1.1-ware-grootte.pdf` op 100% en leg je onderdelen erop. Bestel daarna het kleinste aantal.
 
 ## Bestanden
 
 | Bestand | Waarvoor |
 | --- | --- |
-| `Lichtkrant-Groot-print-v1.0.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
-| `Lichtkrant-Groot-print-v1.0-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
-| `Lichtkrant-Groot-print-v1.0-soldeerplan.pdf` | **soldeerplan**, stap voor stap met plaatjes |
-| [`BESTELLIJST.md`](BESTELLIJST.md) | **bestellijst met TinyTronics-links** |
-| `Lichtkrant-Groot-print-v1.0-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
-| `Lichtkrant-Groot-print-v1.0-onderdelen.csv` | dezelfde lijst als bestand |
-| `Lichtkrant-Groot-print-v1.0-aansluitschema.pdf` | aansluitschema om te printen |
-| `Lichtkrant-Groot-print-v1.0.png` | voor- en achterkant |
+| `Lichtkrant-Groot-print-v1.1-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
+| `Lichtkrant-Groot-print-v1.1.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
+| `Lichtkrant-Groot-print-v1.1-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
+| `Lichtkrant-Groot-print-v1.1-aansluitschema.pdf` | aansluitschema om te printen |
+| `Lichtkrant-Groot-print-v1.1.png` | voor- en achterkant |
+| [`BESTELLIJST.md`](BESTELLIJST.md) | **onderdelen met TinyTronics-links** |
 
-## Print bestellen
+De pdf op ware grootte heeft nog niet alle opdruk. De maten en plekken kloppen.
 
-Upload `Lichtkrant-Groot-print-v1.0-gerber.zip` bij de printfabriek en kies:
+## Bestellen
 
-| Instelling | Keuze |
-| --- | --- |
-| Lagen | 2 |
-| Maat | 112 × 72 mm |
-| Dikte | 1,6 mm |
-| Koper | 1 oz |
-| Afwerking | HASL loodvrij |
-| Kleur | groen, zwart of wat je mooi vindt |
-| Onderdelen laten plaatsen | nee |
-
-De print is gemaakt met ruime maten: sporen vanaf 0,3 mm, tussenruimte 0,2 mm en gaten vanaf 0,4 mm. Dat valt binnen de standaardprijs van de meeste fabrieken. Kijk in het voorbeeld op de site of je de print met alle gaten en teksten ziet.
-
-**Bij Aisler:** kies *Beautiful Boards*, 1.6mm, HASL Lead Free, 35 µm, groen met witte tekst. *Blitz Service* en 70 µm koper zijn niet nodig.
-
-Zo herken je de goede versie: er staat `Q2 SS8050` op er is een aansluiting `SCHERM`, en `EXTRA PINNEN` heeft 4 rijen, met onderaan 5V.
+Upload `Lichtkrant-Groot-print-v1.1-gerber.zip`: 2 lagen, 100 × 60 mm, 1,6 mm dik, 1 oz koper, HASL loodvrij. Bij Aisler kan ook het `.kicad_pcb`-bestand.
 
 ## Welke ESP
 
@@ -60,24 +44,28 @@ Sommige Super Mini's hebben een kleurenled op pin 8 of pin 10. Op pin 8 laat hij
 
 | Plek op de print | Wat |
 | --- | --- |
-| Strip `IN` | 5V-voeding. Let op plus en min: er zit geen beveiliging op |
-| Strip `P1` t/m `P8` | 5V en GND van elke ledprint, elk een eigen paar draden |
-| Strip `VRIJ` (4×) | reserve |
+| Eilanden `+5V` en `GND` | voeding van de print, zie [Voeding](#voeding) |
 | `LEDPRINT` | GND, DATA, STROBE en CLK naar de ingang van ledprint 1 (kant van IC12) |
-| `SCHERM` | extern scherm. Zie [Extern scherm](#extern-scherm) |
-| `SCHERM KABEL` | hetzelfde scherm, maar dan met een kabel. Volgorde: `GND 3V3 SDA SCL`. Gebruik maar 1 van de 2 plekken |
+| `SCHERM` | extern scherm, zie [Extern scherm](#extern-scherm) |
 | `IN/UIT 1` | 5V, GND, pin 7 en 3,3V |
 | `IN/UIT 2` | 5V, GND, pin 0 en 3,3V |
 | `LED 1`, `LED 2` | `LED 1` = MQTT, `LED 2` = ntfy. Leds, zonder extra weerstand. Lange poot aan de + |
 | `LDR` | lichtsensor, maakt niet uit hoe om |
 | `COM` en `NO` | lamp of zoemer die aangaat bij een melding |
-| `EXTRA PINNEN` | 0, 5, 6, 7, 8 en 9, elk met 3,3V, GND en 5V. Ook te gebruiken als je alleen extra voeding nodig hebt. **Nooit 5V op de IO-rij** |
+| `EXTRA PINNEN` | 0, 5, 6, 7, 8 en 9, elk met 3,3V, GND en 5V. **Nooit 5V op de IO-rij** |
 
 **Jumper JP1** geeft de ESP 5V van de voeding. Haal hem eraf voordat je de USB-kabel insteekt.
 
-**Zet nooit 5V op de print als er geen ESP in zit.** Dan kunnen leds continu blijven branden en stukgaan.
-
 Pin 0 en 7 zijn ook van IN/UIT 2 en 1, pin 5 en 6 van het scherm. Pin 8 is de led op het bordje en pin 9 de BOOT-knop. Sluit dus niet twee dingen op dezelfde pin aan.
+
+### Voeding
+
+- Eilanden `+5V` en `GND`: voeding van de print, draad van 0,75 mm² of dikker. Er zit geen beveiliging tegen omdraaien op.
+- Elke ledprint krijgt een eigen paar draden naar de verdeelklemmen bij de voeding: 1 klem voor +5V, 1 voor GND.
+- Zet een zekering van 2 A in de rode draad naar de print, vlak bij de verdeelklem. Neem samen maximaal 1 A uit de 5V-pinnen.
+- Sluit GND op `LEDPRINT` altijd aan, maar de dikke GND-draad van de voeding eerst. Anders loopt de stroom van de leds door de dunne draad.
+- Gebruik één voeding voor alles, zodat print en leds tegelijk aan en uit gaan.
+- **Geen ESP op de print? Dan ook geen 5V op de print en de ledprints.** Leds kunnen dan blijven branden en stukgaan.
 
 ### IN/UIT 1 en 2
 
@@ -90,10 +78,6 @@ In `config.h` kies je per aansluiting met `INUIT_1` en `INUIT_2` of het een uitg
 | **Ingang met sensor** (`3`) | sensor op `3V3` of `5V` en `GND`, het signaal op de pin. Het signaal mag maximaal **3,3V** zijn |
 
 **Zet nooit 5V op de pin**, dan kan de ESP stukgaan. De pin kan geen lamp of relaisspoel rechtstreeks aansturen. Neem samen maximaal ongeveer 1 A uit de 5V-pinnen en 0,1 A uit de 3,3V-pinnen: die 3,3V komt van het ESP-bordje.
-
-### GND van ledprint 1
-
-Ledprint 1 krijgt GND twee keer, en dat hoort zo. De dikke draad van `P1` is voor de stroom van de leds. De dunne draad van `LEDPRINT` hoort bij de signalen en voorkomt storing. Sluit ze op hetzelfde GND-punt aan. **Gebruik nooit alleen de dunne draad:** dan loopt alle stroom daardoorheen.
 
 ### Ledprints aan elkaar
 
@@ -129,17 +113,15 @@ Een scherm van 0,96 inch (SSD1306, 4 pinnen, I²C) past direct op `SCHERM` en **
 - **R14, R15 (1k)**: begrenzen de stroom bij IN/UIT 1 en 2. **R16, R17 (10k)** houden de pin laag: een uitgang blijft uit tijdens het opstarten en een ingang zonder signaal is uit.
 - **C3 (100 nF)**: vlak bij U1.
 
-## Onderdelen
-
-Zie de [bestellijst](BESTELLIJST.md).
-
 ## Solderen
 
-Volg het [soldeerplan](Lichtkrant-Groot-print-v1.0-soldeerplan.pdf). Het belangrijkste:
+Ga uit van de opdruk op de print. Werk van laag naar hoog:
 
-- Diodes D1 en D2: streep aan de kant van de `K`.
-- U1: inkeping naar links. Eerst de voet solderen, daarna de chip erin.
-- Elco C1: lange poot bij de `+`.
-- Q1 is een BC557, Q2 een SS8050: platte kant zoals getekend. De platte kanten wijzen van elkaar af, dat hoort zo.
-- Gebruik je op Q2 toch een BC337, dan moet die andersom dan getekend.
-- Meet vóór het aanzetten of er geen kortsluiting is tussen de 5V- en GND-strip, met de ESP er nog uit.
+1. Weerstanden: R1 R2 = 220, R4 = 4k7, R6 R14 R15 = 1k, R11 R12 R13 = 100, R3 R5 R7 R8 R9 R16 R17 = 10k.
+2. D1 (1N5819) en D2 (1N4007): streep aan de kant van de `K`.
+3. IC-voet U1: **inkeping naar boven**, naar de USB-kant. De chip pas als laatste erin.
+4. C2 en C3 (100 nF): maakt niet uit hoe om.
+5. Q1 (BC557) en Q2 (SS8050): platte kant zoals getekend, hoogstens 8 mm hoog.
+6. Pinnen, voetjes voor 1 ESP, relais K1 en schroefklem J4 (openingen naar de rand).
+7. C1 (1000 µF): lange poot bij de `+`.
+8. Meet tussen `+5V` en `GND`: geen blijvende piep. ESP en U1 zijn er dan nog uit.
