@@ -52,7 +52,7 @@ De voetjes voor de twee bordjes liggen over elkaar, dus er past er maar **één*
 
 Zo kijk je: chip naar je toe, USB naar boven. **Vergelijk vóór het solderen alle cijfers op je bordje met die op de print.** Een C3 zonder scherm is vaak een Super Mini en hoort dan op plek B. Klopt de volgorde met geen van beide, gebruik dat bordje dan niet.
 
-Sommige Super Mini's hebben een kleurenled op pin 8 of pin 10. Op pin 8 flitst hij niet mee bij een melding, op pin 10 (het relais) kan hij willekeurig oplichten. Dat is niet erg.
+Sommige Super Mini's hebben een kleurenled op pin 8 of pin 10. Op pin 8 laat hij de status niet zien en flitst hij niet mee bij een melding, op pin 10 (het relais) kan hij willekeurig oplichten. Dat is niet erg.
 
 ## Aansluiten
 
