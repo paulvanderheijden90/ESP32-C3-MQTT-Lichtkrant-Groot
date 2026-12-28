@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 28 december 2026
+
+- Wordt het donker, dan staat dat nu meteen in de seriële monitor en op `esp/status/<APPARAAT>`. Eerst kwam die regel pas na `DONKER_SEC` (30 seconden). Wordt het eerder weer licht, dan zie je dat ook. Uitgaan doet hij nog steeds pas na `DONKER_SEC`.
+
 ## 1.0.1 - 28 december 2026
 
 - De blauwe led op het bordje doet nu precies hetzelfde als LED 1: aan bij verbinding met MQTT, knipperen zonder wifi en stroboscoop bij een bericht. Zo zie je de status ook als de ESP los draait.

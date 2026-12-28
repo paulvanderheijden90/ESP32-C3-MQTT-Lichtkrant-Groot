@@ -2,7 +2,7 @@
 
 Grote P2000-lichtkrant met ledprints TS-A20666 op een ESP32-C3. Krijgt de meldingen van [Rpi-P2000-home](https://github.com/paulvanderheijden90/Rpi-P2000-home) (privé).
 
-**Versie 1.0.1** · verbindingscode 1.0.1
+**Versie 1.0.2** · verbindingscode 1.0.2
 
 ![Voorkant](voorkant/img/voorkant.png)
 
