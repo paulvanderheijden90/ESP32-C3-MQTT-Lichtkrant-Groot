@@ -2,7 +2,7 @@
 
 Prijzen en voorraad zijn nagekeken in december 2026 en kunnen veranderd zijn.
 
-Deze lijst geldt voor print v1.1 van Lichtkrant Groot en Lichtkrant Klein.
+Deze lijst geldt voor print v1.0 van Lichtkrant Groot en Lichtkrant Klein.
 
 ## 1. Bijzondere onderdelen
 
@@ -66,7 +66,7 @@ Zit er meer in dan je voor één print nodig hebt. Heb je het al, dan hoef je di
 
 ## Meer printen tegelijk
 
-Lichtkrant Groot en Klein gebruiken op print v1.1 dezelfde onderdelen. Voor 2 grote en 2 kleine printen samen:
+Lichtkrant Groot en Klein gebruiken op print v1.0 dezelfde onderdelen. Voor 2 grote en 2 kleine printen samen:
 
 | Onderdeel | Aantal |
 | --- | --- |

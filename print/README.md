@@ -1,31 +1,29 @@
-# Print v1.1
+# Print v1.0
 
 Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. De pinnen zijn gelijk aan die in de software.
 
 100 × 60 mm, 2 lagen. Alle P2000-prints hebben deze maat, met de schroefgaten op dezelfde plek: 92 × 52 mm hart op hart, 4 mm van de rand.
 
-![Aansluitschema](Lichtkrant-Groot-print-v1.1-aansluitschema.png)
+![Aansluitschema](Lichtkrant-Groot-print-v1.0-aansluitschema.png)
 
 > **Geen 230V aansluiten.** Het relais op deze print is voor maximaal 30V en 5A.
 
-> **Nog niet gemaakt en getest.** Met de computer gecontroleerd: geen open verbindingen of kortsluitingen, en de schakeling is nagelopen. Print eerst `Lichtkrant-Groot-print-v1.1-ware-grootte.pdf` op 100% en leg je onderdelen erop. Bestel daarna het kleinste aantal.
+> **Nog niet gemaakt en getest.** Met de computer gecontroleerd: geen open verbindingen of kortsluitingen, en de schakeling is nagelopen. Print eerst `Lichtkrant-Groot-print-v1.0-ware-grootte.pdf` op 100% en leg je onderdelen erop. Bestel daarna het kleinste aantal.
 
 ## Bestanden
 
 | Bestand | Waarvoor |
 | --- | --- |
-| `Lichtkrant-Groot-print-v1.1-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
-| `Lichtkrant-Groot-print-v1.1.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
-| `Lichtkrant-Groot-print-v1.1-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
-| `Lichtkrant-Groot-print-v1.1-aansluitschema.pdf` | aansluitschema om te printen |
-| `Lichtkrant-Groot-print-v1.1.png` | voor- en achterkant |
+| `Lichtkrant-Groot-print-v1.0-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
+| `Lichtkrant-Groot-print-v1.0.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
+| `Lichtkrant-Groot-print-v1.0-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
+| `Lichtkrant-Groot-print-v1.0-aansluitschema.pdf` | aansluitschema om te printen |
+| `Lichtkrant-Groot-print-v1.0.png` | voor- en achterkant |
 | [`BESTELLIJST.md`](BESTELLIJST.md) | **onderdelen met TinyTronics-links** |
-
-De pdf op ware grootte heeft nog niet alle opdruk. De maten en plekken kloppen.
 
 ## Bestellen
 
-Upload `Lichtkrant-Groot-print-v1.1-gerber.zip`: 2 lagen, 100 × 60 mm, 1,6 mm dik, 1 oz koper, HASL loodvrij. Bij Aisler kan ook het `.kicad_pcb`-bestand.
+Upload `Lichtkrant-Groot-print-v1.0-gerber.zip`: 2 lagen, 100 × 60 mm, 1,6 mm dik, 1 oz koper, HASL loodvrij. Bij Aisler kan ook het `.kicad_pcb`-bestand.
 
 ## Welke ESP
 
