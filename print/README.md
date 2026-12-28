@@ -1,4 +1,6 @@
-# Print v1.0.1
+# Print v1.0
+
+> **Oude print.** Bestel [print v1.1](../print-v1.1/README.md): 100 × 60 mm en zonder 5V-strip. Deze map is voor wie v1.0 al heeft.
 
 Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 × 72 mm, 2 lagen. Zelfde opbouw als print v1.0 van Lichtkrant Klein. De pinnen zijn gelijk aan die in de software.
 
@@ -10,22 +12,20 @@ Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 �
 
 ## Bestanden
 
-Op v1.0.1 staat meer uitleg dan op v1.0: bij de aansluitingen, en op de achterkant wat de leds betekenen. Alleen de opdruk is anders. Sporen, gaten en onderdelen zijn gelijk, dus de bestanden met v1.0 in de naam gelden ook voor v1.0.1.
-
 | Bestand | Waarvoor |
 | --- | --- |
-| `Lichtkrant-Groot-print-v1.0.1.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
-| `Lichtkrant-Groot-print-v1.0.1-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
+| `Lichtkrant-Groot-print-v1.0.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
+| `Lichtkrant-Groot-print-v1.0-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
 | `Lichtkrant-Groot-print-v1.0-soldeerplan.pdf` | **soldeerplan**, stap voor stap met plaatjes |
 | [`BESTELLIJST.md`](BESTELLIJST.md) | **bestellijst met TinyTronics-links** |
 | `Lichtkrant-Groot-print-v1.0-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
 | `Lichtkrant-Groot-print-v1.0-onderdelen.csv` | dezelfde lijst als bestand |
 | `Lichtkrant-Groot-print-v1.0-aansluitschema.pdf` | aansluitschema om te printen |
-| `Lichtkrant-Groot-print-v1.0.1.png` | voor- en achterkant |
+| `Lichtkrant-Groot-print-v1.0.png` | voor- en achterkant |
 
 ## Print bestellen
 
-Upload `Lichtkrant-Groot-print-v1.0.1-gerber.zip` bij de printfabriek en kies:
+Upload `Lichtkrant-Groot-print-v1.0-gerber.zip` bij de printfabriek en kies:
 
 | Instelling | Keuze |
 | --- | --- |
