@@ -1,4 +1,4 @@
-# Print v1.0
+# Print v1.0.1
 
 Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 × 72 mm, 2 lagen. Zelfde opbouw als print v1.0 van Lichtkrant Klein. De pinnen zijn gelijk aan die in de software.
 
@@ -10,20 +10,22 @@ Print voor de ESP32-C3, de levelshifter, het relais en alle aansluitingen. 112 �
 
 ## Bestanden
 
+Op v1.0.1 staat meer uitleg dan op v1.0: bij de aansluitingen, en op de achterkant wat de leds betekenen. Alleen de opdruk is anders. Sporen, gaten en onderdelen zijn gelijk, dus de bestanden met v1.0 in de naam gelden ook voor v1.0.1.
+
 | Bestand | Waarvoor |
 | --- | --- |
-| `Lichtkrant-Groot-print-v1.0.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
-| `Lichtkrant-Groot-print-v1.0-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
+| `Lichtkrant-Groot-print-v1.0.1.kicad_pcb` | ontwerp (KiCad), ook om te bestellen bij Aisler |
+| `Lichtkrant-Groot-print-v1.0.1-gerber.zip` | bestellen bij bijvoorbeeld JLCPCB |
 | `Lichtkrant-Groot-print-v1.0-soldeerplan.pdf` | **soldeerplan**, stap voor stap met plaatjes |
 | [`BESTELLIJST.md`](BESTELLIJST.md) | **bestellijst met TinyTronics-links** |
 | `Lichtkrant-Groot-print-v1.0-ware-grootte.pdf` | op papier printen om te passen, vóór je bestelt |
 | `Lichtkrant-Groot-print-v1.0-onderdelen.csv` | dezelfde lijst als bestand |
 | `Lichtkrant-Groot-print-v1.0-aansluitschema.pdf` | aansluitschema om te printen |
-| `Lichtkrant-Groot-print-v1.0.png` | voor- en achterkant |
+| `Lichtkrant-Groot-print-v1.0.1.png` | voor- en achterkant |
 
 ## Print bestellen
 
-Upload `Lichtkrant-Groot-print-v1.0-gerber.zip` bij de printfabriek en kies:
+Upload `Lichtkrant-Groot-print-v1.0.1-gerber.zip` bij de printfabriek en kies:
 
 | Instelling | Keuze |
 | --- | --- |
@@ -52,7 +54,7 @@ De voetjes voor de twee bordjes liggen over elkaar, dus er past er maar **één*
 
 Zo kijk je: chip naar je toe, USB naar boven. **Vergelijk vóór het solderen alle cijfers op je bordje met die op de print.** Een C3 zonder scherm is vaak een Super Mini en hoort dan op plek B. Klopt de volgorde met geen van beide, gebruik dat bordje dan niet.
 
-Sommige Super Mini's hebben een kleurenled op pin 8 of pin 10. Op pin 8 flitst hij niet mee bij een melding, op pin 10 (het relais) kan hij willekeurig oplichten. Dat is niet erg.
+Sommige Super Mini's hebben een kleurenled op pin 8 of pin 10. Op pin 8 laat hij de status niet zien en flitst hij niet mee bij een melding, op pin 10 (het relais) kan hij willekeurig oplichten. Dat is niet erg.
 
 ## Aansluiten
 
@@ -66,7 +68,7 @@ Sommige Super Mini's hebben een kleurenled op pin 8 of pin 10. Op pin 8 flitst h
 | `SCHERM KABEL` | hetzelfde scherm, maar dan met een kabel. Volgorde: `GND 3V3 SDA SCL`. Gebruik maar 1 van de 2 plekken |
 | `IN/UIT 1` | 5V, GND, pin 7 en 3,3V |
 | `IN/UIT 2` | 5V, GND, pin 0 en 3,3V |
-| `LED 1`, `LED 2` | leds, zonder extra weerstand. Lange poot aan de + |
+| `LED 1`, `LED 2` | `LED 1` = MQTT, `LED 2` = ntfy. Leds, zonder extra weerstand. Lange poot aan de + |
 | `LDR` | lichtsensor, maakt niet uit hoe om |
 | `COM` en `NO` | lamp of zoemer die aangaat bij een melding |
 | `EXTRA PINNEN` | 0, 5, 6, 7, 8 en 9, elk met 3,3V, GND en 5V. Ook te gebruiken als je alleen extra voeding nodig hebt. **Nooit 5V op de IO-rij** |
