@@ -36,7 +36,7 @@ De Pi bepaalt dit per soort melding, met het lijstje `DOEN` in `config.py` op de
 
 ## Aansluiten
 
-![Aansluitschema](../print/Lichtkrant-Groot-print-v1.1-aansluitschema.png)
+![Aansluitschema](../print/Lichtkrant-Groot-print-v1.0-aansluitschema.png)
 
 | Van | Naar | Pin van de ESP32-C3 |
 | --- | --- | --- |

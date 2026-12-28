@@ -1,6 +1,6 @@
 # Behuizing voor de print
 
-> **Past niet op print v1.1.** Deze behuizing is gemaakt voor de oude print v1.0 (112 × 72 mm). Print v1.1 is 100 × 60 mm en heeft de schroefgaten op een andere plek.
+> **Past niet op de huidige print.** Deze behuizing is gemaakt voor een eerdere print van 112 × 72 mm. Print v1.0 is 100 × 60 mm en heeft de schroefgaten op een andere plek.
 
 Onderbak met klikdeksel. De print klikt in de bak, de kabels liggen in sleuven en het deksel klikt erop. Geen schroeven nodig, behalve om hem op te hangen.
 

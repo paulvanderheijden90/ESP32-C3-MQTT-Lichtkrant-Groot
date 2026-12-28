@@ -6,7 +6,7 @@
 
   (paper "A4")
   (title_block
-    (rev "1.1")
+    (rev "1.0")
   )
 
   (layers
@@ -3250,7 +3250,7 @@
   (gr_text "LED 2 = NTFY, PIN 20" (at 174.95 124.48) (layer "B.SilkS") (tstamp 7d46c615-4824-4a84-8fe1-1b0e617ff916)
     (effects (font (size 1.1 1.1) (thickness 0.171)) (justify left mirror))
   )
-  (gr_text "MQTT Lichtkrant Groot  print v1.1" (at 179 158) (layer "B.SilkS") (tstamp 7fe11135-497f-4e90-b318-82abdd0e6433)
+  (gr_text "MQTT Lichtkrant Groot  print v1.0" (at 179 158) (layer "B.SilkS") (tstamp 7fe11135-497f-4e90-b318-82abdd0e6433)
     (effects (font (size 1.1 1.1) (thickness 0.208)) (justify mirror))
   )
   (gr_text "AANSLUITINGEN" (at 198.45 143.85) (layer "B.SilkS") (tstamp 87c67651-240d-42d8-88a3-9b17245bd0dd)
@@ -3511,7 +3511,7 @@
   (gr_text "5V" (at 124.9 103.5) (layer "F.SilkS") (tstamp a76485fa-6553-4733-b299-bcfa4c5c413b)
     (effects (font (size 0.8 0.8) (thickness 0.15)) (justify right))
   )
-  (gr_text "MQTT Lichtkrant Groot  v1.1" (at 104.5 120 90) (layer "F.SilkS") (tstamp a7916987-4d35-4b97-b303-f591303d308c)
+  (gr_text "MQTT Lichtkrant Groot  v1.0" (at 104.5 120 90) (layer "F.SilkS") (tstamp a7916987-4d35-4b97-b303-f591303d308c)
     (effects (font (size 1 1) (thickness 0.16)))
   )
   (gr_text "Q1 BC557" (at 156.1 134.5) (layer "F.SilkS") (tstamp a9a45374-93e3-4ae7-9448-4022336abac6)
