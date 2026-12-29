@@ -27,7 +27,7 @@ Grote P2000-lichtkrant met ledprints TS-A20666 op een ESP32-C3. Krijgt de meldin
 2. Zet **USB CDC On Boot** op *Enabled*. Zet **Partition Scheme** op *Huge APP (3MB No OTA/1MB SPIFFS)*, anders krijg je de fout `Sketch too big`. Updates via wifi blijven werken: de map heeft een eigen indeling (`partitions.csv`).
 3. Installeer de bibliotheken **WebSockets** (Markus Sattler), **ArduinoJson** (7), **U8g2** en **PubSubClient** (Nick O'Leary).
 4. Kopieer `lichtkrant_groot/geheim.example.h` naar `lichtkrant_groot/geheim.h` en vul de regels met `<<<` in: wifi, logins, ntfy-kanaal en een eigen naam bij `APPARAAT`. Kijk daarna of `config.h` klopt voor dit bordje.
-5. Haal eerst jumper JP1 van de print, of zonder print de 5V van de ESP los. Steek dan pas de USB-kabel in.
+5. Haal eerst de 5V en jumper JP1 los. Steek dan pas de USB-kabel in.
 6. Klik op *Verify* en daarna op *Upload*. Lukt dat niet: houd **BOOT** vast, druk op **RESET**, laat **BOOT** los en probeer opnieuw.
 7. Haal USB los, zet JP1 terug en zet de voeding aan. LED 1 en LED 2 horen allebei te branden.
 
