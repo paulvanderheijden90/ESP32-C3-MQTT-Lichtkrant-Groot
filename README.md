@@ -1,4 +1,6 @@
-# ESP32-C3 MQTT Lichtkrant Groot
+# OUD - ESP32-C3 MQTT Lichtkrant Groot
+
+> **Deze repo is oud en wordt niet meer bijgewerkt.** Gebruik [ESP32-C3-MQTT-P2000LICHTKRANT](https://github.com/paulvanderheijden90/ESP32-C3-MQTT-P2000LICHTKRANT) en kies daar `GROOT`.
 
 Grote P2000-lichtkrant met ledprints TS-A20666 op een ESP32-C3. Krijgt de meldingen van [Rpi-P2000-home](https://github.com/paulvanderheijden90/Rpi-P2000-home) (privé).
 
